@@ -17984,7 +17984,7 @@
   {
     "id": "#C103-0852",
     "ja_term": "카드 | card",
-    "tw_translation": "卡片 (常指信用卡 신용카드)",
+    "tw_translation": "卡片 (常指信用卡 신용카드)\n\n㊟ 好用句子\n카드 넣어 주세요 (請插入信用卡)\n카드 챙겨 주세요 (這是您的卡片，請收好)",
     "reading": "",
     "created_at": "2026-09-21",
     "recommendations": [
@@ -21633,7 +21633,7 @@
   {
     "id": "#C103-1024",
     "ja_term": "듣다",
-    "tw_translation": "聽\n\n㊟ 好用句子\n들어봤어요 (有聽過)",
+    "tw_translation": "聽\n\n㊟ 好用句子\n들어 본 적 있어요? (有聽過嗎)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -66001,7 +66001,7 @@
   {
     "id": "#C103-3155",
     "ja_term": "방해 | 妨害",
-    "tw_translation": "妨礙、干擾",
+    "tw_translation": "妨礙、干擾\n\n㊟ 常見搭配\n방해를 받다 (受到干擾)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -84079,7 +84079,7 @@
   {
     "id": "#C103-4079",
     "ja_term": "안내하다 | 案內하다",
-    "tw_translation": "引導、帶路、介紹",
+    "tw_translation": "引導、帶路、介紹\n\n㊟ 好用句子\n안내해 드릴게요 (我來幫您帶位)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -117037,7 +117037,7 @@
   {
     "id": "#C103-5717",
     "ja_term": "포인트 | point",
-    "tw_translation": "點數、要點",
+    "tw_translation": "點數、要點\n\n㊟ 常見搭配\n포인트 적립(集點)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -125967,5 +125967,89 @@
     "pos": "名詞",
     "level": "初級",
     "row_index": 6147
+  },
+  {
+    "id": "#C103-6149",
+    "ja_term": "적립 | 積立",
+    "tw_translation": "累積、積點",
+    "reading": "",
+    "created_at": "2026-11-27",
+    "recommendations": [
+      "적극 | 積極",
+      "적극적 | 積極的",
+      "저축 | 貯蓄",
+      "입금 | 入金",
+      "결제 | 決濟"
+    ],
+    "subtitle": "積立",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6148
+  },
+  {
+    "id": "#C103-6150",
+    "ja_term": "완료 | 完了",
+    "tw_translation": "完成、完畢",
+    "reading": "",
+    "created_at": "2026-11-27",
+    "recommendations": [
+      "완벽 | 完璧",
+      "완성 | 完成",
+      "완전 | 完全",
+      "결말 | 結末",
+      "합격 | 合格"
+    ],
+    "subtitle": "完了",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6149
+  },
+  {
+    "id": "#C103-6151",
+    "ja_term": "상단 | 上端",
+    "tw_translation": "上方、頂端、上端",
+    "reading": "",
+    "created_at": "2026-11-27",
+    "recommendations": [
+      "최상 | 最上",
+      "옥상 | 屋上",
+      "상류 | 上流",
+      "상반기 | 上半期",
+      "상 | 上"
+    ],
+    "subtitle": "上端",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6150
+  },
+  {
+    "id": "#C103-6152",
+    "ja_term": "빨대",
+    "tw_translation": "吸管",
+    "reading": "",
+    "created_at": "2026-11-27",
+    "recommendations": [
+      "수저",
+      "숟가락",
+      "접시",
+      "뚜껑",
+      "찻잔 | 茶盞"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6151
   }
 ]
