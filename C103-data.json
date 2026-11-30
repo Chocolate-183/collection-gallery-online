@@ -8414,7 +8414,7 @@
   {
     "id": "#C103-0402",
     "ja_term": "우유 | 牛乳",
-    "tw_translation": "牛奶",
+    "tw_translation": "牛奶\n\n㊟ 常見搭配\n흰 우유 (白牛奶)",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -9323,7 +9323,7 @@
   {
     "id": "#C103-0445",
     "ja_term": "이해 | 理解",
-    "tw_translation": "理解",
+    "tw_translation": "理解\n\n㊟ 好用句子\n이해해 주십시오 (請見諒)",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -10162,7 +10162,7 @@
   {
     "id": "#C103-0485",
     "ja_term": "잠시 | 暫時",
-    "tw_translation": "暫時",
+    "tw_translation": "暫時\n\n㊟ 常見搭配\n잠시 후 (稍後)",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -11449,7 +11449,7 @@
   {
     "id": "#C103-0546",
     "ja_term": "진심 | 眞心",
-    "tw_translation": "真心",
+    "tw_translation": "真心\n\n㊟ 常見搭配\n진심으로 환영합니다 (誠摯歡迎)",
     "reading": "",
     "created_at": "2026-09-17",
     "recommendations": [
@@ -17984,7 +17984,7 @@
   {
     "id": "#C103-0852",
     "ja_term": "카드 | card",
-    "tw_translation": "卡片 (常指信用卡 신용카드)",
+    "tw_translation": "卡片 (常指信用卡 신용카드)\n\n㊟ 好用句子\n카드 넣어 주세요 (請插入信用卡)\n카드 챙겨 주세요 (這是您的卡片，請收好)",
     "reading": "",
     "created_at": "2026-09-21",
     "recommendations": [
@@ -18421,7 +18421,8 @@
     "subtitle": "",
     "traditional_term": "",
     "tags": [
-      "基礎100"
+      "基礎100",
+      "으脫落"
     ],
     "etymology": "固有語",
     "pos": "形容詞",
@@ -18443,7 +18444,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -18464,7 +18467,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -18619,7 +18624,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -18682,7 +18689,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -18753,7 +18762,7 @@
   },
   {
     "id": "#C103-0888",
-    "ja_term": "가지",
+    "ja_term": "가지 | (依存名詞)",
     "tw_translation": "種、類",
     "reading": "",
     "created_at": "2026-09-29",
@@ -18764,7 +18773,7 @@
       "다양 | 多樣",
       "몇"
     ],
-    "subtitle": "",
+    "subtitle": "(依存名詞)",
     "traditional_term": "",
     "tags": [],
     "etymology": "固有語",
@@ -19062,7 +19071,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄷ不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "初級",
@@ -19082,7 +19093,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "初級",
@@ -19250,7 +19263,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "初級",
@@ -19272,7 +19287,8 @@
     "subtitle": "",
     "traditional_term": "",
     "tags": [
-      "基礎100"
+      "基礎100",
+      "ㅂ不規則"
     ],
     "etymology": "固有語",
     "pos": "形容詞",
@@ -19315,7 +19331,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "으脫落"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -19739,7 +19757,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅎ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -19991,7 +20011,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "으脫落"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -20054,7 +20076,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -20203,7 +20227,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "으脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "初級",
@@ -20352,7 +20378,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "으脫落"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -20861,7 +20889,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "初級",
@@ -21054,7 +21084,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -21200,7 +21232,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -21306,7 +21340,8 @@
     "subtitle": "",
     "traditional_term": "",
     "tags": [
-      "基礎100"
+      "基礎100",
+      "ㅂ不規則"
     ],
     "etymology": "固有語",
     "pos": "形容詞",
@@ -21435,7 +21470,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "初級",
@@ -21633,7 +21670,7 @@
   {
     "id": "#C103-1024",
     "ja_term": "듣다",
-    "tw_translation": "聽\n\n㊟ 好用句子\n들어봤어요 (有聽過)",
+    "tw_translation": "聽\n\n㊟ 好用句子\n들어 본 적이 있어요? (有聽過嗎)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -21646,7 +21683,8 @@
     "subtitle": "",
     "traditional_term": "",
     "tags": [
-      "基礎100"
+      "基礎100",
+      "ㄷ不規則"
     ],
     "etymology": "固有語",
     "pos": "動詞",
@@ -21668,7 +21706,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "初級",
@@ -22006,7 +22046,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "初級",
@@ -22092,7 +22134,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "初級",
@@ -22262,7 +22306,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -22348,7 +22394,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -22496,7 +22544,8 @@
     "subtitle": "",
     "traditional_term": "",
     "tags": [
-      "基礎100"
+      "基礎100",
+      "르不規則"
     ],
     "etymology": "固有語",
     "pos": "動詞",
@@ -22644,7 +22693,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -22728,7 +22779,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄷ不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "初級",
@@ -22901,7 +22954,8 @@
     "subtitle": "",
     "traditional_term": "",
     "tags": [
-      "基礎100"
+      "基礎100",
+      "으脫落"
     ],
     "etymology": "固有語",
     "pos": "形容詞",
@@ -23007,7 +23061,8 @@
     "subtitle": "",
     "traditional_term": "",
     "tags": [
-      "基礎100"
+      "基礎100",
+      "ㅂ不規則"
     ],
     "etymology": "固有語",
     "pos": "形容詞",
@@ -23413,7 +23468,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "初級",
@@ -23560,7 +23617,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "初級",
@@ -23667,7 +23726,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -23957,7 +24018,7 @@
   {
     "id": "#C103-1133",
     "ja_term": "살다",
-    "tw_translation": "住、生活",
+    "tw_translation": "住、生活\n\n㊟ 好用句子\n살려 주세요 (救救我!)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -23970,7 +24031,8 @@
     "subtitle": "",
     "traditional_term": "",
     "tags": [
-      "基礎100"
+      "基礎100",
+      "ㄹ脫落"
     ],
     "etymology": "固有語",
     "pos": "動詞",
@@ -24396,7 +24458,8 @@
     "subtitle": "",
     "traditional_term": "",
     "tags": [
-      "基礎100"
+      "基礎100",
+      "ㅂ不規則"
     ],
     "etymology": "固有語",
     "pos": "形容詞",
@@ -24439,7 +24502,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "으脫落"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -24712,7 +24777,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -24754,7 +24821,9 @@
     ],
     "subtitle": "(動詞)",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "으脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "初級",
@@ -24775,7 +24844,9 @@
     ],
     "subtitle": "(形容詞)",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "으脫落"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -25061,7 +25132,7 @@
   {
     "id": "#C103-1185",
     "ja_term": "아침",
-    "tw_translation": "早上\n\n㊟ 常見搭配\n이른 아침 (一大早)",
+    "tw_translation": "早上\n\n㊟ 常見搭配\n이른 아침 (一大早)\n\n㊟ 好用句子\n아침이 밝았습니다 (天亮了)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -25097,7 +25168,8 @@
     "subtitle": "",
     "traditional_term": "",
     "tags": [
-      "基礎100"
+      "基礎100",
+      "으脫落"
     ],
     "etymology": "固有語",
     "pos": "形容詞",
@@ -25170,7 +25242,7 @@
   {
     "id": "#C103-1190",
     "ja_term": "안내 | 案內",
-    "tw_translation": "引導、詢問處",
+    "tw_translation": "引導、詢問處\n\n㊟ 好用句子\n안내에 따르다 (遵循指示)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -25246,7 +25318,8 @@
     "subtitle": "",
     "traditional_term": "",
     "tags": [
-      "基礎100"
+      "基礎100",
+      "ㄹ脫落"
     ],
     "etymology": "固有語",
     "pos": "動詞",
@@ -25417,7 +25490,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅎ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -25439,7 +25514,8 @@
     "subtitle": "",
     "traditional_term": "",
     "tags": [
-      "基礎100"
+      "基礎100",
+      "ㅂ不規則"
     ],
     "etymology": "固有語",
     "pos": "形容詞",
@@ -25934,7 +26010,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "初級",
@@ -26467,7 +26545,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "初級",
@@ -28598,7 +28678,8 @@
     "subtitle": "",
     "traditional_term": "",
     "tags": [
-      "基礎100"
+      "基礎100",
+      "ㅂ不規則"
     ],
     "etymology": "固有語",
     "pos": "形容詞",
@@ -28894,7 +28975,8 @@
     "subtitle": "",
     "traditional_term": "",
     "tags": [
-      "基礎100"
+      "基礎100",
+      "으脫落"
     ],
     "etymology": "固有語",
     "pos": "形容詞",
@@ -29147,7 +29229,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "初級",
@@ -29594,7 +29678,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -29909,7 +29995,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -30266,7 +30354,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅎ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -30434,7 +30524,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "初級",
@@ -30602,7 +30694,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -30644,7 +30738,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -30748,7 +30844,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -31272,7 +31370,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -31736,7 +31836,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -32030,7 +32132,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -32302,7 +32406,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -33429,7 +33535,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -33842,7 +33950,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -34879,7 +34989,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -35093,7 +35205,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -35151,7 +35265,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -35911,7 +36027,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -37039,7 +37157,9 @@
     ],
     "subtitle": "高級스럽다",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "混種語",
     "pos": "形容詞",
     "level": "高級",
@@ -37503,7 +37623,9 @@
     ],
     "subtitle": "苦痛스럽다",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "混種語",
     "pos": "形容詞",
     "level": "高級",
@@ -37901,7 +38023,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -39341,7 +39465,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -39825,7 +39951,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -40944,7 +41072,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -42141,7 +42271,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -43338,7 +43470,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅅ不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -43863,7 +43997,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -44346,7 +44482,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -45060,7 +45198,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -45228,7 +45368,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄷ不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -46068,7 +46210,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -46320,7 +46464,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -46467,7 +46613,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -46908,7 +47056,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "初級",
@@ -47013,7 +47163,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -47370,7 +47522,9 @@
     ],
     "subtitle": "(動詞)",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅅ不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -47454,7 +47608,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -48713,7 +48869,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅎ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -49175,7 +49333,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -49385,7 +49545,9 @@
     ],
     "subtitle": "農事짓다",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅅ不規則"
+    ],
     "etymology": "混種語",
     "pos": "動詞",
     "level": "高級",
@@ -49679,7 +49841,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -49889,7 +50053,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -49994,7 +50160,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -51443,7 +51611,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "으脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -53185,7 +53355,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -53206,7 +53378,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -53437,7 +53611,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -54339,7 +54515,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -54549,7 +54727,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅎ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -55305,7 +55485,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -55452,7 +55634,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -55641,7 +55825,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -55704,7 +55890,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "으脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -55935,7 +56123,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -56019,7 +56209,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "으脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -56669,7 +56861,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "으脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -57047,7 +57241,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -57089,7 +57285,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -57172,7 +57370,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -57487,7 +57687,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -57655,7 +57857,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -57697,7 +57901,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -57739,7 +57945,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -57760,7 +57968,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -57781,7 +57991,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "으脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -58557,7 +58769,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -59333,7 +59547,9 @@
     ],
     "subtitle": "滿足스럽다",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "混種語",
     "pos": "形容詞",
     "level": "高級",
@@ -59983,7 +60199,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -60256,7 +60474,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -60277,7 +60497,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -60298,7 +60520,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -61242,7 +61466,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -61263,7 +61489,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "으脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -61578,7 +61806,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -61620,7 +61850,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -62145,7 +62377,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -62313,7 +62547,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -62919,7 +63155,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -63209,7 +63447,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -63751,7 +63991,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -63835,7 +64077,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -64191,7 +64435,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -66001,7 +66247,7 @@
   {
     "id": "#C103-3155",
     "ja_term": "방해 | 妨害",
-    "tw_translation": "妨礙、干擾",
+    "tw_translation": "妨礙、干擾\n\n㊟ 常見搭配\n방해를 받다 (受到干擾)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -66135,7 +66381,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "으脫落"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -66218,7 +66466,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -66648,7 +66898,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -66816,7 +67068,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -67472,7 +67726,9 @@
     ],
     "subtitle": "別다르다",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "混種語",
     "pos": "形容詞",
     "level": "高級",
@@ -67533,7 +67789,9 @@
     ],
     "subtitle": "病들다",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "混種語",
     "pos": "動詞",
     "level": "中級",
@@ -68959,7 +69217,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -70576,7 +70836,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅅ不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -70618,7 +70880,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -71489,7 +71753,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -71799,7 +72065,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅎ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -71819,7 +72087,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -72340,7 +72610,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -74319,7 +74591,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -74478,7 +74752,9 @@
     ],
     "subtitle": "色다르다",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "混種語",
     "pos": "形容詞",
     "level": "高級",
@@ -74977,7 +75253,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -75248,7 +75526,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -75266,7 +75546,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -77937,7 +78219,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -80183,7 +80467,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -81591,7 +81877,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄷ不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -82711,7 +82999,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -82914,7 +83204,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -83179,7 +83471,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -83554,7 +83848,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅎ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -83678,7 +83974,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -84079,7 +84377,7 @@
   {
     "id": "#C103-4079",
     "ja_term": "안내하다 | 案內하다",
-    "tw_translation": "引導、帶路、介紹",
+    "tw_translation": "引導、帶路、介紹\n\n㊟ 好用句子\n안내해 드릴게요 (我來幫您帶位)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -84374,7 +84672,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -84560,7 +84860,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄷ不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -84983,7 +85285,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "으脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -85371,7 +85675,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -86280,7 +86586,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -86659,7 +86967,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -89783,7 +90093,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "初級",
@@ -90388,7 +90700,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -91585,7 +91899,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -94198,7 +94514,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -94585,7 +94903,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅎ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -94622,7 +94942,9 @@
     ],
     "subtitle": "利롭다",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "混種語",
     "pos": "形容詞",
     "level": "高級",
@@ -94681,7 +95003,9 @@
     ],
     "subtitle": "(動詞)",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "러不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -94700,7 +95024,9 @@
     ],
     "subtitle": "(形容詞)",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -97223,7 +97549,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅅ不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -97242,7 +97570,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "으脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -97572,7 +97902,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -97611,7 +97943,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -97827,7 +98161,9 @@
     ],
     "subtitle": "自然스럽다",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "混種語",
     "pos": "形容詞",
     "level": "中級",
@@ -97959,7 +98295,9 @@
     ],
     "subtitle": "自由롭다",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "混種語",
     "pos": "形容詞",
     "level": "中級",
@@ -98488,7 +98826,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -98530,7 +98870,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "으脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -98571,7 +98913,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -99833,7 +100177,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅎ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -99947,7 +100293,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -100927,7 +101275,7 @@
   {
     "id": "#C103-4942",
     "ja_term": "전자 | 電子",
-    "tw_translation": "電子",
+    "tw_translation": "電子\n\n㊟ 常見搭配\n전자 담배 (電子菸)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -101752,7 +102100,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅅ不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -103411,7 +103761,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅎ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -103495,7 +103847,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -103600,7 +103954,9 @@
     ],
     "subtitle": "操心스럽다",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "混種語",
     "pos": "形容詞",
     "level": "中級",
@@ -103894,7 +104250,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -105238,7 +105596,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -105280,7 +105640,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -105322,7 +105684,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -105973,7 +106337,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "初級",
@@ -106645,7 +107011,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -108367,7 +108735,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅅ不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -108451,7 +108821,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -108481,7 +108853,7 @@
   {
     "id": "#C103-5304",
     "ja_term": "짧다",
-    "tw_translation": "短",
+    "tw_translation": "短的",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -108703,7 +109075,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -108871,7 +109245,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -111307,7 +111683,9 @@
     ],
     "subtitle": "村스럽다",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "混種語",
     "pos": "形容詞",
     "level": "高級",
@@ -112725,7 +113103,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "으脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -113280,7 +113660,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅎ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -114153,7 +114535,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "르不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -114606,7 +114990,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -115673,7 +116059,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -115901,7 +116289,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅎ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -116925,7 +117315,9 @@
     ],
     "subtitle": "平和롭다",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "混種語",
     "pos": "形容詞",
     "level": "高級",
@@ -117037,7 +117429,7 @@
   {
     "id": "#C103-5717",
     "ja_term": "포인트 | point",
-    "tw_translation": "點數、要點",
+    "tw_translation": "點數、要點\n\n㊟ 常見搭配\n포인트 적립(集點)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -117442,7 +117834,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "우不規則"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -117463,7 +117857,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "러不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -117524,7 +117920,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -118447,7 +118845,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅎ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -120099,7 +120499,9 @@
     ],
     "subtitle": "害롭다",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "混種語",
     "pos": "形容詞",
     "level": "高級",
@@ -123404,7 +123806,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㄹ脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "中級",
@@ -123613,7 +124017,9 @@
     ],
     "subtitle": "興味롭다",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "混種語",
     "pos": "形容詞",
     "level": "高級",
@@ -123843,7 +124249,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "高級",
@@ -123906,7 +124314,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "으脫落"
+    ],
     "etymology": "固有語",
     "pos": "動詞",
     "level": "高級",
@@ -124816,7 +125226,7 @@
   {
     "id": "#C103-6094",
     "ja_term": "예능 | 藝能",
-    "tw_translation": "綜藝、演藝",
+    "tw_translation": "綜藝、演藝\n\n㊟ 常見搭配\n예능 프로그램 (綜藝節目)",
     "reading": "",
     "created_at": "2026-11-13",
     "recommendations": [
@@ -124933,7 +125343,9 @@
     ],
     "subtitle": "",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅂ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -125332,7 +125744,9 @@
     ],
     "subtitle": "(形容詞)",
     "traditional_term": "",
-    "tags": [],
+    "tags": [
+      "ㅅ不規則"
+    ],
     "etymology": "固有語",
     "pos": "形容詞",
     "level": "中級",
@@ -125967,5 +126381,740 @@
     "pos": "名詞",
     "level": "初級",
     "row_index": 6147
+  },
+  {
+    "id": "#C103-6149",
+    "ja_term": "적립 | 積立",
+    "tw_translation": "累積、積點",
+    "reading": "",
+    "created_at": "2026-11-27",
+    "recommendations": [
+      "적극 | 積極",
+      "적극적 | 積極的",
+      "저축 | 貯蓄",
+      "입금 | 入金",
+      "결제 | 決濟"
+    ],
+    "subtitle": "積立",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6148
+  },
+  {
+    "id": "#C103-6150",
+    "ja_term": "완료 | 完了",
+    "tw_translation": "完成、完畢",
+    "reading": "",
+    "created_at": "2026-11-27",
+    "recommendations": [
+      "완벽 | 完璧",
+      "완성 | 完成",
+      "완전 | 完全",
+      "결말 | 結末",
+      "합격 | 合格"
+    ],
+    "subtitle": "完了",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6149
+  },
+  {
+    "id": "#C103-6151",
+    "ja_term": "상단 | 上端",
+    "tw_translation": "上方、頂端、上端",
+    "reading": "",
+    "created_at": "2026-11-27",
+    "recommendations": [
+      "최상 | 最上",
+      "옥상 | 屋上",
+      "상류 | 上流",
+      "상반기 | 上半期",
+      "상 | 上"
+    ],
+    "subtitle": "上端",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6150
+  },
+  {
+    "id": "#C103-6152",
+    "ja_term": "빨대",
+    "tw_translation": "吸管",
+    "reading": "",
+    "created_at": "2026-11-27",
+    "recommendations": [
+      "수저",
+      "숟가락",
+      "접시",
+      "뚜껑",
+      "찻잔 | 茶盞"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6151
+  },
+  {
+    "id": "#C103-6153",
+    "ja_term": "꼬다",
+    "tw_translation": "扭、擰、搓；刁難、故意找麻煩",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "꺾다",
+      "굽히다",
+      "비비다",
+      "괴롭히다",
+      "풀어지다"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "動詞",
+    "level": "高級",
+    "row_index": 6152
+  },
+  {
+    "id": "#C103-6154",
+    "ja_term": "빵집",
+    "tw_translation": "麵包店",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "가게",
+      "서점 | 書店",
+      "식당 | 食堂",
+      "편의점 | 便宜店",
+      "빵 | pão"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "混種語",
+    "pos": "名詞",
+    "level": "初級",
+    "row_index": 6153
+  },
+  {
+    "id": "#C103-6155",
+    "ja_term": "상해 | 上海",
+    "tw_translation": "上海（中國地名）",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "해운대 | 海雲臺",
+      "대만 | 臺灣",
+      "부산 | 釜山",
+      "경주 | 慶州",
+      "인천 | 仁川"
+    ],
+    "subtitle": "上海",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6154
+  },
+  {
+    "id": "#C103-6156",
+    "ja_term": "탑승 | 搭乘",
+    "tw_translation": "搭乘、乘坐",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "승객 | 乘客",
+      "승용차 | 乘用車",
+      "국내선 | 國內線",
+      "국제선 | 國際線",
+      "열차 | 列車"
+    ],
+    "subtitle": "搭乘",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6155
+  },
+  {
+    "id": "#C103-6157",
+    "ja_term": "종량제",
+    "tw_translation": "從量制、按量計費制（如垃圾袋隨袋徵收制）",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "분량 | 分量",
+      "대량 | 大量",
+      "강수량 | 降水量",
+      "제한 | 制限",
+      "통제 | 統制"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6156
+  },
+  {
+    "id": "#C103-6158",
+    "ja_term": "내장 | 內臟",
+    "tw_translation": "內臟",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "내부 | 內部",
+      "내과 | 內科",
+      "교내 | 校內",
+      "내적 | 內的",
+      "내외 | 內外"
+    ],
+    "subtitle": "內臟",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6157
+  },
+  {
+    "id": "#C103-6159",
+    "ja_term": "가면 | 假面",
+    "tw_translation": "面具",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "가상 | 假想",
+      "정면 | 正面",
+      "표면 | 表面",
+      "장면 | 場面",
+      "화면 | 畫面"
+    ],
+    "subtitle": "假面",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6158
+  },
+  {
+    "id": "#C103-6160",
+    "ja_term": "요원 | 要員",
+    "tw_translation": "要員、特工、工作人員",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "위원 | 委員",
+      "연구원 | 硏究員",
+      "인원 | 人員",
+      "선원 | 船員",
+      "위원장 | 委員長"
+    ],
+    "subtitle": "要員",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6159
+  },
+  {
+    "id": "#C103-6161",
+    "ja_term": "술래",
+    "tw_translation": "鬼（捉迷藏等遊戲中抓人的人）",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "꼬마",
+      "도둑",
+      "장난",
+      "거짓말",
+      "귀신 | 鬼神"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6160
+  },
+  {
+    "id": "#C103-6162",
+    "ja_term": "전진 | 前進",
+    "tw_translation": "前進",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "승진 | 昇進",
+      "진행 | 進行",
+      "전후 | 前後",
+      "직전 | 直前",
+      "이전 | 以前"
+    ],
+    "subtitle": "前進",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6161
+  },
+  {
+    "id": "#C103-6163",
+    "ja_term": "감지 | 感知",
+    "tw_translation": "感知、感應、察覺",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "감각 | 感覺",
+      "지각 | 知覺",
+      "예감 | 豫感",
+      "실감 | 實感",
+      "감수성 | 感受性"
+    ],
+    "subtitle": "感知",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6162
+  },
+  {
+    "id": "#C103-6164",
+    "ja_term": "결승선 | 決勝線",
+    "tw_translation": "終點線、決勝線",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "결승 | 決勝",
+      "우승 | 優勝",
+      "승부 | 勝負",
+      "직선 | 直線",
+      "선 | 線"
+    ],
+    "subtitle": "決勝線",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6163
+  },
+  {
+    "id": "#C103-6165",
+    "ja_term": "도열 | 堵列",
+    "tw_translation": "列隊、排成一列",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "단체전 | 團體戰",
+      "장군 | 將軍",
+      "배정 | 配定",
+      "성형 | 成形",
+      "박력 | 迫力"
+    ],
+    "subtitle": "堵列",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6164
+  },
+  {
+    "id": "#C103-6166",
+    "ja_term": "삼각형 | 三角形",
+    "tw_translation": "三角形",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "형태 | 形態",
+      "인형 | 人形",
+      "대형 | 大型",
+      "소형 | 小型",
+      "외모 | 外貌"
+    ],
+    "subtitle": "三角形",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6165
+  },
+  {
+    "id": "#C103-6167",
+    "ja_term": "단체전 | 團體戰",
+    "tw_translation": "團體賽、團體戰",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "장군 | 將軍",
+      "개인기 | 個人技",
+      "배정 | 配定",
+      "박력 | 迫力",
+      "도열 | 堵列"
+    ],
+    "subtitle": "團體戰",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6166
+  },
+  {
+    "id": "#C103-6168",
+    "ja_term": "완주 | 完走",
+    "tw_translation": "跑完全程、完賽",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "결승 | 決勝",
+      "결승선 | 決勝線",
+      "우승 | 優勝",
+      "승부 | 勝負",
+      "육상 | 陸上"
+    ],
+    "subtitle": "完走",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6167
+  },
+  {
+    "id": "#C103-6169",
+    "ja_term": "편식 | 偏食",
+    "tw_translation": "偏食、挑食",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "간식 | 間食",
+      "한식 | 韓食",
+      "양식 | 洋食",
+      "중식 | 中食",
+      "일식 | 日食"
+    ],
+    "subtitle": "偏食",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6168
+  },
+  {
+    "id": "#C103-6170",
+    "ja_term": "가지 | (名詞)",
+    "tw_translation": "茄子",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "딸기",
+      "수박",
+      "참외",
+      "감",
+      "김치"
+    ],
+    "subtitle": "(名詞)",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "名詞",
+    "level": "初級",
+    "row_index": 6169
+  },
+  {
+    "id": "#C103-6171",
+    "ja_term": "고수",
+    "tw_translation": "香菜",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "조미료 | 調味料",
+      "곡식 | 穀食",
+      "농산물 | 農産物",
+      "식료품 | 食料品",
+      "음식물 | 飮食物"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6170
+  },
+  {
+    "id": "#C103-6172",
+    "ja_term": "검진 | 檢診",
+    "tw_translation": "健檢、診療檢查",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "진단 | 診斷",
+      "진료 | 診療",
+      "진찰 | 診察",
+      "점검 | 點檢",
+      "검토 | 檢討"
+    ],
+    "subtitle": "檢診",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6171
+  },
+  {
+    "id": "#C103-6173",
+    "ja_term": "건강검진 | 健康檢診",
+    "tw_translation": "健康檢查",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "검사 | 檢査",
+      "수술 | 手術",
+      "질병 | 疾病",
+      "신체 | 身體",
+      "체온 | 體溫"
+    ],
+    "subtitle": "健康檢診",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6172
+  },
+  {
+    "id": "#C103-6174",
+    "ja_term": "절편 | 切片",
+    "tw_translation": "切糕（韓式傳統年糕）；切片",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "다도 | 茶道",
+      "극세사 | 極細絲",
+      "모공 | 毛孔",
+      "성형 | 成形",
+      "배정 | 配定"
+    ],
+    "subtitle": "切片",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6173
+  },
+  {
+    "id": "#C103-6175",
+    "ja_term": "쌍꺼풀 | 雙꺼풀",
+    "tw_translation": "雙眼皮",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "눈썹",
+      "속눈썹",
+      "눈동자 | 눈瞳子",
+      "이마",
+      "입술"
+    ],
+    "subtitle": "雙꺼풀",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "混種語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6174
+  },
+  {
+    "id": "#C103-6176",
+    "ja_term": "속눈썹",
+    "tw_translation": "睫毛、眼睫毛",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "눈썹",
+      "이마",
+      "입술",
+      "볼",
+      "턱"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6175
+  },
+  {
+    "id": "#C103-6177",
+    "ja_term": "얼굴형 | 얼굴型",
+    "tw_translation": "臉型",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "모공 | 毛孔",
+      "성형 | 成形",
+      "비주얼 | visual",
+      "메이크업 | makeup",
+      "패딩 | padding"
+    ],
+    "subtitle": "얼굴型",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "混種語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6176
+  },
+  {
+    "id": "#C103-6178",
+    "ja_term": "셀카 | self camera",
+    "tw_translation": "自拍、自拍照",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "아이폰 | iPhone",
+      "스마트폰 | smartphone",
+      "비주얼 | visual",
+      "메이크업 | makeup",
+      "패딩 | padding"
+    ],
+    "subtitle": "self camera",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "外來語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6177
+  },
+  {
+    "id": "#C103-6179",
+    "ja_term": "앞머리",
+    "tw_translation": "瀏海",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "머리",
+      "얼굴",
+      "눈",
+      "코",
+      "입"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "名詞",
+    "level": "初級",
+    "row_index": 6178
+  },
+  {
+    "id": "#C103-6180",
+    "ja_term": "생동감 | 生動感",
+    "tw_translation": "生動感、活力",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "생기 | 生氣",
+      "실감 | 實感",
+      "감각 | 感覺",
+      "쾌감 | 快感",
+      "감수성 | 感受性"
+    ],
+    "subtitle": "生動感",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6179
+  },
+  {
+    "id": "#C103-6181",
+    "ja_term": "패딩 | padding",
+    "tw_translation": "羽絨衣",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "메이크업 | makeup",
+      "비주얼 | visual",
+      "셀카 | self camera",
+      "블랙 | black",
+      "화이트 | white"
+    ],
+    "subtitle": "padding",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "外來語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6180
+  },
+  {
+    "id": "#C103-6182",
+    "ja_term": "느긋하다",
+    "tw_translation": "悠閒、從容、不慌不忙",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "고요하다",
+      "넉넉하다",
+      "포근하다",
+      "따스하다",
+      "번거롭다"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "形容詞",
+    "level": "高級",
+    "row_index": 6181
+  },
+  {
+    "id": "#C103-6183",
+    "ja_term": "날씬하다",
+    "tw_translation": "苗條的",
+    "reading": "",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "예쁘다",
+      "아름답다",
+      "귀엽다",
+      "가볍다",
+      "무겁다"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "形容詞",
+    "level": "初級",
+    "row_index": 6182
   }
 ]

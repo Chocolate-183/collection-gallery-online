@@ -42378,7 +42378,7 @@
   {
     "id": "#C101-2006",
     "ja_term": "紙飛行機",
-    "tw_translation": "紙飛機（用紙摺成的玩具飛機）",
+    "tw_translation": "紙飛機",
     "reading": "かみひこうき",
     "created_at": "2026-11-23",
     "recommendations": [
@@ -42420,7 +42420,7 @@
   {
     "id": "#C101-2008",
     "ja_term": "蝗害",
-    "tw_translation": "蝗害、蝗災（大量蝗蟲引發的農作物嚴重災害）",
+    "tw_translation": "蝗害、蝗災",
     "reading": "こうがい",
     "created_at": "2026-11-23",
     "recommendations": [
@@ -42441,7 +42441,7 @@
   {
     "id": "#C101-2009",
     "ja_term": "砦",
-    "tw_translation": "堡壘、要塞（軍事防禦據點，亦常引申為最後的防線或後盾）",
+    "tw_translation": "堡壘、要塞",
     "reading": "とりで",
     "created_at": "2026-11-23",
     "recommendations": [
@@ -42462,7 +42462,7 @@
   {
     "id": "#C101-2010",
     "ja_term": "脱税",
-    "tw_translation": "逃漏稅（以違法手段隱匿所得或規避繳稅義務）",
+    "tw_translation": "逃漏稅",
     "reading": "だつぜい",
     "created_at": "2026-11-23",
     "recommendations": [
@@ -42504,7 +42504,7 @@
   {
     "id": "#C101-2012",
     "ja_term": "下痢",
-    "tw_translation": "拉肚子、腹瀉（排便頻繁且稀薄的消化道症狀）",
+    "tw_translation": "拉肚子、腹瀉",
     "reading": "げり",
     "created_at": "2026-11-23",
     "recommendations": [
@@ -42521,5 +42521,152 @@
     "pos": "",
     "level": "",
     "row_index": 2011
+  },
+  {
+    "id": "#C101-2013",
+    "ja_term": "結託",
+    "tw_translation": "勾結、串通（互相串通合作，常用於共謀不正當或不法之事）",
+    "reading": "けったく",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "癒着関係",
+      "黒幕",
+      "隠蔽",
+      "買収",
+      "協力者"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2012
+  },
+  {
+    "id": "#C101-2014",
+    "ja_term": "反故",
+    "tw_translation": "毀約",
+    "reading": "ほご",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "約束",
+      "口約束",
+      "関係解消",
+      "裏切者",
+      "破綻"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2013
+  },
+  {
+    "id": "#C101-2015",
+    "ja_term": "高認",
+    "tw_translation": "高中同等學力鑑定考試（「高等學校畢業程度認定試驗」的簡稱）",
+    "reading": "こうにん",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "高校",
+      "高等学校",
+      "通信制高校",
+      "中卒",
+      "受験勉強"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2014
+  },
+  {
+    "id": "#C101-2016",
+    "ja_term": "特撮",
+    "tw_translation": "特攝、特攝片（使用特殊攝影與模型特效拍攝的影視作品，如假面騎士、超人力霸王等）",
+    "reading": "とくさつ",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "実写",
+      "映画",
+      "番組",
+      "剣戟映画",
+      "子供向"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2015
+  },
+  {
+    "id": "#C101-2017",
+    "ja_term": "郵便局",
+    "tw_translation": "郵局",
+    "reading": "ゆうびんきょく",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "手紙",
+      "配達",
+      "宅配便",
+      "口座",
+      "振込"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2016
+  },
+  {
+    "id": "#C101-2018",
+    "ja_term": "当選番号",
+    "tw_translation": "中獎號碼",
+    "reading": "とうせんばんごう",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "払戻金",
+      "賞金",
+      "確率",
+      "倍率",
+      "馬券"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2017
+  },
+  {
+    "id": "#C101-2019",
+    "ja_term": "山師",
+    "tw_translation": "投機客、騙子 / 探礦師",
+    "reading": "やまし",
+    "created_at": "2026-11-30",
+    "recommendations": [
+      "詐欺師",
+      "地面師",
+      "個人投資家",
+      "株取引",
+      "先物取引"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2018
   }
 ]
