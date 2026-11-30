@@ -1,7 +1,7 @@
 /**
  * C103 verb/adjective conjugations — Dongsa Work / Professional view.
  */
-import { POS_TABS } from './constants.js';
+import { POS_TABS, IRREGULAR_TABS, HANGUL_SYLLABLE } from './constants.js';
 import { getExhibitHangulHeadword } from './utils.js';
 
 const CONJUGATABLE_POS = [POS_TABS.VERB, POS_TABS.ADJECTIVE];
@@ -31,6 +31,96 @@ function pickForms(values, indexes, labels) {
 
 export function isConjugatableRecord(record) {
   return Boolean(record) && CONJUGATABLE_POS.includes(String(record.pos || '').trim());
+}
+
+/* ------------------------------------------------------------------ */
+/* Lookup cache                                                       */
+/* ------------------------------------------------------------------ */
+
+const conjugationsByLemma = new Map();
+const irregularByLemma = new Map();
+
+/** Replaces the C103 conjugation lookup table. */
+export function replaceConjugationsCache(entries) {
+  conjugationsByLemma.clear();
+  irregularByLemma.clear();
+  (Array.isArray(entries) ? entries : []).forEach(entry => {
+    const lemma = String(entry?.lemma || '').trim();
+    if (lemma) conjugationsByLemma.set(lemma, entry);
+  });
+}
+
+export function findConjugationByLemma(lemma) {
+  const key = String(lemma || '').trim();
+  return (key && conjugationsByLemma.get(key)) || null;
+}
+
+/* ------------------------------------------------------------------ */
+/* Irregular conjugation (불규칙 활용)                                 */
+/* ------------------------------------------------------------------ */
+
+const HANGUL_FINALS = [
+  '', 'ㄱ', 'ㄲ', 'ㄳ', 'ㄴ', 'ㄵ', 'ㄶ', 'ㄷ', 'ㄹ', 'ㄺ', 'ㄻ', 'ㄼ', 'ㄽ', 'ㄾ',
+  'ㄿ', 'ㅀ', 'ㅁ', 'ㅂ', 'ㅄ', 'ㅅ', 'ㅆ', 'ㅇ', 'ㅈ', 'ㅊ', 'ㅋ', 'ㅌ', 'ㅍ', 'ㅎ'
+];
+
+/** Stem-final consonant classes whose 아/어 stem changes shape when irregular. */
+const FINAL_IRREGULAR_TABS = {
+  'ㄷ': IRREGULAR_TABS.D,
+  'ㅂ': IRREGULAR_TABS.B,
+  'ㅅ': IRREGULAR_TABS.S,
+  'ㅎ': IRREGULAR_TABS.H
+};
+
+/**
+ * Lemmas the Dongsa dump conjugates as irregular even though standard Korean
+ * keeps them regular (곧아 not 골아; 뒤따라 not 뒤딸라).
+ */
+const REGULAR_LEMMA_OVERRIDES = new Set(['곧다', '뒤따르다']);
+
+/** Final consonant (종성) of a Hangul syllable, '' when there is none. */
+function getFinalJamo(ch) {
+  const code = typeof ch === 'string' ? ch.codePointAt(0) : NaN;
+  if (!(code >= HANGUL_SYLLABLE.BASE && code <= HANGUL_SYLLABLE.END)) return null;
+  return HANGUL_FINALS[(code - HANGUL_SYLLABLE.BASE) % HANGUL_SYLLABLE.FINAL_COUNT];
+}
+
+/**
+ * Irregular class of a lemma, derived from its 아/어 form (present informal low).
+ * Returns an `IRREGULAR_TABS` class value (ㄷ / ㅂ / ㅅ / ㅎ / 르 / 러 / 우 / 여)
+ * or `null` for regular stems (including 으 탈락 / ㄹ 탈락, which stay regular).
+ */
+export function getIrregularClass(lemma, entry) {
+  const word = String(lemma || '').trim();
+  const present = entry?.present?.[0] ? String(entry.present[0]).trim() : '';
+  if (!word.endsWith('다') || !present) return null;
+  if (REGULAR_LEMMA_OVERRIDES.has(word)) return null;
+
+  const stem = word.slice(0, -1);
+  if (!stem) return null;
+  if (word.endsWith('하다')) return IRREGULAR_TABS.YEO;
+  if (word.endsWith('푸다') && present.startsWith(`${stem.slice(0, -1)}퍼`)) return IRREGULAR_TABS.U;
+
+  if (stem.endsWith('르')) {
+    if (present.startsWith(`${stem}러`)) return IRREGULAR_TABS.REO;
+    // 르 불규칙 adds a ㄹ 받침 to the syllable before 르 (모르다 → 몰라); 으 탈락 does not (따르다 → 따라).
+    const i = stem.length - 2;
+    const gainedRieul = i >= 0 && getFinalJamo(present[i]) === 'ㄹ' && getFinalJamo(stem[i]) !== 'ㄹ';
+    return gainedRieul && '라러'.includes(present[i + 1] || '') ? IRREGULAR_TABS.REU : null;
+  }
+
+  const tab = FINAL_IRREGULAR_TABS[getFinalJamo(stem.slice(-1))];
+  return tab && !present.startsWith(stem) ? tab : null;
+}
+
+/** Memoized irregular class for a Hangul lemma using the cached dump. */
+export function getIrregularClassByLemma(lemma) {
+  const key = String(lemma || '').trim();
+  if (!key) return null;
+  if (!irregularByLemma.has(key)) {
+    irregularByLemma.set(key, getIrregularClass(key, findConjugationByLemma(key)));
+  }
+  return irregularByLemma.get(key);
 }
 
 export function getConjugationLemma(recordOrTerm) {

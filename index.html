@@ -792,6 +792,23 @@
               <button class="awsui-tab" data-tab="公司名" id="kind-company" onclick="selectKindTab('公司名', this)" style="display: none;">公司名</button>
             </div>
           </div>
+          <div class="awsui-filter-modal-section" id="filter-irregular-section" style="display: none;">
+            <div class="awsui-modal-section-title"><span>Irregular</span></div>
+            <div class="awsui-tabs awsui-filter-modal-tabs" id="irregular-tabs">
+              <button class="awsui-tab active" data-tab="ALL" onclick="selectIrregularTab('ALL', this)">不限</button>
+              <button class="awsui-tab" data-tab="ANY" onclick="selectIrregularTab('ANY', this)">不規則</button>
+              <button class="awsui-tab" data-tab="ㄷ" onclick="selectIrregularTab('ㄷ', this)">ㄷ不規則</button>
+              <button class="awsui-tab" data-tab="ㅂ" onclick="selectIrregularTab('ㅂ', this)">ㅂ不規則</button>
+              <button class="awsui-tab" data-tab="ㅅ" onclick="selectIrregularTab('ㅅ', this)">ㅅ不規則</button>
+              <button class="awsui-tab irregular-tab-more" data-tab="ㅎ" onclick="selectIrregularTab('ㅎ', this)">ㅎ不規則</button>
+              <button class="awsui-tab irregular-tab-more" data-tab="르" onclick="selectIrregularTab('르', this)">르不規則</button>
+              <button class="awsui-tab irregular-tab-more" data-tab="러" onclick="selectIrregularTab('러', this)">러不規則</button>
+              <button class="awsui-tab irregular-tab-more" data-tab="우" onclick="selectIrregularTab('우', this)">우不規則</button>
+              <button class="awsui-tab irregular-tab-more" data-tab="여" onclick="selectIrregularTab('여', this)">여不規則</button>
+              <button type="button" class="awsui-pos-show-more" id="irregular-show-more" onclick="showMoreIrregularTabs()">more</button>
+            </div>
+          </div>
+
           <div id="filter-combined-host"></div>
         </div>
 

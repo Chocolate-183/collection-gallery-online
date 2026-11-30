@@ -2,9 +2,9 @@
  * C103 Conjugation panel + mobile Item ⇄ Conjugation swipe pager.
  */
 import { store } from '../state.js';
-import { findConjugationByLemma } from '../data.js';
+
 import { escapeHtml, getTimers, isMobileViewport } from '../utils.js';
-import { getConjugationLemma, getWorkProfessionalRows, isConjugatableRecord } from '../conjugations.js';
+import { findConjugationByLemma, getConjugationLemma, getWorkProfessionalRows, isConjugatableRecord } from '../conjugations.js';
 import { syncHash, collectionHash, findRecordByRow, getActiveItemRowIndex, closeDescriptionModal, closeProfileModal } from './modal.js';
 
 const BUTTON_HOLD_MS = 420;

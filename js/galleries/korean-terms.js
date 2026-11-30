@@ -16,6 +16,7 @@ export default {
   hasEtymologyPosFilter: true,
   hasLevelFilter: true,
   hasNameCategoryFilter: true,
+  hasIrregularFilter: true,
   hiddenColumnIndexes: [2, 3],
   searchPlaceholder: '尋找展品...',
   curator: '巧克力',

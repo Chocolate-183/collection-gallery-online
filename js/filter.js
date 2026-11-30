@@ -1,10 +1,11 @@
 /**
  * Filtering, Search, Initial Matching, Sorting & Catalog Panels
  */
-import { KANA_RANGES, KANA_TABS, CATEGORY_TABS, ETYMOLOGY_TABS, POS_TABS, POS_EXTRA_TABS, LEVEL_TABS, categoryTabToTag, QUICK_FILTERS, QUICK_LEVEL_FILTERS, LENGTH_TABS, HANGUL_INITIAL_TABS, HANGUL_INITIAL_INDEX_TO_TAB, HANGUL_SYLLABLE, SORT_FIELDS, SORT_ORDERS, pageSizeTabValue, DEFAULT_PAGE_SIZE, SCRIPT_VARIANTS, DEFAULT_SCRIPT_VARIANT } from './constants.js';
+import { KANA_RANGES, KANA_TABS, CATEGORY_TABS, ETYMOLOGY_TABS, POS_TABS, POS_EXTRA_TABS, LEVEL_TABS, IRREGULAR_TABS, IRREGULAR_EXTRA_TABS, IRREGULAR_TAB_LABELS, categoryTabToTag, QUICK_FILTERS, QUICK_LEVEL_FILTERS, LENGTH_TABS, HANGUL_INITIAL_TABS, HANGUL_INITIAL_INDEX_TO_TAB, HANGUL_SYLLABLE, SORT_FIELDS, SORT_ORDERS, pageSizeTabValue, DEFAULT_PAGE_SIZE, SCRIPT_VARIANTS, DEFAULT_SCRIPT_VARIANT } from './constants.js';
 import { store } from './state.js';
 import { collectionsConfig } from './config.js';
 import { renderCards } from './components/cards.js';
+import { getConjugationLemma, getIrregularClassByLemma, isConjugatableRecord } from './conjugations.js';
 import { getExhibitFilterLength, getExhibitSubtitle, getExhibitDisplayTitle, formatExhibitTitleHtml, hasTag, isMobileViewport, getTimers } from './utils.js';
 
 /* ------------------------------------------------------------------ */
@@ -86,6 +87,22 @@ export function filterByCategory(records, categoryTab) {
   return tag ? records.filter(r => hasTag(r, tag)) : records;
 }
 
+/** Irregular class of a C103 verb/adjective record, from the conjugation dump. */
+export function getRecordIrregularClass(record) {
+  if (!isConjugatableRecord(record)) return null;
+  return getIrregularClassByLemma(getConjugationLemma(record));
+}
+
+/** C103 不規則活用: `ANY` keeps every irregular stem, a class tab keeps that class only. */
+export function filterByIrregular(records, irregularTab) {
+  if (!irregularTab || irregularTab === IRREGULAR_TABS.ALL) return records;
+  return records.filter(r => {
+    const irregular = getRecordIrregularClass(r);
+    if (!irregular) return false;
+    return irregularTab === IRREGULAR_TABS.ANY || irregular === irregularTab;
+  });
+}
+
 /* ------------------------------------------------------------------ */
 /* Sorting                                                            */
 /* ------------------------------------------------------------------ */
@@ -127,7 +144,7 @@ export function sortRecords(records, { sortField = SORT_FIELDS.STANDARD, sortOrd
 export function applyFiltersAndSort() {
   const {
     allRecords, searchQuery, currentLengthTab, currentInitialTab, etymologyTab, posTab,
-    levelTab, categoryTab, currentSortField, currentSortOrder, invalidTerm
+    levelTab, categoryTab, irregularTab, currentSortField, currentSortOrder, invalidTerm
   } = store.get();
 
   if (invalidTerm) {
@@ -142,6 +159,7 @@ export function applyFiltersAndSort() {
   result = filterByPos(result, posTab);
   result = filterByLevel(result, levelTab);
   result = filterByCategory(result, categoryTab);
+  result = filterByIrregular(result, irregularTab);
   result = filterByInitial(result, currentInitialTab);
   result = sortRecords(result, { sortField: currentSortField, sortOrder: currentSortOrder });
 
@@ -188,6 +206,9 @@ export const selectSortOrder = createTabSelector('currentSortOrder', '#sort-orde
 export const selectPosTab = createTabSelector('posTab', '#pos-tabs', tab => {
   if (POS_EXTRA_TABS.includes(tab)) showMorePosTabs();
 });
+export const selectIrregularTab = createTabSelector('irregularTab', '#irregular-tabs', tab => {
+  if (IRREGULAR_EXTRA_TABS.includes(tab)) showMoreIrregularTabs();
+});
 
 export function selectKindTab(tab, element) {
   createTabSelector('categoryTab', '#kind-tabs')(tab || CATEGORY_TABS.ALL, element);
@@ -219,13 +240,20 @@ export function selectScriptVariant(variant, element) {
   if (rec) titleElem.innerHTML = formatExhibitTitleHtml(getExhibitDisplayTitle(rec, next));
 }
 
-function setPosTabsExpanded(expanded) {
+function setTabsExpanded(tabsId, expandedClass, expanded) {
   if (typeof document === 'undefined') return;
-  document.getElementById('pos-tabs')?.classList.toggle('pos-expanded', expanded);
+  document.getElementById(tabsId)?.classList.toggle(expandedClass, expanded);
 }
+
+const setPosTabsExpanded = expanded => setTabsExpanded('pos-tabs', 'pos-expanded', expanded);
+const setIrregularTabsExpanded = expanded => setTabsExpanded('irregular-tabs', 'irregular-expanded', expanded);
 
 export function showMorePosTabs() {
   setPosTabsExpanded(true);
+}
+
+export function showMoreIrregularTabs() {
+  setIrregularTabsExpanded(true);
 }
 
 /* ------------------------------------------------------------------ */
@@ -288,7 +316,8 @@ const FINE_FILTER_DEFAULTS = {
   etymologyTab: ETYMOLOGY_TABS.ALL,
   posTab: POS_TABS.ALL,
   levelTab: LEVEL_TABS.ALL,
-  categoryTab: CATEGORY_TABS.ALL
+  categoryTab: CATEGORY_TABS.ALL,
+  irregularTab: IRREGULAR_TABS.ALL
 };
 
 /** Fine filter + display state used when entering a different hall. */
@@ -304,6 +333,7 @@ export function getHallDefaultState(col) {
 export function resetFineFilters() {
   store.set({ ...FINE_FILTER_DEFAULTS, invalidTerm: null });
   setPosTabsExpanded(false);
+  setIrregularTabsExpanded(false);
   applyFiltersAndSort();
 }
 
@@ -351,7 +381,7 @@ const SORT_FIELD_LABELS = {
 
 /** One-line summary of active filters + sort, e.g. "ㄱ · 2字 · 名詞 · 標題 正序". */
 export function getFilterSummary() {
-  const { currentLengthTab, currentInitialTab, etymologyTab, posTab, levelTab, categoryTab, currentSortField, currentSortOrder, scriptVariant, currentCollectionId } = store.get();
+  const { currentLengthTab, currentInitialTab, etymologyTab, posTab, levelTab, categoryTab, irregularTab, currentSortField, currentSortOrder, scriptVariant, currentCollectionId } = store.get();
   const parts = [];
   const isSet = value => value && value !== 'ALL';
 
@@ -360,6 +390,7 @@ export function getFilterSummary() {
   [posTab, etymologyTab, levelTab].filter(isSet).forEach(v => parts.push(v));
   const categoryLabel = categoryTabToTag(categoryTab);
   if (categoryLabel) parts.push(categoryLabel);
+  if (isSet(irregularTab)) parts.push(IRREGULAR_TAB_LABELS[irregularTab] || irregularTab);
 
   const fieldLabel = SORT_FIELD_LABELS[currentSortField] || SORT_FIELD_LABELS[SORT_FIELDS.STANDARD];
   parts.push(`${fieldLabel} ${currentSortOrder === SORT_ORDERS.DESC ? '倒序' : '正序'}`);
@@ -383,6 +414,7 @@ export function syncFilterUi() {
     '#etymology-tabs': state.etymologyTab || ETYMOLOGY_TABS.ALL,
     '#pos-tabs': state.posTab || POS_TABS.ALL,
     '#level-tabs': state.levelTab || LEVEL_TABS.ALL,
+    '#irregular-tabs': state.irregularTab || IRREGULAR_TABS.ALL,
     '#sort-field-tabs': state.currentSortField || SORT_FIELDS.STANDARD,
     '#sort-order-tabs': state.currentSortOrder || SORT_ORDERS.ASC,
     '#page-size-tabs': pageSizeTabValue(state.pageSize),
@@ -390,6 +422,7 @@ export function syncFilterUi() {
   };
   Object.entries(tabGroups).forEach(([selector, value]) => activateTabByValue(selector, value));
   if (POS_EXTRA_TABS.includes(state.posTab)) setPosTabsExpanded(true);
+  if (IRREGULAR_EXTRA_TABS.includes(state.irregularTab)) setIrregularTabsExpanded(true);
 
   const summary = document.getElementById('filter-summary');
   if (summary) summary.innerText = getFilterSummary();

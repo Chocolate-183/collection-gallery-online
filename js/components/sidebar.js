@@ -72,6 +72,7 @@ const HALL_SPECIFIC_CONTROLS = {
   'filter-etymology-section': col => col.hasEtymologyPosFilter,
   'filter-pos-section': col => col.hasEtymologyPosFilter,
   'filter-level-section': col => col.hasLevelFilter,
+  'filter-irregular-section': col => col.hasIrregularFilter,
   'kind-basic100': col => col.hasBasic100Filter,
   'kind-person': col => col.hasNameCategoryFilter,
   'kind-group': col => col.hasNameCategoryFilter,
