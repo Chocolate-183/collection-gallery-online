@@ -89,7 +89,8 @@ test('Offline dumps cover C101 C102 C103 C105 and profiles', () => {
   // Every Filter Irregular pill must match at least one dump lemma (pills stay in lockstep with data).
   const irregularValues = new Set(conjugationsJson.map(r => getIrregularClass(r.lemma, r)).filter(Boolean));
   for (const tab of [IRREGULAR_TABS.D, IRREGULAR_TABS.B, IRREGULAR_TABS.S, IRREGULAR_TABS.H,
-    IRREGULAR_TABS.REU, IRREGULAR_TABS.REO, IRREGULAR_TABS.U, IRREGULAR_TABS.YEO]) {
+    IRREGULAR_TABS.REU, IRREGULAR_TABS.REO, IRREGULAR_TABS.U, IRREGULAR_TABS.YEO,
+    IRREGULAR_TABS.EU_DROP, IRREGULAR_TABS.RIEUL_DROP]) {
     assert.ok(irregularValues.has(tab), `C103 conjugations dump has no ${tab} irregular lemma`);
   }
   assert.equal(getIrregularClass('걷다', conjugationsJson.find(r => r.lemma === '걷다')), IRREGULAR_TABS.D);

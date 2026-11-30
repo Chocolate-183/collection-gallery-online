@@ -78,6 +78,9 @@ const FINAL_IRREGULAR_TABS = {
  */
 const REGULAR_LEMMA_OVERRIDES = new Set(['곧다', '뒤따르다']);
 
+/** Vowel (중성) index of ㅡ in the Hangul syllable table. */
+const VOWEL_EU_INDEX = 18;
+
 /** Final consonant (종성) of a Hangul syllable, '' when there is none. */
 function getFinalJamo(ch) {
   const code = typeof ch === 'string' ? ch.codePointAt(0) : NaN;
@@ -85,14 +88,24 @@ function getFinalJamo(ch) {
   return HANGUL_FINALS[(code - HANGUL_SYLLABLE.BASE) % HANGUL_SYLLABLE.FINAL_COUNT];
 }
 
+/** True for a bare ㅡ syllable (no 받침), the stem shape that drops 으 (쓰다 → 써). */
+function isBareEuSyllable(ch) {
+  const code = typeof ch === 'string' ? ch.codePointAt(0) : NaN;
+  if (!(code >= HANGUL_SYLLABLE.BASE && code <= HANGUL_SYLLABLE.END)) return false;
+  const offset = code - HANGUL_SYLLABLE.BASE;
+  return offset % HANGUL_SYLLABLE.FINAL_COUNT === 0
+    && Math.floor(offset / HANGUL_SYLLABLE.FINAL_COUNT) % HANGUL_SYLLABLE.VOWEL_COUNT === VOWEL_EU_INDEX;
+}
+
 /**
- * Irregular class of a lemma, derived from its 아/어 form (present informal low).
- * Returns an `IRREGULAR_TABS` class value (ㄷ / ㅂ / ㅅ / ㅎ / 르 / 러 / 우 / 여)
- * or `null` for regular stems (including 으 탈락 / ㄹ 탈락, which stay regular).
+ * Stem-shape class of a lemma, derived from its conjugated forms.
+ * Returns an `IRREGULAR_TABS` class value — 불규칙 (ㄷ / ㅂ / ㅅ / ㅎ / 르 / 러 / 우 / 여)
+ * or 탈락 (으 / ㄹ) — and `null` when the stem never changes shape.
  */
 export function getIrregularClass(lemma, entry) {
   const word = String(lemma || '').trim();
-  const present = entry?.present?.[0] ? String(entry.present[0]).trim() : '';
+  const forms = Array.isArray(entry?.present) ? entry.present : [];
+  const present = forms[0] ? String(forms[0]).trim() : '';
   if (!word.endsWith('다') || !present) return null;
   if (REGULAR_LEMMA_OVERRIDES.has(word)) return null;
 
@@ -101,16 +114,29 @@ export function getIrregularClass(lemma, entry) {
   if (word.endsWith('하다')) return IRREGULAR_TABS.YEO;
   if (word.endsWith('푸다') && present.startsWith(`${stem.slice(0, -1)}퍼`)) return IRREGULAR_TABS.U;
 
+  const last = stem.slice(-1);
+  const changedBeforeVowel = !present.startsWith(stem);
+
   if (stem.endsWith('르')) {
     if (present.startsWith(`${stem}러`)) return IRREGULAR_TABS.REO;
     // 르 불규칙 adds a ㄹ 받침 to the syllable before 르 (모르다 → 몰라); 으 탈락 does not (따르다 → 따라).
     const i = stem.length - 2;
     const gainedRieul = i >= 0 && getFinalJamo(present[i]) === 'ㄹ' && getFinalJamo(stem[i]) !== 'ㄹ';
-    return gainedRieul && '라러'.includes(present[i + 1] || '') ? IRREGULAR_TABS.REU : null;
+    if (gainedRieul && '라러'.includes(present[i + 1] || '')) return IRREGULAR_TABS.REU;
   }
 
-  const tab = FINAL_IRREGULAR_TABS[getFinalJamo(stem.slice(-1))];
-  return tab && !present.startsWith(stem) ? tab : null;
+  const tab = FINAL_IRREGULAR_TABS[getFinalJamo(last)];
+  if (tab) return changedBeforeVowel ? tab : null;
+
+  // 으 탈락: bare ㅡ stem loses it before 아/어 (쓰다 → 써, 따르다 → 따라).
+  if (isBareEuSyllable(last)) return changedBeforeVowel ? IRREGULAR_TABS.EU_DROP : null;
+
+  // ㄹ 탈락: ㄹ 받침 survives 아/어 but drops before ㅂ니다 / 는 (살다 → 살아 / 삽니다).
+  if (getFinalJamo(last) === 'ㄹ') {
+    const formalHigh = forms[3] ? String(forms[3]).trim() : '';
+    if (formalHigh && !formalHigh.startsWith(stem)) return IRREGULAR_TABS.RIEUL_DROP;
+  }
+  return null;
 }
 
 /** Memoized irregular class for a Hangul lemma using the cached dump. */

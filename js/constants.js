@@ -81,7 +81,9 @@ export const IRREGULAR_TABS = {
   REU: '르',
   REO: '러',
   U: '우',
-  YEO: '여'
+  YEO: '여',
+  EU_DROP: '으',
+  RIEUL_DROP: 'ㄹ'
 };
 
 /** Filter 不規則 pills revealed by more. */
@@ -90,7 +92,9 @@ export const IRREGULAR_EXTRA_TABS = [
   IRREGULAR_TABS.REU,
   IRREGULAR_TABS.REO,
   IRREGULAR_TABS.U,
-  IRREGULAR_TABS.YEO
+  IRREGULAR_TABS.YEO,
+  IRREGULAR_TABS.EU_DROP,
+  IRREGULAR_TABS.RIEUL_DROP
 ];
 
 export const IRREGULAR_TAB_LABELS = {
@@ -102,7 +106,9 @@ export const IRREGULAR_TAB_LABELS = {
   [IRREGULAR_TABS.REU]: '르不規則',
   [IRREGULAR_TABS.REO]: '러不規則',
   [IRREGULAR_TABS.U]: '우不規則',
-  [IRREGULAR_TABS.YEO]: '여不規則'
+  [IRREGULAR_TABS.YEO]: '여不規則',
+  [IRREGULAR_TABS.EU_DROP]: '으脫落',
+  [IRREGULAR_TABS.RIEUL_DROP]: 'ㄹ脫落'
 };
 
 /** C103 Level (sheet J). */
