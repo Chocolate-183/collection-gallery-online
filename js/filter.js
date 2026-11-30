@@ -93,14 +93,10 @@ export function getRecordIrregularClass(record) {
   return getIrregularClassByLemma(getConjugationLemma(record));
 }
 
-/** C103 不規則活用: `ANY` keeps every irregular stem, a class tab keeps that class only. */
+/** C103 脫落 / 不規則: keeps only records whose stem belongs to that class. */
 export function filterByIrregular(records, irregularTab) {
   if (!irregularTab || irregularTab === IRREGULAR_TABS.ALL) return records;
-  return records.filter(r => {
-    const irregular = getRecordIrregularClass(r);
-    if (!irregular) return false;
-    return irregularTab === IRREGULAR_TABS.ANY || irregular === irregularTab;
-  });
+  return records.filter(r => getRecordIrregularClass(r) === irregularTab);
 }
 
 /* ------------------------------------------------------------------ */

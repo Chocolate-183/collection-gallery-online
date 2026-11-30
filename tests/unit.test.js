@@ -495,7 +495,6 @@ test('Filter Irregular keeps only conjugatable stems of that class', () => {
   ];
 
   assert.equal(filterByIrregular(records, IRREGULAR_TABS.ALL).length, 5);
-  assert.deepEqual(filterByIrregular(records, IRREGULAR_TABS.ANY).map(r => r.ja_term), ['걷다', '춥다', '살다']);
   assert.deepEqual(filterByIrregular(records, IRREGULAR_TABS.RIEUL_DROP).map(r => r.ja_term), ['살다']);
   assert.deepEqual(filterByIrregular(records, IRREGULAR_TABS.D).map(r => r.ja_term), ['걷다']);
   assert.deepEqual(filterByIrregular(records, IRREGULAR_TABS.B).map(r => r.ja_term), ['춥다']);

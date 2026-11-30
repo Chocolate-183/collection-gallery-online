@@ -95,6 +95,19 @@ test('Offline dumps cover C101 C102 C103 C105 and profiles', () => {
   }
   assert.equal(getIrregularClass('걷다', conjugationsJson.find(r => r.lemma === '걷다')), IRREGULAR_TABS.D);
 
+  // Filter section order: POS → Irregular → Level → Etymology → Category.
+  const indexHtml = readFileSync(resolve('index.html'), 'utf-8');
+  const sectionOrder = ['filter-pos-section', 'filter-irregular-section', 'filter-level-section',
+    'filter-etymology-section', 'filter-kind-section'].map(id => indexHtml.indexOf(id));
+  assert.ok(sectionOrder.every((pos, i) => pos > 0 && (i === 0 || pos > sectionOrder[i - 1])),
+    'Filter sections must be POS → Irregular → Level → Etymology → Category');
+  // Irregular pills: 脫落 first, then 不規則 by frequency; no generic 不規則 pill.
+  const irregularMarkup = indexHtml.slice(indexHtml.indexOf('id="irregular-tabs"'), indexHtml.indexOf('irregular-show-more'));
+  assert.deepEqual(
+    [...irregularMarkup.matchAll(/data-tab="([^"]+)"/g)].map(m => m[1]),
+    ['ALL', '으', 'ㄹ', '여', 'ㅂ', '르', 'ㅎ', 'ㅅ', 'ㄷ', '러', '우']
+  );
+
   const attackJson = JSON.parse(readFileSync(resolve('C105-data.json'), 'utf-8'));
   assert(Array.isArray(attackJson) && attackJson.length > 12);
   assert.equal(attackJson[0].id.startsWith('#C105-'), true);
