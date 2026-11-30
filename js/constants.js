@@ -78,37 +78,37 @@ export const IRREGULAR_TABS = {
   ALL: 'ALL',
   EU_DROP: '으',
   RIEUL_DROP: 'ㄹ',
-  YEO: '여',
   B: 'ㅂ',
   REU: '르',
   H: 'ㅎ',
   S: 'ㅅ',
   D: 'ㄷ',
   REO: '러',
-  U: '우'
+  U: '우',
+  YEO: '여'
 };
 
-/** Filter Irregular pills revealed by more (the rarer 不規則 classes). */
+/** Filter Irregular pills revealed by more (rarer 不規則 classes, then 하다 last). */
 export const IRREGULAR_EXTRA_TABS = [
-  IRREGULAR_TABS.REU,
   IRREGULAR_TABS.H,
   IRREGULAR_TABS.S,
   IRREGULAR_TABS.D,
   IRREGULAR_TABS.REO,
-  IRREGULAR_TABS.U
+  IRREGULAR_TABS.U,
+  IRREGULAR_TABS.YEO
 ];
 
 export const IRREGULAR_TAB_LABELS = {
   [IRREGULAR_TABS.EU_DROP]: '으脫落',
   [IRREGULAR_TABS.RIEUL_DROP]: 'ㄹ脫落',
-  [IRREGULAR_TABS.YEO]: '여不規則',
   [IRREGULAR_TABS.B]: 'ㅂ不規則',
   [IRREGULAR_TABS.REU]: '르不規則',
   [IRREGULAR_TABS.H]: 'ㅎ不規則',
   [IRREGULAR_TABS.S]: 'ㅅ不規則',
   [IRREGULAR_TABS.D]: 'ㄷ不規則',
   [IRREGULAR_TABS.REO]: '러不規則',
-  [IRREGULAR_TABS.U]: '우不規則'
+  [IRREGULAR_TABS.U]: '우不規則',
+  [IRREGULAR_TABS.YEO]: '여不規則'
 };
 
 /** C103 Level (sheet J). */
