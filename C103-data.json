@@ -13533,7 +13533,7 @@
   {
     "id": "#C103-0645",
     "ja_term": "회사 | 會社",
-    "tw_translation": "公司\n\n㊟ 常見搭配\n회사를 옮기다 (跳槽)",
+    "tw_translation": "公司\n\n㊟ 常見搭配\n회사를 옮기다 (跳槽)\n회사를 때려치우다 (辭職)",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -14769,7 +14769,7 @@
   {
     "id": "#C103-0704",
     "ja_term": "영수증 | 領收證",
-    "tw_translation": "收據",
+    "tw_translation": "收據\n\n㊟ 好用句子\n영수증 주세요 (請給我收據)\n영수증 필요 없어요 (不用收據)\n영수증 버려주세요 (不用收據)",
     "reading": "",
     "created_at": "2026-09-19",
     "recommendations": [
@@ -18656,7 +18656,7 @@
   {
     "id": "#C103-0883",
     "ja_term": "가방 | kaban(日語)",
-    "tw_translation": "包包",
+    "tw_translation": "包包\n\n㊟ 好用句子\n가방 좀 맡겨도 돼요 (可以把包包寄放在這裡嗎)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -24018,7 +24018,7 @@
   {
     "id": "#C103-1133",
     "ja_term": "살다",
-    "tw_translation": "住、生活\n\n㊟ 好用句子\n살려 주세요 (救救我!)",
+    "tw_translation": "①  住、生活\n\n② 活著\n\n㊟ 好用句子\n살려 주세요 (救救我!)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -31761,7 +31761,7 @@
   {
     "id": "#C103-1496",
     "ja_term": "그만두다",
-    "tw_translation": "辭職、罷休",
+    "tw_translation": "辭職、罷休\n\n㊟ 口語縮寫: 관둔다",
     "reading": "",
     "created_at": "2026-10-05",
     "recommendations": [
@@ -36848,7 +36848,7 @@
   {
     "id": "#C103-1748",
     "ja_term": "계산 | 計算",
-    "tw_translation": "計算、結帳",
+    "tw_translation": "計算、結帳\n\n㊟ 好用句子\n현금으로 계산할게요 (我要付現)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -52336,7 +52336,7 @@
   {
     "id": "#C103-2494",
     "ja_term": "대다",
-    "tw_translation": "接觸、貼、碰 / 靠",
+    "tw_translation": "接觸、貼、碰 / 靠\n\n㊟ 好用句子\n여기에 대주세요 (請感應這裡)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -101773,7 +101773,7 @@
   {
     "id": "#C103-4968",
     "ja_term": "점 | 點",
-    "tw_translation": "點、分數",
+    "tw_translation": "點、分數\n\n㊟ 好用句子\n~와 / 과 다른 점이 많다 (與…有很多不同的地方)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -117450,7 +117450,7 @@
   {
     "id": "#C103-5718",
     "ja_term": "포장 | 包裝",
-    "tw_translation": "包裝、打包\n\n㊟ 好用句子\n포장해 주세요 (我要打包)",
+    "tw_translation": "包裝、打包\n\n㊟ 好用句子\n포장해 주세요 (我要打包)\n포장해서 먹었어요 (外帶回來吃)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -126552,7 +126552,7 @@
   },
   {
     "id": "#C103-6157",
-    "ja_term": "종량제",
+    "ja_term": "종량제 | 從量制",
     "tw_translation": "從量制、按量計費制（如垃圾袋隨袋徵收制）",
     "reading": "",
     "created_at": "2026-11-30",
@@ -126563,7 +126563,7 @@
       "제한 | 制限",
       "통제 | 統制"
     ],
-    "subtitle": "",
+    "subtitle": "從量制",
     "traditional_term": "",
     "tags": [],
     "etymology": "漢字語",
@@ -127116,5 +127116,173 @@
     "pos": "形容詞",
     "level": "初級",
     "row_index": 6182
+  },
+  {
+    "id": "#C103-6184",
+    "ja_term": "때려치우다",
+    "tw_translation": "放棄、不做了、不幹了",
+    "reading": "",
+    "created_at": "2026-12-01",
+    "recommendations": [
+      "중단하다 | 中斷하다",
+      "버티다",
+      "주저앉다",
+      "거부하다 | 拒否하다",
+      "꺾다"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "動詞",
+    "level": "高級",
+    "row_index": 6183
+  },
+  {
+    "id": "#C103-6185",
+    "ja_term": "티머니 | T-money",
+    "tw_translation": "T-money（韓國交通卡）",
+    "reading": "",
+    "created_at": "2026-12-01",
+    "recommendations": [
+      "스마트폰 | smartphone",
+      "카카오 | Kakao",
+      "네이버 | NAVER",
+      "롯데 | Lotte",
+      "스타벅스 | Starbucks"
+    ],
+    "subtitle": "T-money",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "外來語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6184
+  },
+  {
+    "id": "#C103-6186",
+    "ja_term": "거스르다",
+    "tw_translation": "違背、違逆；找零",
+    "reading": "",
+    "created_at": "2026-12-01",
+    "recommendations": [
+      "따르다",
+      "무시하다 | 無視하다",
+      "견디다",
+      "벌다",
+      "넘다"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "動詞",
+    "level": "中級",
+    "row_index": 6185
+  },
+  {
+    "id": "#C103-6187",
+    "ja_term": "거스름돈",
+    "tw_translation": "找零、零錢",
+    "reading": "",
+    "created_at": "2026-12-01",
+    "recommendations": [
+      "돈",
+      "값",
+      "현금 | 現金",
+      "지갑 | 紙匣",
+      "카드 | card"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "名詞",
+    "level": "初級",
+    "row_index": 6186
+  },
+  {
+    "id": "#C103-6188",
+    "ja_term": "교통카드 | 交通 Card",
+    "tw_translation": "交通卡",
+    "reading": "",
+    "created_at": "2026-12-01",
+    "recommendations": [
+      "교통 | 交通",
+      "카드 | card",
+      "지하철 | 地下鐵",
+      "버스 | bus",
+      "거스름돈"
+    ],
+    "subtitle": "交通 Card",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "混種語",
+    "pos": "名詞",
+    "level": "初級",
+    "row_index": 6187
+  },
+  {
+    "id": "#C103-6189",
+    "ja_term": "충전 | 充塡",
+    "tw_translation": "儲值、加值；充電",
+    "reading": "",
+    "created_at": "2026-12-01",
+    "recommendations": [
+      "충전 | 充電",
+      "결제 | 決濟",
+      "적립 | 積立",
+      "입금 | 入金",
+      "송금 | 送金"
+    ],
+    "subtitle": "充塡",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6188
+  },
+  {
+    "id": "#C103-6190",
+    "ja_term": "부대시설 | 附帶施設",
+    "tw_translation": "附屬設施、附帶設施",
+    "reading": "",
+    "created_at": "2026-12-01",
+    "recommendations": [
+      "설치 | 設置",
+      "건설 | 建設",
+      "설문 | 設問",
+      "실시 | 實施",
+      "구조 | 構造"
+    ],
+    "subtitle": "附帶施設",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6189
+  },
+  {
+    "id": "#C103-6191",
+    "ja_term": "번호 키",
+    "tw_translation": "密碼鎖（電子門鎖）",
+    "reading": "",
+    "created_at": "2026-12-01",
+    "recommendations": [
+      "스마트폰 | smartphone",
+      "티머니 | T-money",
+      "엘지 | LG",
+      "냉장 | 冷藏",
+      "카카오 | Kakao"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "混種語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6190
   }
 ]

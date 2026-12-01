@@ -5,6 +5,7 @@ import { VIEWS } from './constants.js';
 import { collectionsConfig, getCollectionDataUrls, getMetadataUrls, getProfileUrls, getConjugationUrls } from './config.js';
 import { store } from './state.js';
 import { parseCSVData, parseGvizResponse, parseAllCollectionsMetaCSVData, parseAllCollectionsMetaGvizResponse, parseProfilesCSVData, parseProfilesGvizResponse, parseConjugationCSVData, parseConjugationGvizResponse } from './parser.js';
+import { replaceConjugationsCache, findConjugationByLemma } from './conjugations.js';
 import { applyFiltersAndSort } from './filter.js';
 import { handleHashRoute } from './router.js';
 import { showLoadingState } from './components/cards.js';
@@ -12,10 +13,13 @@ import { showNoticeUntil } from './components/notice.js';
 import { updateSidebarBadge } from './components/sidebar.js';
 import { safeFetchText, isCollectionAdjusting, isCollectionPreparing, isCollectionHidden, applyCollectionHeaderTitle, escapeHtml } from './utils.js';
 
+// Conjugation lookup lives in `js/conjugations.js`; re-exported for existing importers.
+export { replaceConjugationsCache, findConjugationByLemma };
+
 export const collectionsCache = {};
 export const collectionsMetaCache = {};
 export const profilesCache = [];
-const conjugationsByLemma = new Map();
+
 
 /** Live metadata if loaded, else the hall's bundled defaultMeta. */
 export function getCollectionMeta(colId) {
@@ -60,20 +64,6 @@ function replaceArray(target, entries) {
   target.length = 0;
   if (Array.isArray(entries)) target.push(...entries);
   return target;
-}
-
-/** Replaces the C103 conjugation lookup table. */
-export function replaceConjugationsCache(entries) {
-  conjugationsByLemma.clear();
-  (Array.isArray(entries) ? entries : []).forEach(entry => {
-    const lemma = String(entry?.lemma || '').trim();
-    if (lemma) conjugationsByLemma.set(lemma, entry);
-  });
-}
-
-export function findConjugationByLemma(lemma) {
-  const key = String(lemma || '').trim();
-  return (key && conjugationsByLemma.get(key)) || null;
 }
 
 async function fetchConjugations({ live = false } = {}) {

@@ -6,7 +6,7 @@ import { VIEWS } from './constants.js';
 import { store } from './state.js';
 import { initTheme, toggleTheme } from './theme.js';
 import { preloadAllCollections, refreshGalleryData, updateStatsView } from './data.js';
-import { onSearchInput, selectQuickFilter, selectLengthTab, selectInitialTab, selectKindTab, selectEtymologyTab, selectPosTab, selectLevelTab, showMorePosTabs, selectSortField, selectSortOrder, selectScriptVariant, resetFineFilters, resetDisplaySettings, resetFilterAndDisplay, openFilterModal, closeFilterModalOnBackdrop, closeDisplayModalOnBackdrop, closeCatalogPanels, initCatalogPanelLayout } from './filter.js';
+import { onSearchInput, selectQuickFilter, selectLengthTab, selectInitialTab, selectKindTab, selectEtymologyTab, selectPosTab, selectLevelTab, showMorePosTabs, selectIrregularTab, showMoreIrregularTabs, selectSortField, selectSortOrder, selectScriptVariant, resetFineFilters, resetDisplaySettings, resetFilterAndDisplay, openFilterModal, closeFilterModalOnBackdrop, closeDisplayModalOnBackdrop, closeCatalogPanels, initCatalogPanelLayout } from './filter.js';
 import { initSidebarState, toggleSidebar, closeSidebarOnMobile, initSidebarOutsideClick, switchCollection, updateSidebarBadge } from './components/sidebar.js';
 import { selectPageSize, goToRelativePage } from './components/pagination.js';
 import { openMeaningModal, closeDetailModal, closeDetailModalOnBackdrop, navigateToTerm, openCollectionModal, closeCollectionModal, closeCollectionModalOnBackdrop, closeDescriptionModal, closeDescriptionModalOnBackdrop, handleMeaningTextClick, handleCollectionDescriptionClick, handleCuratorClick, closeProfileModal, closeProfileModalOnBackdrop, handleStdictReferenceClick } from './components/modal.js';
@@ -32,6 +32,8 @@ Object.assign(window, {
   selectPosTab,
   selectLevelTab,
   showMorePosTabs,
+  selectIrregularTab,
+  showMoreIrregularTabs,
   selectSortField,
   selectSortOrder,
   selectScriptVariant,

@@ -22,6 +22,7 @@ import {
   filterByPos,
   filterByLevel,
   filterByCategory,
+  filterByIrregular,
   sortRecords,
   getFilterSummary
 } from '../js/filter.js';
@@ -36,6 +37,7 @@ import {
   POS_EXTRA_TABS,
   LEVEL_TABS,
   CATEGORY_TABS,
+  IRREGULAR_TABS,
   SCRIPT_VARIANTS
 } from '../js/constants.js';
 import {
@@ -54,7 +56,7 @@ import {
   getExhibitDisplayTitle
 } from '../js/utils.js';
 import { googleSheetsConfig, getCollectionDataUrls, getProfileUrls, collectionsConfig } from '../js/config.js';
-import { getWorkProfessionalRows, isConjugatableRecord } from '../js/conjugations.js';
+import { getWorkProfessionalRows, isConjugatableRecord, getIrregularClass, replaceConjugationsCache } from '../js/conjugations.js';
 import { resolveItemConjugationSwipe, rubberBandOffset } from '../js/components/conjugation.js';
 
 test('CSV and GViz parsers handle quotes, newlines, and table extraction', () => {
@@ -432,6 +434,72 @@ test('Catalog quick filters map Latest / Random / 基礎100 / Level', async () =
   assert.equal(store.get().levelTab, LEVEL_TABS.ALL);
   assert.equal(store.get().pageSize, 100);
   assert.deepEqual(activeQuickTabs(), []);
+});
+
+test('C103 irregular classes come from the 아/어 form, not the lemma spelling', () => {
+  const entry = present => ({ present: [present] });
+  const cases = [
+    ['걷다', '걸어', IRREGULAR_TABS.D],
+    ['깨닫다', '깨달아', IRREGULAR_TABS.D],
+    ['춥다', '추워', IRREGULAR_TABS.B],
+    ['짓다', '지어', IRREGULAR_TABS.S],
+    ['빨갛다', '빨개', IRREGULAR_TABS.H],
+    ['모르다', '몰라', IRREGULAR_TABS.REU],
+    ['서두르다', '서둘러', IRREGULAR_TABS.REU],
+    ['푸르다', '푸르러', IRREGULAR_TABS.REO],
+    ['푸다', '퍼', IRREGULAR_TABS.U],
+    ['공부하다', '공부해', IRREGULAR_TABS.YEO],
+    ['쓰다', '써', IRREGULAR_TABS.EU_DROP],
+    ['바쁘다', '바빠', IRREGULAR_TABS.EU_DROP],
+    ['따르다', '따라', IRREGULAR_TABS.EU_DROP],
+    ['들르다', '들러', IRREGULAR_TABS.EU_DROP]
+  ];
+  for (const [lemma, present, expected] of cases) {
+    assert.equal(getIrregularClass(lemma, entry(present)), expected, `${lemma} → ${expected}`);
+  }
+
+  // ㄹ 탈락 only shows up in the formal-high form (살아 but 삽니다).
+  assert.equal(
+    getIrregularClass('살다', { present: ['살아', '살아요', '산다', '삽니다'] }),
+    IRREGULAR_TABS.RIEUL_DROP
+  );
+  assert.equal(
+    getIrregularClass('만들다', { present: ['만들어', '만들어요', '만든다', '만듭니다'] }),
+    IRREGULAR_TABS.RIEUL_DROP
+  );
+
+  // Stems that never change shape, plus Dongsa rows that over-apply ㄷ / 르.
+  const regular = [
+    ['받다', '받아'], ['웃다', '웃어'], ['입다', '입어'], ['좋다', '좋아'],
+    ['곧다', '골아'], ['뒤따르다', '뒤딸라']
+  ];
+  for (const [lemma, present] of regular) {
+    assert.equal(getIrregularClass(lemma, entry(present)), null, `${lemma} should stay regular`);
+  }
+  assert.equal(getIrregularClass('가방', null), null);
+});
+
+test('Filter Irregular keeps only conjugatable stems of that class', () => {
+  replaceConjugationsCache([
+    { lemma: '걷다', present: ['걸어', '걸어요', '걷는다', '걷습니다'] },
+    { lemma: '춥다', present: ['추워', '추워요', '춥다', '춥습니다'] },
+    { lemma: '받다', present: ['받아', '받아요', '받는다', '받습니다'] },
+    { lemma: '살다', present: ['살아', '살아요', '산다', '삽니다'] }
+  ]);
+  const records = [
+    { ja_term: '걷다', pos: POS_TABS.VERB },
+    { ja_term: '춥다', pos: POS_TABS.ADJECTIVE },
+    { ja_term: '받다', pos: POS_TABS.VERB },
+    { ja_term: '살다', pos: POS_TABS.VERB },
+    { ja_term: '가방 | bag', pos: POS_TABS.NOUN }
+  ];
+
+  assert.equal(filterByIrregular(records, IRREGULAR_TABS.ALL).length, 5);
+  assert.deepEqual(filterByIrregular(records, IRREGULAR_TABS.RIEUL_DROP).map(r => r.ja_term), ['살다']);
+  assert.deepEqual(filterByIrregular(records, IRREGULAR_TABS.D).map(r => r.ja_term), ['걷다']);
+  assert.deepEqual(filterByIrregular(records, IRREGULAR_TABS.B).map(r => r.ja_term), ['춥다']);
+  assert.deepEqual(filterByIrregular(records, IRREGULAR_TABS.S), []);
+  replaceConjugationsCache([]);
 });
 
 test('C103 conjugations parse and Work/Professional keep 해요/합니다', () => {

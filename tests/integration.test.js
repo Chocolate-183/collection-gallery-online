@@ -2,6 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { getIrregularClass } from '../js/conjugations.js';
+import { IRREGULAR_TABS } from '../js/constants.js';
 
 const dataJson = JSON.parse(readFileSync(resolve('C101-data.json'), 'utf-8'));
 
@@ -83,6 +85,28 @@ test('Offline dumps cover C101 C102 C103 C105 and profiles', () => {
   const hada = conjugationsJson.find(r => r.lemma === '하다');
   assert.ok(hada);
   assert.deepEqual(hada.present, ['해', '해요', '한다', '합니다']);
+
+  // Every Filter Irregular pill must match at least one dump lemma (pills stay in lockstep with data).
+  const irregularValues = new Set(conjugationsJson.map(r => getIrregularClass(r.lemma, r)).filter(Boolean));
+  for (const tab of [IRREGULAR_TABS.D, IRREGULAR_TABS.B, IRREGULAR_TABS.S, IRREGULAR_TABS.H,
+    IRREGULAR_TABS.REU, IRREGULAR_TABS.REO, IRREGULAR_TABS.U, IRREGULAR_TABS.YEO,
+    IRREGULAR_TABS.EU_DROP, IRREGULAR_TABS.RIEUL_DROP]) {
+    assert.ok(irregularValues.has(tab), `C103 conjugations dump has no ${tab} irregular lemma`);
+  }
+  assert.equal(getIrregularClass('걷다', conjugationsJson.find(r => r.lemma === '걷다')), IRREGULAR_TABS.D);
+
+  // Filter section order: POS → Irregular → Level → Etymology → Category.
+  const indexHtml = readFileSync(resolve('index.html'), 'utf-8');
+  const sectionOrder = ['filter-pos-section', 'filter-irregular-section', 'filter-level-section',
+    'filter-etymology-section', 'filter-kind-section'].map(id => indexHtml.indexOf(id));
+  assert.ok(sectionOrder.every((pos, i) => pos > 0 && (i === 0 || pos > sectionOrder[i - 1])),
+    'Filter sections must be POS → Irregular → Level → Etymology → Category');
+  // Irregular pills: 脫落 first, then 不規則 by frequency with the very common 여 last; no generic 不規則 pill.
+  const irregularMarkup = indexHtml.slice(indexHtml.indexOf('id="irregular-tabs"'), indexHtml.indexOf('irregular-show-more'));
+  assert.deepEqual(
+    [...irregularMarkup.matchAll(/data-tab="([^"]+)"/g)].map(m => m[1]),
+    ['ALL', '으', 'ㄹ', 'ㅂ', '르', 'ㅎ', 'ㅅ', 'ㄷ', '러', '우', '여']
+  );
 
   const attackJson = JSON.parse(readFileSync(resolve('C105-data.json'), 'utf-8'));
   assert(Array.isArray(attackJson) && attackJson.length > 12);
@@ -374,6 +398,7 @@ test('Filter modal shows hall-specific sections and resets Display', async () =>
   const mockEtymology = createMockElement({ style: { display: 'none' } });
   const mockPos = createMockElement({ style: { display: 'none' } });
   const mockLevel = createMockElement({ style: { display: 'none' } });
+  const mockIrregular = createMockElement({ style: { display: 'none' } });
   const mockBasic100 = createMockElement({ style: { display: 'none' } });
   const mockPerson = createMockElement({ style: { display: 'none' } });
   const mockGroup = createMockElement({ style: { display: 'none' } });
@@ -396,6 +421,7 @@ test('Filter modal shows hall-specific sections and resets Display', async () =>
     'filter-etymology-section': mockEtymology,
     'filter-pos-section': mockPos,
     'filter-level-section': mockLevel,
+    'filter-irregular-section': mockIrregular,
     'kind-basic100': mockBasic100,
     'kind-person': mockPerson,
     'kind-group': mockGroup,
@@ -456,6 +482,7 @@ test('Filter modal shows hall-specific sections and resets Display', async () =>
   assert.equal(mockEtymology.style.display, '');
   assert.equal(mockPos.style.display, '');
   assert.equal(mockLevel.style.display, '');
+  assert.equal(mockIrregular.style.display, '');
   assert.equal(mockPerson.style.display, '');
   assert.equal(mockGroup.style.display, '');
   assert.equal(mockCompany.style.display, '');
@@ -491,6 +518,7 @@ test('Filter modal shows hall-specific sections and resets Display', async () =>
   await new Promise(resolve => setTimeout(resolve, 30));
   assert.equal(mockKana.style.display, '');
   assert.equal(mockHangul.style.display, 'none');
+  assert.equal(mockIrregular.style.display, 'none');
   assert.equal(mockPerson.style.display, 'none');
   assert.equal(mockGroup.style.display, 'none');
   assert.equal(mockCompany.style.display, 'none');

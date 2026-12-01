@@ -30,6 +30,7 @@ class Store {
       posTab: 'ALL',
       levelTab: 'ALL',
       categoryTab: 'ALL',
+      irregularTab: 'ALL',
       currentSortField: SORT_FIELDS.STANDARD,
       currentSortOrder: SORT_ORDERS.ASC,
       scriptVariant: DEFAULT_SCRIPT_VARIANT,

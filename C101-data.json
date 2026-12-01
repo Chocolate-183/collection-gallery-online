@@ -42668,5 +42668,110 @@
     "pos": "",
     "level": "",
     "row_index": 2018
+  },
+  {
+    "id": "#C101-2020",
+    "ja_term": "鉄砲水",
+    "tw_translation": "山洪暴發、暴漲洪水（因暴雨等導致河川或山谷瞬間湧出的急流）",
+    "reading": "てっぽうみず",
+    "created_at": "2026-12-01",
+    "recommendations": [
+      "土砂災害",
+      "浸水被害",
+      "台風",
+      "大惨事",
+      "津波"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2019
+  },
+  {
+    "id": "#C101-2021",
+    "ja_term": "辛抱",
+    "tw_translation": "忍耐、耐心、熬（忍受痛苦或不滿並堅持下去）",
+    "reading": "しんぼう",
+    "created_at": "2026-12-01",
+    "recommendations": [
+      "我慢",
+      "根性",
+      "根性論",
+      "気合",
+      "一生懸命"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2020
+  },
+  {
+    "id": "#C101-2022",
+    "ja_term": "男衆",
+    "tw_translation": "男僕、男工、男眾（傳統家庭或花街等負責勞力雜務的男性工作人員，或泛指男性們）",
+    "reading": "おとこし / おとこしゅう",
+    "created_at": "2026-12-01",
+    "recommendations": [
+      "花街",
+      "花魁",
+      "遊廓",
+      "屋敷",
+      "旦那"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2021
+  },
+  {
+    "id": "#C101-2023",
+    "ja_term": "天子様",
+    "tw_translation": "天子、皇上（對天皇或皇帝的尊稱）",
+    "reading": "てんしさま",
+    "created_at": "2026-12-01",
+    "recommendations": [
+      "王様",
+      "征夷大将軍",
+      "大名",
+      "神様",
+      "葦原中国"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2022
+  },
+  {
+    "id": "#C101-2024",
+    "ja_term": "図説",
+    "tw_translation": "圖說、圖解說明（以圖片搭配文字進行解說，或附有圖解的書籍）",
+    "reading": "ずせつ",
+    "created_at": "2026-12-01",
+    "recommendations": [
+      "案内図",
+      "取扱説明書",
+      "仕様書",
+      "早見表",
+      "見本"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2023
   }
 ]
