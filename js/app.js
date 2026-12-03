@@ -4,68 +4,15 @@
 import { collectionsConfig } from './config.js';
 import { VIEWS } from './constants.js';
 import { store } from './state.js';
-import { initTheme, toggleTheme } from './theme.js';
-import { preloadAllCollections, refreshGalleryData, updateStatsView } from './data.js';
-import { onSearchInput, selectQuickFilter, selectLengthTab, selectInitialTab, selectKindTab, selectEtymologyTab, selectPosTab, selectLevelTab, showMorePosTabs, selectIrregularTab, showMoreIrregularTabs, selectSortField, selectSortOrder, selectScriptVariant, resetFineFilters, resetDisplaySettings, resetFilterAndDisplay, openFilterModal, closeFilterModalOnBackdrop, closeDisplayModalOnBackdrop, closeCatalogPanels, initCatalogPanelLayout } from './filter.js';
-import { initSidebarState, toggleSidebar, closeSidebarOnMobile, initSidebarOutsideClick, switchCollection, updateSidebarBadge } from './components/sidebar.js';
-import { selectPageSize, goToRelativePage } from './components/pagination.js';
-import { openMeaningModal, closeDetailModal, closeDetailModalOnBackdrop, navigateToTerm, openCollectionModal, closeCollectionModal, closeCollectionModalOnBackdrop, closeDescriptionModal, closeDescriptionModalOnBackdrop, handleMeaningTextClick, handleCollectionDescriptionClick, handleCuratorClick, closeProfileModal, closeProfileModalOnBackdrop, handleStdictReferenceClick } from './components/modal.js';
-import { handleConjugationClick, closeConjugationModal, closeConjugationModalOnBackdrop, initItemConjugationPager } from './components/conjugation.js';
-import { switchView, handleHashRoute } from './router.js';
-
-// Handlers referenced by inline HTML attributes (index.html and generated card markup).
-Object.assign(window, {
-  currentCollectionId: store.get().currentCollectionId,
-  toggleSidebar,
-  closeSidebarOnMobile,
-  toggleTheme,
-  switchView,
-  switchCollection,
-  refreshGalleryData,
-  onSearchInput,
-  selectQuickFilter,
-  selectPageSize,
-  selectLengthTab,
-  selectInitialTab,
-  selectKindTab,
-  selectEtymologyTab,
-  selectPosTab,
-  selectLevelTab,
-  showMorePosTabs,
-  selectIrregularTab,
-  showMoreIrregularTabs,
-  selectSortField,
-  selectSortOrder,
-  selectScriptVariant,
-  resetFineFilters,
-  resetDisplaySettings,
-  resetFilterAndDisplay,
-  openFilterModal,
-  closeFilterModalOnBackdrop,
-  closeDisplayModalOnBackdrop,
-  closeCatalogPanels,
-  openMeaningModal,
-  closeDetailModal,
-  closeDetailModalOnBackdrop,
-  openCollectionModal,
-  closeCollectionModal,
-  closeCollectionModalOnBackdrop,
-  closeDescriptionModal,
-  closeDescriptionModalOnBackdrop,
-  handleMeaningTextClick,
-  handleCollectionDescriptionClick,
-  handleCuratorClick,
-  closeProfileModal,
-  closeProfileModalOnBackdrop,
-  handleConjugationClick,
-  closeConjugationModal,
-  closeConjugationModalOnBackdrop
-});
-
-// `#btn-refresh-data` reads window.currentCollectionId.
-store.subscribe(state => {
-  window.currentCollectionId = state.currentCollectionId;
-});
+import { initTheme } from './theme.js';
+import { preloadAllCollections, updateStatsView } from './data.js';
+import { closeCatalogPanels, initCatalogPanelLayout } from './filter.js';
+import { initSidebarState, initSidebarOutsideClick, updateSidebarBadge } from './components/sidebar.js';
+import { goToRelativePage } from './components/pagination.js';
+import { closeDetailModal, closeCollectionModal, closeDescriptionModal, closeProfileModal } from './components/modal.js';
+import { closeConjugationModal, initItemConjugationPager } from './components/conjugation.js';
+import { handleHashRoute } from './router.js';
+import { initEventDelegation } from './events.js';
 
 const isOpen = id => Boolean(document.getElementById(id)?.classList.contains('open'));
 
@@ -103,6 +50,7 @@ function handleArrowPaging(e) {
 
 document.addEventListener('DOMContentLoaded', async () => {
   initTheme();
+  initEventDelegation();
   initSidebarState();
   initSidebarOutsideClick();
   initCatalogPanelLayout();
@@ -121,9 +69,4 @@ document.addEventListener('DOMContentLoaded', async () => {
     else if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') handleArrowPaging(e);
   });
 
-  document.getElementById('modal-recommendations-list')?.addEventListener('click', (e) => {
-    const term = e.target.closest('.awsui-recommendation-chip')?.getAttribute('data-term');
-    if (term) navigateToTerm(term);
-  });
-  document.getElementById('modal-reference')?.addEventListener('click', handleStdictReferenceClick);
 });

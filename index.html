@@ -23,13 +23,13 @@
   <header class="awsui-top-navigation">
     <div class="awsui-top-nav-left">
       <!-- Toggle Side Panel Action Button -->
-      <button class="awsui-icon-button" id="btn-toggle-sidebar" title="切換展廳導覽面板" aria-label="切換展廳導覽面板" onclick="toggleSidebar()">
+      <button class="awsui-icon-button" id="btn-toggle-sidebar" title="切換展廳導覽面板" aria-label="切換展廳導覽面板" data-action="toggleSidebar">
         <svg class="awsui-icon" viewBox="0 0 16 16">
           <path d="M2 3.5a.5.5 0 0 1 .5-.5h11a.5.5 0 0 1 0 1h-11a.5.5 0 0 1-.5-.5zm0 4.5a.5.5 0 0 1 .5-.5h11a.5.5 0 0 1 0 1h-11a.5.5 0 0 1-.5-.5zm0 4.5a.5.5 0 0 1 .5-.5h11a.5.5 0 0 1 0 1h-11a.5.5 0 0 1-.5-.5z"/>
         </svg>
       </button>
 
-      <div class="awsui-brand-title" onclick="switchView('welcome', event)" style="cursor: pointer;">
+      <div class="awsui-brand-title" data-action="switchView" data-arg="welcome" style="cursor: pointer;">
         <div class="awsui-brand-icon-box">
           <svg class="awsui-icon awsui-icon-lg" viewBox="0 0 16 16">
             <path d="M1 2.5A1.5 1.5 0 0 1 2.5 1h3A1.5 1.5 0 0 1 7 2.5v11A1.5 1.5 0 0 0 5.5 12h-3A1.5 1.5 0 0 1 1 10.5v-8zM2.5 2a.5.5 0 0 0-.5.5v8a.5.5 0 0 0 .5.5h3a.5.5 0 0 1 .5.5V2.5a.5.5 0 0 0-.5-.5h-3z"/>
@@ -42,7 +42,7 @@
 
     <div class="awsui-nav-actions">
       <!-- Dark Mode Toggle Action -->
-      <button class="awsui-icon-button" id="btn-toggle-theme" title="切換深色模式" aria-label="切換深色模式" onclick="toggleTheme()">
+      <button class="awsui-icon-button" id="btn-toggle-theme" title="切換深色模式" aria-label="切換深色模式" data-action="toggleTheme">
         <!-- Sun icon (for dark mode active) -->
         <svg class="awsui-icon icon-sun" viewBox="0 0 16 16" style="display:none;">
           <path d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z"/>
@@ -54,7 +54,7 @@
       </button>
 
       <!-- Icon-Only Refresh Action -->
-      <button class="awsui-icon-button" id="btn-refresh-data" title="同步最新展品" aria-label="同步最新展品" onclick="refreshGalleryData(window.currentCollectionId)">
+      <button class="awsui-icon-button" id="btn-refresh-data" title="同步最新展品" aria-label="同步最新展品" data-action="refreshGalleryData">
         <svg class="awsui-icon" viewBox="0 0 16 16">
           <path d="M8 3a5 5 0 1 0 4.546 2.914.5.5 0 0 1 .908-.418A6 6 0 1 1 8 2v1z"/>
           <path d="M8 1v3.5l3-2L8 1z"/>
@@ -66,14 +66,14 @@
   <!-- App Layout Container -->
   <div class="awsui-app-layout-wrapper" id="app-layout-wrapper">
     <!-- Mobile Sidebar Backdrop Overlay -->
-    <div class="awsui-sidebar-overlay" id="sidebar-overlay" onclick="closeSidebarOnMobile()"></div>
+    <div class="awsui-sidebar-overlay" id="sidebar-overlay" data-action="closeSidebarOnMobile"></div>
 
     <!-- Left Side Navigation Panel -->
     <aside class="awsui-side-navigation" id="side-navigation">
       <div class="awsui-side-nav-section">
         <div class="awsui-side-nav-header">HOME</div>
         <nav class="awsui-side-nav-menu">
-          <button class="awsui-nav-link active" id="nav-welcome" type="button" onclick="switchView('welcome', event)">
+          <button class="awsui-nav-link active" id="nav-welcome" type="button" data-action="switchView" data-arg="welcome">
             <svg class="awsui-icon" viewBox="0 0 16 16">
               <path d="M8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4.5a.5.5 0 0 0 .5-.5v-4h2v4a.5.5 0 0 0 .5.5H14a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.354 1.146zM2.5 14V7.707l5.5-5.5 5.5 5.5V14H10v-4a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5v4H2.5z"/>
             </svg>
@@ -85,7 +85,7 @@
       <div class="awsui-side-nav-section" style="margin-top: 16px;">
         <div class="awsui-side-nav-header">GALLERY</div>
         <nav class="awsui-side-nav-menu">
-          <button class="awsui-nav-link" id="nav-col-japanese-terms" type="button" onclick="switchCollection('japanese-terms')">
+          <button class="awsui-nav-link" id="nav-col-japanese-terms" type="button" data-action="switchCollection" data-arg="japanese-terms">
             <svg class="awsui-icon" viewBox="0 0 16 16">
               <path d="M1 2.5A1.5 1.5 0 0 1 2.5 1h3A1.5 1.5 0 0 1 7 2.5v11A1.5 1.5 0 0 0 5.5 12h-3A1.5 1.5 0 0 1 1 10.5v-8zM2.5 2a.5.5 0 0 0-.5.5v8a.5.5 0 0 0 .5.5h3a.5.5 0 0 1 .5.5V2.5a.5.5 0 0 0-.5-.5h-3z"/>
               <path d="M15 2.5A1.5 1.5 0 0 0 13.5 1h-3A1.5 1.5 0 0 0 9 2.5v11a1.5 1.5 0 0 1 1.5-1.5h3a1.5 1.5 0 0 0 1.5-1.5v-8zM13.5 2a.5.5 0 0 1 .5.5v8a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1 .5-.5V2.5a.5.5 0 0 1 .5-.5h3z"/>
@@ -93,7 +93,7 @@
             <span class="awsui-nav-text" id="nav-text-japanese-terms">日本特色詞彙一覽</span>
             <span class="awsui-nav-badge" id="side-nav-count-japanese-terms" style="display: none;"></span>
           </button>
-          <button class="awsui-nav-link" id="nav-col-china-terms" type="button" onclick="switchCollection('china-terms')">
+          <button class="awsui-nav-link" id="nav-col-china-terms" type="button" data-action="switchCollection" data-arg="china-terms">
             <svg class="awsui-icon" viewBox="0 0 16 16">
               <path d="M1 2.5A1.5 1.5 0 0 1 2.5 1h3A1.5 1.5 0 0 1 7 2.5v11A1.5 1.5 0 0 0 5.5 12h-3A1.5 1.5 0 0 1 1 10.5v-8zM2.5 2a.5.5 0 0 0-.5.5v8a.5.5 0 0 0 .5.5h3a.5.5 0 0 1 .5.5V2.5a.5.5 0 0 0-.5-.5h-3z"/>
               <path d="M15 2.5A1.5 1.5 0 0 0 13.5 1h-3A1.5 1.5 0 0 0 9 2.5v11a1.5 1.5 0 0 1 1.5-1.5h3a1.5 1.5 0 0 0 1.5-1.5v-8zM13.5 2a.5.5 0 0 1 .5.5v8a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1 .5-.5V2.5a.5.5 0 0 1 .5-.5h3z"/>
@@ -101,7 +101,7 @@
             <span class="awsui-nav-text" id="nav-text-china-terms">簡中語境破解攻略</span>
             <span class="awsui-nav-badge" id="side-nav-count-china-terms" style="display: none;"></span>
           </button>
-          <button class="awsui-nav-link" id="nav-col-korean-terms" type="button" onclick="switchCollection('korean-terms')">
+          <button class="awsui-nav-link" id="nav-col-korean-terms" type="button" data-action="switchCollection" data-arg="korean-terms">
             <svg class="awsui-icon" viewBox="0 0 16 16">
               <path d="M1 2.5A1.5 1.5 0 0 1 2.5 1h3A1.5 1.5 0 0 1 7 2.5v11A1.5 1.5 0 0 0 5.5 12h-3A1.5 1.5 0 0 1 1 10.5v-8zM2.5 2a.5.5 0 0 0-.5.5v8a.5.5 0 0 0 .5.5h3a.5.5 0 0 1 .5.5V2.5a.5.5 0 0 0-.5-.5h-3z"/>
               <path d="M15 2.5A1.5 1.5 0 0 0 13.5 1h-3A1.5 1.5 0 0 0 9 2.5v11a1.5 1.5 0 0 1 1.5-1.5h3a1.5 1.5 0 0 0 1.5-1.5v-8zM13.5 2a.5.5 0 0 1 .5.5v8a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1 .5-.5V2.5a.5.5 0 0 1 .5-.5h3z"/>
@@ -109,7 +109,7 @@
             <span class="awsui-nav-text" id="nav-text-korean-terms">韓語單字量最強速成攻略</span>
             <span class="awsui-nav-badge" id="side-nav-count-korean-terms" style="display: none;"></span>
           </button>
-          <button class="awsui-nav-link" id="nav-col-japanese-attack" type="button" onclick="switchCollection('japanese-attack')">
+          <button class="awsui-nav-link" id="nav-col-japanese-attack" type="button" data-action="switchCollection" data-arg="japanese-attack">
             <svg class="awsui-icon" viewBox="0 0 16 16">
               <path d="M1 2.5A1.5 1.5 0 0 1 2.5 1h3A1.5 1.5 0 0 1 7 2.5v11A1.5 1.5 0 0 0 5.5 12h-3A1.5 1.5 0 0 1 1 10.5v-8zM2.5 2a.5.5 0 0 0-.5.5v8a.5.5 0 0 0 .5.5h3a.5.5 0 0 1 .5.5V2.5a.5.5 0 0 0-.5-.5h-3z"/>
               <path d="M15 2.5A1.5 1.5 0 0 0 13.5 1h-3A1.5 1.5 0 0 0 9 2.5v11a1.5 1.5 0 0 1 1.5-1.5h3a1.5 1.5 0 0 0 1.5-1.5v-8zM13.5 2a.5.5 0 0 1 .5.5v8a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1 .5-.5V2.5a.5.5 0 0 1 .5-.5h3z"/>
@@ -123,14 +123,14 @@
       <div class="awsui-side-nav-section" style="margin-top: 16px;">
         <div class="awsui-side-nav-header">INFO</div>
         <nav class="awsui-side-nav-menu">
-          <button class="awsui-nav-link" id="nav-about" type="button" onclick="switchView('about', event)">
+          <button class="awsui-nav-link" id="nav-about" type="button" data-action="switchView" data-arg="about">
             <svg class="awsui-icon" viewBox="0 0 16 16">
               <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"/>
               <path d="m8.93 6.588-2.29.287-.082.38.45.083c.294.07.352.176.288.469l-.738 3.468c-.194.897.105 1.319.808 1.319.545 0 1.178-.252 1.465-.598l.088-.416c-.2.176-.492.246-.686.246-.275 0-.375-.193-.304-.533L8.93 6.588zM9 4.5a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/>
             </svg>
             <span class="awsui-nav-text">Info</span>
           </button>
-          <button class="awsui-nav-link" id="nav-stats" type="button" onclick="switchView('stats', event)">
+          <button class="awsui-nav-link" id="nav-stats" type="button" data-action="switchView" data-arg="stats">
             <svg class="awsui-icon" viewBox="0 0 16 16">
               <path d="M1 11a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1v-4zm5-4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V7zm5-5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1V2z"/>
             </svg>
@@ -153,19 +153,19 @@
             CGO 致力於打造沉浸式虛擬展廳，邀請您細細品味與探索
           </p>
           <div class="awsui-hero-actions">
-            <button class="awsui-btn awsui-btn-primary" type="button" onclick="switchCollection('korean-terms')">
+            <button class="awsui-btn awsui-btn-primary" type="button" data-action="switchCollection" data-arg="korean-terms">
               <span>進入「韓語單字量最強速成攻略」展廳</span>
               <svg class="awsui-icon" viewBox="0 0 16 16">
                 <path d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
               </svg>
             </button>
-            <button class="awsui-btn awsui-btn-normal" type="button" onclick="switchCollection('china-terms')">
+            <button class="awsui-btn awsui-btn-normal" type="button" data-action="switchCollection" data-arg="china-terms">
               <span>進入「簡中語境破解攻略」展廳</span>
               <svg class="awsui-icon" viewBox="0 0 16 16">
                 <path d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
               </svg>
             </button>
-            <button class="awsui-btn awsui-btn-tertiary" type="button" onclick="switchView('about', event)">
+            <button class="awsui-btn awsui-btn-tertiary" type="button" data-action="switchView" data-arg="about">
               <span>Info</span>
             </button>
           </div>
@@ -182,7 +182,7 @@
             <div class="awsui-welcome-card" id="welcome-card-korean-terms">
               <div class="awsui-welcome-card-header">
                 <div>
-                  <h3 class="awsui-welcome-card-title" id="welcome-card-title-korean-terms" onclick="switchCollection('korean-terms')" style="cursor: pointer;">韓語單字量最強速成攻略</h3>
+                  <h3 class="awsui-welcome-card-title" id="welcome-card-title-korean-terms" data-action="switchCollection" data-arg="korean-terms" style="cursor: pointer;">韓語單字量最強速成攻略</h3>
                   <div class="awsui-welcome-card-tags" id="welcome-card-tags-korean-terms">
                     <span class="awsui-welcome-card-tag">韓語</span>
                     <span class="awsui-welcome-card-tag">語彙</span>
@@ -196,7 +196,7 @@
 相信會對你很有幫助！
               </p>
               <div class="awsui-welcome-card-footer" style="display: flex; gap: 8px; align-items: center;">
-                <button class="awsui-welcome-card-action" type="button" onclick="switchCollection('korean-terms')">Enter Gallery &rarr;</button>
+                <button class="awsui-welcome-card-action" type="button" data-action="switchCollection" data-arg="korean-terms">Enter Gallery &rarr;</button>
               </div>
             </div>
 
@@ -204,7 +204,7 @@
             <div class="awsui-welcome-card" id="welcome-card-china-terms">
               <div class="awsui-welcome-card-header">
                 <div>
-                  <h3 class="awsui-welcome-card-title" id="welcome-card-title-china-terms" onclick="switchCollection('china-terms')" style="cursor: pointer;">簡中語境破解攻略</h3>
+                  <h3 class="awsui-welcome-card-title" id="welcome-card-title-china-terms" data-action="switchCollection" data-arg="china-terms" style="cursor: pointer;">簡中語境破解攻略</h3>
                   <div class="awsui-welcome-card-tags" id="welcome-card-tags-china-terms">
                     <span class="awsui-welcome-card-tag">大陸</span>
                     <span class="awsui-welcome-card-tag">語彙</span>
@@ -217,7 +217,7 @@
 同樣是中文，意思居然差這麼多？本展區精選大陸當代的網路熱詞與生活用語，幫你精準對照台灣熟悉的在地說法。從社群梗到日常表達，帶你快速看懂兩岸語境差異，掌握最道地的流行語脈絡！
               </p>
               <div class="awsui-welcome-card-footer" style="display: flex; gap: 8px; align-items: center;">
-                <button class="awsui-welcome-card-action" type="button" onclick="switchCollection('china-terms')">Enter Gallery &rarr;</button>
+                <button class="awsui-welcome-card-action" type="button" data-action="switchCollection" data-arg="china-terms">Enter Gallery &rarr;</button>
               </div>
             </div>
           </div>
@@ -231,7 +231,7 @@
         <!-- Header Section -->
         <section class="awsui-header">
           <div class="awsui-header-main-group" style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap; flex: 1 1 auto; min-width: 0;">
-            <h1 class="awsui-header-title" id="collection-header-title" style="cursor: pointer;" onclick="openCollectionModal()" title="點擊檢視展廳詳細資訊"><span class="collection-header-hall">Collection 101</span><span class="collection-header-name">日本特色詞彙一覽</span></h1>
+            <h1 class="awsui-header-title" id="collection-header-title" style="cursor: pointer;" data-action="openCollectionModal" title="點擊檢視展廳詳細資訊"><span class="collection-header-hall">Collection 101</span><span class="collection-header-name">日本特色詞彙一覽</span></h1>
           </div>
         </section>
 
@@ -257,27 +257,27 @@
                   <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/>
                 </svg>
               </span>
-              <input type="text" id="search-input" class="awsui-input" placeholder="尋找展品..." oninput="onSearchInput()">
+              <input type="text" id="search-input" class="awsui-input" placeholder="尋找展品..." data-input-action="onSearchInput">
             </div>
 
             <div class="awsui-quick-filters" id="quick-filter-tabs">
-              <button type="button" class="awsui-tab" data-tab="LATEST10" onclick="selectQuickFilter('LATEST10', this)">最新10</button>
-              <button type="button" class="awsui-tab" data-tab="RANDOM10" onclick="selectQuickFilter('RANDOM10', this)">隨機10</button>
-              <button type="button" class="awsui-tab" data-tab="BASIC100" id="quick-basic100" onclick="selectQuickFilter('BASIC100', this)">基礎100</button>
-              <button type="button" class="awsui-tab" data-tab="初級" id="quick-beginner" onclick="selectQuickFilter('初級', this)" style="display:none">初級</button>
-              <button type="button" class="awsui-tab" data-tab="中級" id="quick-intermediate" onclick="selectQuickFilter('中級', this)" style="display:none">中級</button>
-              <button type="button" class="awsui-tab" data-tab="高級" id="quick-advanced" onclick="selectQuickFilter('高級', this)" style="display:none">高級</button>
+              <button type="button" class="awsui-tab" data-tab="LATEST10" data-action="selectQuickFilter" data-arg="LATEST10">最新10</button>
+              <button type="button" class="awsui-tab" data-tab="RANDOM10" data-action="selectQuickFilter" data-arg="RANDOM10">隨機10</button>
+              <button type="button" class="awsui-tab" data-tab="BASIC100" id="quick-basic100" data-action="selectQuickFilter" data-arg="BASIC100">基礎100</button>
+              <button type="button" class="awsui-tab" data-tab="初級" id="quick-beginner" data-action="selectQuickFilter" data-arg="初級" style="display:none">初級</button>
+              <button type="button" class="awsui-tab" data-tab="中級" id="quick-intermediate" data-action="selectQuickFilter" data-arg="中級" style="display:none">中級</button>
+              <button type="button" class="awsui-tab" data-tab="高級" id="quick-advanced" data-action="selectQuickFilter" data-arg="高級" style="display:none">高級</button>
             </div>
           </div>
 
           <div class="awsui-filter-tabs-container">
-            <button type="button" id="btn-open-filter-modal" class="awsui-btn awsui-filter-trigger" onclick="openFilterModal()" title="Filter" aria-label="Filter">
+            <button type="button" id="btn-open-filter-modal" class="awsui-btn awsui-filter-trigger" data-action="openFilterModal" title="Filter" aria-label="Filter">
               <svg class="awsui-icon" viewBox="0 0 16 16" aria-hidden="true">
                 <polygon points="1.5,2 14.5,2 9.5,8.5 9.5,13.5 6.5,12 6.5,8.5"/>
               </svg>
             </button>
             <span id="filter-summary">読み方 正序</span>
-            <button type="button" id="btn-reset-filters" class="awsui-filter-reset" onclick="resetFilterAndDisplay()" title="Reset" aria-label="Reset" style="display: none;">Reset</button>
+            <button type="button" id="btn-reset-filters" class="awsui-filter-reset" data-action="resetFilterAndDisplay" title="Reset" aria-label="Reset" style="display: none;">Reset</button>
           </div>
 
           <!-- Uniform Height & Width Cards Grid -->
@@ -465,12 +465,12 @@
   </div>
 
   <!-- Detailed Meaning Modal for Long Text Inspection -->
-  <div class="awsui-modal-backdrop" id="detail-modal" onclick="closeDetailModalOnBackdrop(event)">
+  <div class="awsui-modal-backdrop" id="detail-modal" data-action="closeDetailModalOnBackdrop">
     <div class="awsui-modal">
       <div class="awsui-modal-body">
         <div class="awsui-modal-section-title awsui-modal-header-title">
           <span>Item</span>
-          <button class="awsui-icon-button" style="background:none; border:none; color:#16191f;" title="關閉" aria-label="關閉" onclick="closeDetailModal()">
+          <button class="awsui-icon-button" style="background:none; border:none; color:#16191f;" title="關閉" aria-label="關閉" data-action="closeDetailModal">
             <svg class="awsui-icon" viewBox="0 0 16 16">
               <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8 2.146 2.854z"/>
             </svg>
@@ -496,7 +496,7 @@
             </div>
             <div class="modal-pos-value-row">
               <div id="modal-pos" style="font-size: 18px; color: var(--awsui-color-text-body-default); font-weight: 400; line-height: 1.65;">--</div>
-              <button type="button" class="awsui-pos-show-more" id="modal-view-conjugation" onclick="handleConjugationClick()" style="display: none;">show<br>conjugation</button>
+              <button type="button" class="awsui-pos-show-more" id="modal-view-conjugation" data-action="handleConjugationClick" style="display: none;">show<br>conjugation</button>
             </div>
           </div>
           <div id="modal-level-section" class="awsui-modal-section">
@@ -517,7 +517,7 @@
           <div class="awsui-modal-section-title">
             <span>Description</span>
           </div>
-          <div id="modal-meaning-text" ondblclick="handleMeaningTextClick()"></div>
+          <div id="modal-meaning-text" data-dblclick-action="handleMeaningTextClick"></div>
         </div>
 
         <!-- C103 Standard Korean Dictionary (stdict) -->
@@ -554,12 +554,12 @@
   </div>
 
   <!-- Collection Detail Modal -->
-  <div class="awsui-modal-backdrop" id="collection-modal" onclick="closeCollectionModalOnBackdrop(event)">
+  <div class="awsui-modal-backdrop" id="collection-modal" data-action="closeCollectionModalOnBackdrop">
     <div class="awsui-modal awsui-modal-lg">
       <div class="awsui-modal-body">
         <div class="awsui-modal-section-title awsui-modal-header-title">
           <span>Collection</span>
-          <button class="awsui-icon-button" style="background:none; border:none; color:#16191f;" title="關閉" aria-label="關閉" onclick="closeCollectionModal()">
+          <button class="awsui-icon-button" style="background:none; border:none; color:#16191f;" title="關閉" aria-label="關閉" data-action="closeCollectionModal">
             <svg class="awsui-icon" viewBox="0 0 16 16">
               <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8 2.146 2.854z"/>
             </svg>
@@ -580,14 +580,14 @@
           <div class="awsui-modal-section-title">
             <span>Curator</span>
           </div>
-          <div id="collection-modal-curator" onclick="handleCuratorClick()" style="font-size: 18px; color: var(--awsui-color-text-body-default); font-weight: 400; line-height: 1.65;">--</div>
+          <div id="collection-modal-curator" data-action="handleCuratorClick" style="font-size: 18px; color: var(--awsui-color-text-body-default); font-weight: 400; line-height: 1.65;">--</div>
         </div>
 
         <div class="awsui-modal-section awsui-modal-description-section" style="margin-top: 20px;">
           <div class="awsui-modal-section-title">
             <span>Description</span>
           </div>
-          <div id="collection-modal-description" ondblclick="handleCollectionDescriptionClick()"></div>
+          <div id="collection-modal-description" data-dblclick-action="handleCollectionDescriptionClick"></div>
         </div>
 
         <div class="awsui-modal-divider"></div>
@@ -616,12 +616,12 @@
   </div>
 
   <!-- Display Panel -->
-  <div class="awsui-modal-backdrop" id="display-modal" onclick="closeDisplayModalOnBackdrop(event)">
+  <div class="awsui-modal-backdrop" id="display-modal" data-action="closeDisplayModalOnBackdrop">
     <div class="awsui-modal awsui-display-modal">
       <div class="awsui-modal-body">
         <div class="awsui-modal-section-title awsui-modal-header-title">
           <span>Display</span>
-          <button class="awsui-icon-button" style="background:none; border:none; color:#16191f;" title="關閉" aria-label="關閉" onclick="closeCatalogPanels()">
+          <button class="awsui-icon-button" style="background:none; border:none; color:#16191f;" title="關閉" aria-label="關閉" data-action="closeCatalogPanels">
             <svg class="awsui-icon" viewBox="0 0 16 16">
               <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8 2.146 2.854z"/>
             </svg>
@@ -633,59 +633,59 @@
           <div class="awsui-filter-modal-section">
             <div class="awsui-modal-section-title"><span>Sort by</span></div>
             <div class="awsui-tabs awsui-filter-modal-tabs" id="sort-field-tabs">
-              <button class="awsui-tab" data-tab="id" onclick="selectSortField('id', this)">編號</button>
-              <button class="awsui-tab" data-tab="title" onclick="selectSortField('title', this)">標題</button>
-              <button class="awsui-tab active" id="sort-field-reading" data-tab="standard" onclick="selectSortField('standard', this)">読み方</button>
-              <button class="awsui-tab" id="sort-field-subtitle" data-tab="subtitle" onclick="selectSortField('subtitle', this)" style="display: none;">副標</button>
-              <button class="awsui-tab" data-tab="random" onclick="selectSortField('random', this)">隨機</button>
-              <button class="awsui-tab" data-tab="created_at" onclick="selectSortField('created_at', this)">新增日期</button>
+              <button class="awsui-tab" data-tab="id" data-action="selectSortField" data-arg="id">編號</button>
+              <button class="awsui-tab" data-tab="title" data-action="selectSortField" data-arg="title">標題</button>
+              <button class="awsui-tab active" id="sort-field-reading" data-tab="standard" data-action="selectSortField" data-arg="standard">読み方</button>
+              <button class="awsui-tab" id="sort-field-subtitle" data-tab="subtitle" data-action="selectSortField" data-arg="subtitle" style="display: none;">副標</button>
+              <button class="awsui-tab" data-tab="random" data-action="selectSortField" data-arg="random">隨機</button>
+              <button class="awsui-tab" data-tab="created_at" data-action="selectSortField" data-arg="created_at">新增日期</button>
             </div>
           </div>
 
           <div class="awsui-filter-modal-section">
             <div class="awsui-modal-section-title"><span>Order</span></div>
             <div class="awsui-tabs awsui-filter-modal-tabs" id="sort-order-tabs">
-              <button class="awsui-tab active" data-tab="asc" onclick="selectSortOrder('asc', this)">正序</button>
-              <button class="awsui-tab" data-tab="desc" onclick="selectSortOrder('desc', this)">倒序</button>
+              <button class="awsui-tab active" data-tab="asc" data-action="selectSortOrder" data-arg="asc">正序</button>
+              <button class="awsui-tab" data-tab="desc" data-action="selectSortOrder" data-arg="desc">倒序</button>
             </div>
           </div>
 
           <div class="awsui-filter-modal-section">
             <div class="awsui-modal-section-title"><span>Page size</span></div>
             <div class="awsui-tabs awsui-filter-modal-tabs" id="page-size-tabs">
-              <button class="awsui-tab active" data-tab="10" onclick="selectPageSize('10', this)">10</button>
-              <button class="awsui-tab" data-tab="25" onclick="selectPageSize('25', this)">25</button>
-              <button class="awsui-tab" data-tab="50" onclick="selectPageSize('50', this)">50</button>
-              <button class="awsui-tab" data-tab="100" onclick="selectPageSize('100', this)">100</button>
-              <button class="awsui-tab" data-tab="all" onclick="selectPageSize('all', this)">All</button>
+              <button class="awsui-tab active" data-tab="10" data-action="selectPageSize" data-arg="10">10</button>
+              <button class="awsui-tab" data-tab="25" data-action="selectPageSize" data-arg="25">25</button>
+              <button class="awsui-tab" data-tab="50" data-action="selectPageSize" data-arg="50">50</button>
+              <button class="awsui-tab" data-tab="100" data-action="selectPageSize" data-arg="100">100</button>
+              <button class="awsui-tab" data-tab="all" data-action="selectPageSize" data-arg="all">All</button>
             </div>
           </div>
 
           <div class="awsui-filter-modal-section" id="display-script-section" style="display: none;">
             <div class="awsui-modal-section-title"><span>Script</span></div>
             <div class="awsui-tabs awsui-filter-modal-tabs" id="script-tabs">
-              <button class="awsui-tab active" data-tab="simplified" onclick="selectScriptVariant('simplified', this)">簡體</button>
-              <button class="awsui-tab" data-tab="traditional" onclick="selectScriptVariant('traditional', this)">繁體</button>
+              <button class="awsui-tab active" data-tab="simplified" data-action="selectScriptVariant" data-arg="simplified">簡體</button>
+              <button class="awsui-tab" data-tab="traditional" data-action="selectScriptVariant" data-arg="traditional">繁體</button>
             </div>
           </div>
           </div>
         </div>
 
         <div class="awsui-filter-modal-actions">
-          <button type="button" class="awsui-btn awsui-btn-tertiary" onclick="resetDisplaySettings()">Reset</button>
+          <button type="button" class="awsui-btn awsui-btn-tertiary" data-action="resetDisplaySettings">Reset</button>
         </div>
       </div>
     </div>
   </div>
 
   <!-- Filter Panel -->
-  <div class="awsui-modal-backdrop" id="filter-modal" onclick="closeFilterModalOnBackdrop(event)">
+  <div class="awsui-modal-backdrop" id="filter-modal" data-action="closeFilterModalOnBackdrop">
     <div class="awsui-modal awsui-filter-modal">
       <div class="awsui-modal-body">
         <div class="awsui-modal-section-title awsui-modal-header-title">
           <span id="filter-panel-title-filter">Filter</span>
           <span id="filter-panel-title-combined">Filter & Display</span>
-          <button class="awsui-icon-button" style="background:none; border:none; color:#16191f;" title="關閉" aria-label="關閉" onclick="closeCatalogPanels()">
+          <button class="awsui-icon-button" style="background:none; border:none; color:#16191f;" title="關閉" aria-label="關閉" data-action="closeCatalogPanels">
             <svg class="awsui-icon" viewBox="0 0 16 16">
               <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8 2.146 2.854z"/>
             </svg>
@@ -696,140 +696,140 @@
           <div class="awsui-filter-modal-section" id="filter-hangul-section" style="display: none;">
             <div class="awsui-modal-section-title"><span>Starts with</span></div>
             <div class="awsui-tabs awsui-filter-modal-tabs hangul-tabs" id="hangul-tabs">
-              <button class="awsui-tab active" data-tab="ALL" onclick="selectInitialTab('ALL', this)">不限</button>
-              <button class="awsui-tab hangul-only" data-tab="ㄱ" onclick="selectInitialTab('ㄱ', this)">ㄱ</button>
-              <button class="awsui-tab hangul-only" data-tab="ㄴ" onclick="selectInitialTab('ㄴ', this)">ㄴ</button>
-              <button class="awsui-tab hangul-only" data-tab="ㄷ" onclick="selectInitialTab('ㄷ', this)">ㄷ</button>
-              <button class="awsui-tab hangul-only" data-tab="ㄹ" onclick="selectInitialTab('ㄹ', this)">ㄹ</button>
-              <button class="awsui-tab hangul-only" data-tab="ㅁ" onclick="selectInitialTab('ㅁ', this)">ㅁ</button>
-              <button class="awsui-tab hangul-only" data-tab="ㅂ" onclick="selectInitialTab('ㅂ', this)">ㅂ</button>
-              <button class="awsui-tab hangul-only" data-tab="ㅅ" onclick="selectInitialTab('ㅅ', this)">ㅅ</button>
-              <button class="awsui-tab hangul-only" data-tab="ㅇ" onclick="selectInitialTab('ㅇ', this)">ㅇ</button>
-              <button class="awsui-tab hangul-only" data-tab="ㅈ" onclick="selectInitialTab('ㅈ', this)">ㅈ</button>
-              <button class="awsui-tab hangul-only" data-tab="ㅊ" onclick="selectInitialTab('ㅊ', this)">ㅊ</button>
-              <button class="awsui-tab hangul-only" data-tab="ㅋ" onclick="selectInitialTab('ㅋ', this)">ㅋ</button>
-              <button class="awsui-tab hangul-only" data-tab="ㅌ" onclick="selectInitialTab('ㅌ', this)">ㅌ</button>
-              <button class="awsui-tab hangul-only" data-tab="ㅍ" onclick="selectInitialTab('ㅍ', this)">ㅍ</button>
-              <button class="awsui-tab hangul-only" data-tab="ㅎ" onclick="selectInitialTab('ㅎ', this)">ㅎ</button>
+              <button class="awsui-tab active" data-tab="ALL" data-action="selectInitialTab" data-arg="ALL">不限</button>
+              <button class="awsui-tab hangul-only" data-tab="ㄱ" data-action="selectInitialTab" data-arg="ㄱ">ㄱ</button>
+              <button class="awsui-tab hangul-only" data-tab="ㄴ" data-action="selectInitialTab" data-arg="ㄴ">ㄴ</button>
+              <button class="awsui-tab hangul-only" data-tab="ㄷ" data-action="selectInitialTab" data-arg="ㄷ">ㄷ</button>
+              <button class="awsui-tab hangul-only" data-tab="ㄹ" data-action="selectInitialTab" data-arg="ㄹ">ㄹ</button>
+              <button class="awsui-tab hangul-only" data-tab="ㅁ" data-action="selectInitialTab" data-arg="ㅁ">ㅁ</button>
+              <button class="awsui-tab hangul-only" data-tab="ㅂ" data-action="selectInitialTab" data-arg="ㅂ">ㅂ</button>
+              <button class="awsui-tab hangul-only" data-tab="ㅅ" data-action="selectInitialTab" data-arg="ㅅ">ㅅ</button>
+              <button class="awsui-tab hangul-only" data-tab="ㅇ" data-action="selectInitialTab" data-arg="ㅇ">ㅇ</button>
+              <button class="awsui-tab hangul-only" data-tab="ㅈ" data-action="selectInitialTab" data-arg="ㅈ">ㅈ</button>
+              <button class="awsui-tab hangul-only" data-tab="ㅊ" data-action="selectInitialTab" data-arg="ㅊ">ㅊ</button>
+              <button class="awsui-tab hangul-only" data-tab="ㅋ" data-action="selectInitialTab" data-arg="ㅋ">ㅋ</button>
+              <button class="awsui-tab hangul-only" data-tab="ㅌ" data-action="selectInitialTab" data-arg="ㅌ">ㅌ</button>
+              <button class="awsui-tab hangul-only" data-tab="ㅍ" data-action="selectInitialTab" data-arg="ㅍ">ㅍ</button>
+              <button class="awsui-tab hangul-only" data-tab="ㅎ" data-action="selectInitialTab" data-arg="ㅎ">ㅎ</button>
             </div>
           </div>
 
           <div class="awsui-filter-modal-section" id="filter-kana-section" style="display: none;">
             <div class="awsui-modal-section-title"><span>Starts with</span></div>
             <div class="awsui-tabs awsui-filter-modal-tabs" id="kana-initial-tabs">
-              <button class="awsui-tab active" data-tab="ALL" onclick="selectInitialTab('ALL', this)">不限</button>
-              <button class="awsui-tab" data-tab="あ" onclick="selectInitialTab('あ', this)">あ行</button>
-              <button class="awsui-tab" data-tab="か" onclick="selectInitialTab('か', this)">か行</button>
-              <button class="awsui-tab" data-tab="さ" onclick="selectInitialTab('さ', this)">さ行</button>
-              <button class="awsui-tab" data-tab="た" onclick="selectInitialTab('た', this)">た行</button>
-              <button class="awsui-tab" data-tab="な" onclick="selectInitialTab('な', this)">な行</button>
-              <button class="awsui-tab" data-tab="は" onclick="selectInitialTab('は', this)">は行</button>
-              <button class="awsui-tab" data-tab="ま" onclick="selectInitialTab('ま', this)">ま行</button>
-              <button class="awsui-tab" data-tab="や" onclick="selectInitialTab('や', this)">や行</button>
-              <button class="awsui-tab" data-tab="ら" onclick="selectInitialTab('ら', this)">ら行</button>
-              <button class="awsui-tab" data-tab="わ" onclick="selectInitialTab('わ', this)">わ行</button>
+              <button class="awsui-tab active" data-tab="ALL" data-action="selectInitialTab" data-arg="ALL">不限</button>
+              <button class="awsui-tab" data-tab="あ" data-action="selectInitialTab" data-arg="あ">あ行</button>
+              <button class="awsui-tab" data-tab="か" data-action="selectInitialTab" data-arg="か">か行</button>
+              <button class="awsui-tab" data-tab="さ" data-action="selectInitialTab" data-arg="さ">さ行</button>
+              <button class="awsui-tab" data-tab="た" data-action="selectInitialTab" data-arg="た">た行</button>
+              <button class="awsui-tab" data-tab="な" data-action="selectInitialTab" data-arg="な">な行</button>
+              <button class="awsui-tab" data-tab="は" data-action="selectInitialTab" data-arg="は">は行</button>
+              <button class="awsui-tab" data-tab="ま" data-action="selectInitialTab" data-arg="ま">ま行</button>
+              <button class="awsui-tab" data-tab="や" data-action="selectInitialTab" data-arg="や">や行</button>
+              <button class="awsui-tab" data-tab="ら" data-action="selectInitialTab" data-arg="ら">ら行</button>
+              <button class="awsui-tab" data-tab="わ" data-action="selectInitialTab" data-arg="わ">わ行</button>
             </div>
           </div>
 
           <div class="awsui-filter-modal-section">
             <div class="awsui-modal-section-title"><span>Length</span></div>
             <div class="awsui-tabs awsui-filter-modal-tabs" id="length-tabs">
-              <button class="awsui-tab active" data-tab="ALL" onclick="selectLengthTab('ALL', this)">不限</button>
-              <button class="awsui-tab" data-tab="1" onclick="selectLengthTab('1', this)">1字</button>
-              <button class="awsui-tab" data-tab="2" onclick="selectLengthTab('2', this)">2字</button>
-              <button class="awsui-tab" data-tab="3" onclick="selectLengthTab('3', this)">3字</button>
-              <button class="awsui-tab" data-tab="4" onclick="selectLengthTab('4', this)">4字</button>
-              <button class="awsui-tab" data-tab="5+" onclick="selectLengthTab('5+', this)">5字+</button>
+              <button class="awsui-tab active" data-tab="ALL" data-action="selectLengthTab" data-arg="ALL">不限</button>
+              <button class="awsui-tab" data-tab="1" data-action="selectLengthTab" data-arg="1">1字</button>
+              <button class="awsui-tab" data-tab="2" data-action="selectLengthTab" data-arg="2">2字</button>
+              <button class="awsui-tab" data-tab="3" data-action="selectLengthTab" data-arg="3">3字</button>
+              <button class="awsui-tab" data-tab="4" data-action="selectLengthTab" data-arg="4">4字</button>
+              <button class="awsui-tab" data-tab="5+" data-action="selectLengthTab" data-arg="5+">5字+</button>
             </div>
           </div>
 
           <div class="awsui-filter-modal-section" id="filter-pos-section" style="display: none;">
             <div class="awsui-modal-section-title"><span>POS</span></div>
             <div class="awsui-tabs awsui-filter-modal-tabs" id="pos-tabs">
-              <button class="awsui-tab active" data-tab="ALL" onclick="selectPosTab('ALL', this)">不限</button>
-              <button class="awsui-tab" data-tab="名詞" onclick="selectPosTab('名詞', this)">名詞</button>
-              <button class="awsui-tab" data-tab="動詞" onclick="selectPosTab('動詞', this)">動詞</button>
-              <button class="awsui-tab" data-tab="形容詞" onclick="selectPosTab('形容詞', this)">形容詞</button>
-              <button class="awsui-tab" data-tab="副詞" onclick="selectPosTab('副詞', this)">副詞</button>
-              <button class="awsui-tab pos-tab-more" data-tab="感嘆詞" onclick="selectPosTab('感嘆詞', this)">感嘆詞</button>
-              <button class="awsui-tab pos-tab-more" data-tab="冠形詞" onclick="selectPosTab('冠形詞', this)">冠形詞</button>
-              <button class="awsui-tab pos-tab-more" data-tab="代名詞" onclick="selectPosTab('代名詞', this)">代名詞</button>
-              <button class="awsui-tab pos-tab-more" data-tab="量詞" onclick="selectPosTab('量詞', this)">量詞</button>
-              <button class="awsui-tab pos-tab-more" data-tab="數詞" onclick="selectPosTab('數詞', this)">數詞</button>
-              <button class="awsui-tab pos-tab-more" data-tab="依存名詞" onclick="selectPosTab('依存名詞', this)">依存名詞</button>
-              <button type="button" class="awsui-pos-show-more" id="pos-show-more" onclick="showMorePosTabs()">more</button>
+              <button class="awsui-tab active" data-tab="ALL" data-action="selectPosTab" data-arg="ALL">不限</button>
+              <button class="awsui-tab" data-tab="名詞" data-action="selectPosTab" data-arg="名詞">名詞</button>
+              <button class="awsui-tab" data-tab="動詞" data-action="selectPosTab" data-arg="動詞">動詞</button>
+              <button class="awsui-tab" data-tab="形容詞" data-action="selectPosTab" data-arg="形容詞">形容詞</button>
+              <button class="awsui-tab" data-tab="副詞" data-action="selectPosTab" data-arg="副詞">副詞</button>
+              <button class="awsui-tab pos-tab-more" data-tab="感嘆詞" data-action="selectPosTab" data-arg="感嘆詞">感嘆詞</button>
+              <button class="awsui-tab pos-tab-more" data-tab="冠形詞" data-action="selectPosTab" data-arg="冠形詞">冠形詞</button>
+              <button class="awsui-tab pos-tab-more" data-tab="代名詞" data-action="selectPosTab" data-arg="代名詞">代名詞</button>
+              <button class="awsui-tab pos-tab-more" data-tab="量詞" data-action="selectPosTab" data-arg="量詞">量詞</button>
+              <button class="awsui-tab pos-tab-more" data-tab="數詞" data-action="selectPosTab" data-arg="數詞">數詞</button>
+              <button class="awsui-tab pos-tab-more" data-tab="依存名詞" data-action="selectPosTab" data-arg="依存名詞">依存名詞</button>
+              <button type="button" class="awsui-pos-show-more" id="pos-show-more" data-action="showMorePosTabs">more</button>
             </div>
           </div>
 
           <div class="awsui-filter-modal-section" id="filter-irregular-section" style="display: none;">
             <div class="awsui-modal-section-title"><span>Irregular</span></div>
             <div class="awsui-tabs awsui-filter-modal-tabs" id="irregular-tabs">
-              <button class="awsui-tab active" data-tab="ALL" onclick="selectIrregularTab('ALL', this)">不限</button>
-              <button class="awsui-tab" data-tab="으" onclick="selectIrregularTab('으', this)">으脫落</button>
-              <button class="awsui-tab" data-tab="ㄹ" onclick="selectIrregularTab('ㄹ', this)">ㄹ脫落</button>
-              <button class="awsui-tab" data-tab="ㅂ" onclick="selectIrregularTab('ㅂ', this)">ㅂ不規則</button>
-              <button class="awsui-tab" data-tab="르" onclick="selectIrregularTab('르', this)">르不規則</button>
-              <button class="awsui-tab irregular-tab-more" data-tab="ㅎ" onclick="selectIrregularTab('ㅎ', this)">ㅎ不規則</button>
-              <button class="awsui-tab irregular-tab-more" data-tab="ㅅ" onclick="selectIrregularTab('ㅅ', this)">ㅅ不規則</button>
-              <button class="awsui-tab irregular-tab-more" data-tab="ㄷ" onclick="selectIrregularTab('ㄷ', this)">ㄷ不規則</button>
-              <button class="awsui-tab irregular-tab-more" data-tab="러" onclick="selectIrregularTab('러', this)">러不規則</button>
-              <button class="awsui-tab irregular-tab-more" data-tab="우" onclick="selectIrregularTab('우', this)">우不規則</button>
-              <button class="awsui-tab irregular-tab-more" data-tab="여" onclick="selectIrregularTab('여', this)">여不規則</button>
-              <button type="button" class="awsui-pos-show-more" id="irregular-show-more" onclick="showMoreIrregularTabs()">more</button>
+              <button class="awsui-tab active" data-tab="ALL" data-action="selectIrregularTab" data-arg="ALL">不限</button>
+              <button class="awsui-tab" data-tab="으" data-action="selectIrregularTab" data-arg="으">으脫落</button>
+              <button class="awsui-tab" data-tab="ㄹ" data-action="selectIrregularTab" data-arg="ㄹ">ㄹ脫落</button>
+              <button class="awsui-tab" data-tab="ㅂ" data-action="selectIrregularTab" data-arg="ㅂ">ㅂ不規則</button>
+              <button class="awsui-tab" data-tab="르" data-action="selectIrregularTab" data-arg="르">르不規則</button>
+              <button class="awsui-tab irregular-tab-more" data-tab="ㅎ" data-action="selectIrregularTab" data-arg="ㅎ">ㅎ不規則</button>
+              <button class="awsui-tab irregular-tab-more" data-tab="ㅅ" data-action="selectIrregularTab" data-arg="ㅅ">ㅅ不規則</button>
+              <button class="awsui-tab irregular-tab-more" data-tab="ㄷ" data-action="selectIrregularTab" data-arg="ㄷ">ㄷ不規則</button>
+              <button class="awsui-tab irregular-tab-more" data-tab="러" data-action="selectIrregularTab" data-arg="러">러不規則</button>
+              <button class="awsui-tab irregular-tab-more" data-tab="우" data-action="selectIrregularTab" data-arg="우">우不規則</button>
+              <button class="awsui-tab irregular-tab-more" data-tab="여" data-action="selectIrregularTab" data-arg="여">여不規則</button>
+              <button type="button" class="awsui-pos-show-more" id="irregular-show-more" data-action="showMoreIrregularTabs">more</button>
             </div>
           </div>
 
           <div class="awsui-filter-modal-section" id="filter-level-section" style="display: none;">
             <div class="awsui-modal-section-title"><span>Level</span></div>
             <div class="awsui-tabs awsui-filter-modal-tabs" id="level-tabs">
-              <button class="awsui-tab active" data-tab="ALL" onclick="selectLevelTab('ALL', this)">不限</button>
-              <button class="awsui-tab" data-tab="初級" onclick="selectLevelTab('初級', this)">初級</button>
-              <button class="awsui-tab" data-tab="中級" onclick="selectLevelTab('中級', this)">中級</button>
-              <button class="awsui-tab" data-tab="高級" onclick="selectLevelTab('高級', this)">高級</button>
+              <button class="awsui-tab active" data-tab="ALL" data-action="selectLevelTab" data-arg="ALL">不限</button>
+              <button class="awsui-tab" data-tab="初級" data-action="selectLevelTab" data-arg="初級">初級</button>
+              <button class="awsui-tab" data-tab="中級" data-action="selectLevelTab" data-arg="中級">中級</button>
+              <button class="awsui-tab" data-tab="高級" data-action="selectLevelTab" data-arg="高級">高級</button>
             </div>
           </div>
 
           <div class="awsui-filter-modal-section" id="filter-etymology-section" style="display: none;">
             <div class="awsui-modal-section-title"><span>Etymology</span></div>
             <div class="awsui-tabs awsui-filter-modal-tabs" id="etymology-tabs">
-              <button class="awsui-tab active" data-tab="ALL" onclick="selectEtymologyTab('ALL', this)">不限</button>
-              <button class="awsui-tab" data-tab="漢字語" onclick="selectEtymologyTab('漢字語', this)">漢字語</button>
-              <button class="awsui-tab" data-tab="外來語" onclick="selectEtymologyTab('外來語', this)">外來語</button>
-              <button class="awsui-tab" data-tab="固有語" onclick="selectEtymologyTab('固有語', this)">固有語</button>
-              <button class="awsui-tab" data-tab="混種語" onclick="selectEtymologyTab('混種語', this)">混種語</button>
+              <button class="awsui-tab active" data-tab="ALL" data-action="selectEtymologyTab" data-arg="ALL">不限</button>
+              <button class="awsui-tab" data-tab="漢字語" data-action="selectEtymologyTab" data-arg="漢字語">漢字語</button>
+              <button class="awsui-tab" data-tab="外來語" data-action="selectEtymologyTab" data-arg="外來語">外來語</button>
+              <button class="awsui-tab" data-tab="固有語" data-action="selectEtymologyTab" data-arg="固有語">固有語</button>
+              <button class="awsui-tab" data-tab="混種語" data-action="selectEtymologyTab" data-arg="混種語">混種語</button>
             </div>
           </div>
 
           <div class="awsui-filter-modal-section" id="filter-kind-section" style="display: none;">
             <div class="awsui-modal-section-title"><span>Category</span></div>
             <div class="awsui-tabs awsui-filter-modal-tabs" id="kind-tabs">
-              <button class="awsui-tab active" data-tab="ALL" onclick="selectKindTab('ALL', this)">不限</button>
-              <button class="awsui-tab" data-tab="BASIC100" id="kind-basic100" onclick="selectKindTab('BASIC100', this)">基礎100</button>
-              <button class="awsui-tab" data-tab="人名" id="kind-person" onclick="selectKindTab('人名', this)" style="display: none;">人名</button>
-              <button class="awsui-tab" data-tab="團體名" id="kind-group" onclick="selectKindTab('團體名', this)" style="display: none;">團體名</button>
-              <button class="awsui-tab" data-tab="公司名" id="kind-company" onclick="selectKindTab('公司名', this)" style="display: none;">公司名</button>
+              <button class="awsui-tab active" data-tab="ALL" data-action="selectKindTab" data-arg="ALL">不限</button>
+              <button class="awsui-tab" data-tab="BASIC100" id="kind-basic100" data-action="selectKindTab" data-arg="BASIC100">基礎100</button>
+              <button class="awsui-tab" data-tab="人名" id="kind-person" data-action="selectKindTab" data-arg="人名" style="display: none;">人名</button>
+              <button class="awsui-tab" data-tab="團體名" id="kind-group" data-action="selectKindTab" data-arg="團體名" style="display: none;">團體名</button>
+              <button class="awsui-tab" data-tab="公司名" id="kind-company" data-action="selectKindTab" data-arg="公司名" style="display: none;">公司名</button>
             </div>
           </div>
           <div id="filter-combined-host"></div>
         </div>
 
         <div class="awsui-filter-modal-actions" id="filter-reset-actions">
-          <button type="button" class="awsui-btn awsui-btn-tertiary" onclick="resetFineFilters()">Reset</button>
+          <button type="button" class="awsui-btn awsui-btn-tertiary" data-action="resetFineFilters">Reset</button>
         </div>
         <div class="awsui-filter-modal-actions" id="filter-display-actions">
-          <button type="button" class="awsui-btn awsui-btn-tertiary" onclick="resetFilterAndDisplay()">Reset</button>
+          <button type="button" class="awsui-btn awsui-btn-tertiary" data-action="resetFilterAndDisplay">Reset</button>
         </div>
       </div>
     </div>
   </div>
 
   <!-- Profile Panel -->
-  <div class="awsui-modal-backdrop" id="profile-modal" onclick="closeProfileModalOnBackdrop(event)">
+  <div class="awsui-modal-backdrop" id="profile-modal" data-action="closeProfileModalOnBackdrop">
     <div class="awsui-modal">
       <div class="awsui-modal-body">
         <div class="awsui-modal-section-title awsui-modal-header-title">
           <span>Profile</span>
-          <button class="awsui-icon-button" style="background:none; border:none; color:#16191f;" title="關閉" aria-label="關閉" onclick="closeProfileModal()">
+          <button class="awsui-icon-button" style="background:none; border:none; color:#16191f;" title="關閉" aria-label="關閉" data-action="closeProfileModal">
             <svg class="awsui-icon" viewBox="0 0 16 16">
               <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8 2.146 2.854z"/>
             </svg>
@@ -888,12 +888,12 @@
   </div>
 
   <!-- C103 Conjugation Panel -->
-  <div class="awsui-modal-backdrop" id="conjugation-modal" onclick="closeConjugationModalOnBackdrop(event)">
+  <div class="awsui-modal-backdrop" id="conjugation-modal" data-action="closeConjugationModalOnBackdrop">
     <div class="awsui-modal">
       <div class="awsui-modal-body">
         <div class="awsui-modal-section-title awsui-modal-header-title">
           <span>Conjugation</span>
-          <button class="awsui-icon-button" style="background:none; border:none; color:#16191f;" title="關閉" aria-label="關閉" onclick="closeConjugationModal()">
+          <button class="awsui-icon-button" style="background:none; border:none; color:#16191f;" title="關閉" aria-label="關閉" data-action="closeConjugationModal">
             <svg class="awsui-icon" viewBox="0 0 16 16">
               <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8 2.146 2.854z"/>
             </svg>
@@ -908,12 +908,12 @@
   </div>
 
   <!-- Description Full Content Modal -->
-  <div class="awsui-modal-backdrop" id="description-modal" onclick="closeDescriptionModalOnBackdrop(event)">
+  <div class="awsui-modal-backdrop" id="description-modal" data-action="closeDescriptionModalOnBackdrop">
     <div class="awsui-modal awsui-modal-lg">
       <div class="awsui-modal-body">
         <div class="awsui-modal-section-title awsui-modal-header-title">
           <span>Description</span>
-          <button class="awsui-icon-button" style="background:none; border:none; color:#16191f;" title="關閉" aria-label="關閉" onclick="closeDescriptionModal()">
+          <button class="awsui-icon-button" style="background:none; border:none; color:#16191f;" title="關閉" aria-label="關閉" data-action="closeDescriptionModal">
             <svg class="awsui-icon" viewBox="0 0 16 16">
               <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8 2.146 2.854z"/>
             </svg>

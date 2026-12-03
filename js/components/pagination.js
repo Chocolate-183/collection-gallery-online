@@ -27,7 +27,8 @@ function createArrowButton(label, icon, disabled, page) {
   btn.setAttribute('aria-label', label);
   btn.innerHTML = icon;
   btn.disabled = disabled;
-  btn.onclick = () => goToPage(page);
+  btn.setAttribute('data-action', 'goToPage');
+  btn.setAttribute('data-arg', String(page));
   return btn;
 }
 
@@ -53,14 +54,15 @@ export function renderPagination(total) {
     const btn = document.createElement('button');
     btn.className = `awsui-page-btn ${p === currentPage ? 'active' : ''}`;
     btn.innerText = p;
-    btn.onclick = () => goToPage(p);
+    btn.setAttribute('data-action', 'goToPage');
+    btn.setAttribute('data-arg', String(p));
     controls.appendChild(btn);
   });
   controls.appendChild(createArrowButton('下一頁', CHEVRON_RIGHT, currentPage === totalPages, currentPage + 1));
 }
 
 /** Changes page without moving the viewport. */
-function goToPage(p) {
+export function goToPage(p) {
   const y = typeof window !== 'undefined' ? window.scrollY : 0;
   store.set({ currentPage: p });
   renderCards();
