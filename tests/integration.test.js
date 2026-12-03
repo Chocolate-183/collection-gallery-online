@@ -759,3 +759,40 @@ test('Keyboard paging moves the Catalog one page and stops at both edges', async
 
   store.set({ allRecords: [], filteredRecords: [], currentPage: 1 });
 });
+
+test('Every interaction is delegated: no inline handler attributes, every data-action is registered', async () => {
+  mockDOM({});
+  const sources = ['index.html', 'js/components/cards.js', 'js/components/pagination.js', 'js/components/modal.js', 'js/components/conjugation.js']
+    .map(f => [f, readFileSync(resolve(f), 'utf-8')]);
+
+  // 1. No HTML event handler attributes and no onclick-property assignments anywhere.
+  for (const [file, src] of sources) {
+    const inline = src.match(/\son(click|dblclick|input|change|submit|keyup|keydown|mouse[a-z]+|focus|blur)\s*=/g);
+    assert.equal(inline, null, `${file} still uses inline event handler attributes: ${inline}`);
+    assert.equal(/\.(onclick|oninput|onchange|ondblclick)\s*=/.test(src), false,
+      `${file} still assigns an event handler property`);
+  }
+
+  // 2. Every declared action resolves to a handler in the delegation registry.
+  const { ACTIONS, dispatchAction } = await import('../js/events.js');
+  const declared = new Set();
+  for (const [, src] of sources) {
+    for (const m of src.matchAll(/data-(?:dblclick-|input-)?action="([^"${]+)"/g)) declared.add(m[1]);
+    for (const m of src.matchAll(/setAttribute\('data-action',\s*'([^']+)'\)/g)) declared.add(m[1]);
+  }
+  assert.ok(declared.size > 20, `expected the markup to declare many actions, found ${declared.size}`);
+  for (const name of declared) {
+    assert.equal(typeof ACTIONS[name], 'function', `data-action="${name}" has no handler in ACTIONS`);
+  }
+
+  // 3. dispatchAction walks up to the nearest element carrying the attribute and forwards data-arg.
+  const calls = [];
+  const original = ACTIONS.selectPosTab;
+  ACTIONS.selectPosTab = (ctx) => calls.push(ctx.arg);
+  const button = createMockElement({ 'data-action': 'selectPosTab', 'data-arg': '動詞' });
+  const icon = createMockElement({ closest: (sel) => (sel === '[data-action]' ? button : null) });
+  assert.equal(dispatchAction({ target: icon }, 'data-action'), true);
+  assert.deepEqual(calls, ['動詞']);
+  assert.equal(dispatchAction({ target: createMockElement({ closest: () => null }) }, 'data-action'), false);
+  ACTIONS.selectPosTab = original;
+});
