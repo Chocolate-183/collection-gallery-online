@@ -737,8 +737,7 @@ a:focus {
 
 .awsui-filter-reset:hover,
 .awsui-filter-reset:active,
-.awsui-filter-reset:focus,
-.awsui-filter-reset:focus-visible {
+.awsui-filter-reset:focus {
   background: transparent;
   border: none;
   outline: none;
@@ -1760,7 +1759,6 @@ a:focus {
 
 .modal-reference-link:hover,
 .modal-reference-link:focus,
-.modal-reference-link:focus-visible,
 .modal-reference-link:visited {
   color: var(--awsui-color-text-body-default);
   outline: none;
