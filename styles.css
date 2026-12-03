@@ -655,6 +655,7 @@ a:focus {
   background: #ffffff;
   color: var(--awsui-color-text-body-secondary);
   cursor: pointer;
+  outline: none;
   transition: all 0.15s ease;
 }
 .awsui-tab:hover {
