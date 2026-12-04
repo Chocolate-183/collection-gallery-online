@@ -6075,7 +6075,7 @@
   {
     "id": "#C103-0291",
     "ja_term": "시간 | 時間",
-    "tw_translation": "時間\n\n㊟ 常見搭配\n시간 을 내다 (空出時間)",
+    "tw_translation": "時間\n\n㊟ 常見搭配\n시간을 내다 (空出時間)\n시간을 거스르다 (時光倒流)",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -19082,7 +19082,7 @@
   {
     "id": "#C103-0903",
     "ja_term": "걸다",
-    "tw_translation": "掛、打電話",
+    "tw_translation": "掛、打電話\n\n㊟ 好用句子\n지금 거신 번호는 없는 번호입니다 (您撥的號碼是空號)\n확인 후 다시 걸어 주시기 바랍니다 (請查明後再撥)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -24105,7 +24105,7 @@
   {
     "id": "#C103-1137",
     "ja_term": "생각",
-    "tw_translation": "想法\n\n㊟ 好用句子\n생각은 했지만 (雖然有想過，但是……)\n생각 중 (考慮中)",
+    "tw_translation": "想法\n\n㊟ 好用句子\n생각은 했지만 (雖然有想過，但是……)\n생각 중 (考慮中)\n생각보다 어려워요 (比想像中難)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -41419,7 +41419,7 @@
   {
     "id": "#C103-1976",
     "ja_term": "규칙 | 規則",
-    "tw_translation": "規則、規律",
+    "tw_translation": "規則、規律\n\n㊟ 常見搭配\n규칙을 어기다 (違反規則)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -46834,7 +46834,7 @@
   {
     "id": "#C103-2233",
     "ja_term": "나이",
-    "tw_translation": "年齡、年紀",
+    "tw_translation": "年齡、年紀\n\n㊟ 好用句子\n나이에 비해 어려 보여요 (看起來比實際年齡年輕)\n나이에 비해 성숙해 보여요 (看起來比實際年齡成熟)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -48772,7 +48772,7 @@
   },
   {
     "id": "#C103-2325",
-    "ja_term": "년생 | 年生. 80~",
+    "ja_term": "년생 | 年生",
     "tw_translation": "年生、年出生（如80年生）",
     "reading": "",
     "created_at": "2026-10-08",
@@ -48783,7 +48783,7 @@
       "이내 | 以內",
       "척 | 隻"
     ],
-    "subtitle": "年生. 80~",
+    "subtitle": "年生",
     "traditional_term": "",
     "tags": [],
     "etymology": "漢字語",
@@ -127162,7 +127162,7 @@
   {
     "id": "#C103-6186",
     "ja_term": "거스르다",
-    "tw_translation": "違背、違逆；找零",
+    "tw_translation": "① 違背\n\n② 逆向運動\n\n③ 找零",
     "reading": "",
     "created_at": "2026-12-01",
     "recommendations": [
@@ -127266,7 +127266,7 @@
   },
   {
     "id": "#C103-6191",
-    "ja_term": "번호 키",
+    "ja_term": "번호 키 | 番號 Key",
     "tw_translation": "密碼鎖（電子門鎖）",
     "reading": "",
     "created_at": "2026-12-01",
@@ -127277,12 +127277,159 @@
       "냉장 | 冷藏",
       "카카오 | Kakao"
     ],
-    "subtitle": "",
+    "subtitle": "番號 Key",
     "traditional_term": "",
     "tags": [],
     "etymology": "混種語",
     "pos": "名詞",
     "level": "無等級",
     "row_index": 6190
+  },
+  {
+    "id": "#C103-6192",
+    "ja_term": "PC방",
+    "tw_translation": "網咖",
+    "reading": "",
+    "created_at": "2026-12-04",
+    "recommendations": [
+      "노래방",
+      "방 | 房",
+      "책방 | 冊房",
+      "컴퓨터 | computer",
+      "인터넷 | internet"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "混種語",
+    "pos": "名詞",
+    "level": "初級",
+    "row_index": 6191
+  },
+  {
+    "id": "#C103-6193",
+    "ja_term": "명심 | 銘心",
+    "tw_translation": "銘記在心、牢記",
+    "reading": "",
+    "created_at": "2026-12-04",
+    "recommendations": [
+      "양심 | 良心",
+      "자부심 | 自負心",
+      "자존심 | 自尊心",
+      "무관심 | 無關心",
+      "핵심 | 核心"
+    ],
+    "subtitle": "銘心",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6192
+  },
+  {
+    "id": "#C103-6194",
+    "ja_term": "소각장 | 燒却場",
+    "tw_translation": "焚化廠、焚化爐",
+    "reading": "",
+    "created_at": "2026-12-04",
+    "recommendations": [
+      "종량제 | 從量制",
+      "표시판 | 標示板",
+      "표지판 | 標示板",
+      "부대 | 部隊",
+      "학당 | 學堂"
+    ],
+    "subtitle": "燒却場",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6193
+  },
+  {
+    "id": "#C103-6195",
+    "ja_term": "동의서 | 同意書",
+    "tw_translation": "同意書",
+    "reading": "",
+    "created_at": "2026-12-04",
+    "recommendations": [
+      "동의 | 同意",
+      "신청서 | 申請書",
+      "이력서 | 履歷書",
+      "보고서 | 報告書",
+      "서류 | 書類"
+    ],
+    "subtitle": "同意書",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6194
+  },
+  {
+    "id": "#C103-6196",
+    "ja_term": "과반수 | 過半數",
+    "tw_translation": "過半數",
+    "reading": "",
+    "created_at": "2026-12-04",
+    "recommendations": [
+      "대다수 | 大多數",
+      "다수 | 多數",
+      "상당수 | 相當數",
+      "소수 | 少數",
+      "수 | 數"
+    ],
+    "subtitle": "過半數",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6195
+  },
+  {
+    "id": "#C103-6197",
+    "ja_term": "재개 | 再開",
+    "tw_translation": "重啟、重新開始、恢復",
+    "reading": "",
+    "created_at": "2026-12-04",
+    "recommendations": [
+      "재생 | 再生",
+      "개방 | 開放",
+      "전개 | 展開",
+      "중단 | 中斷",
+      "정지 | 停止"
+    ],
+    "subtitle": "再開",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6196
+  },
+  {
+    "id": "#C103-6198",
+    "ja_term": "임의 | 任意",
+    "tw_translation": "任意、隨意",
+    "reading": "",
+    "created_at": "2026-12-04",
+    "recommendations": [
+      "의사 | 意思",
+      "의도 | 意圖",
+      "의지 | 意志",
+      "의욕 | 意欲",
+      "담임 | 擔任"
+    ],
+    "subtitle": "任意",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6197
   }
 ]
