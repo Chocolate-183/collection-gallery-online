@@ -24,6 +24,8 @@ import {
   filterByCategory,
   filterByIrregular,
   sortRecords,
+  getSearchRelevanceRank,
+  SEARCH_RANKS,
   getFilterSummary
 } from '../js/filter.js';
 import {
@@ -189,6 +191,41 @@ test('Filter engine chains query, length, initials, etymology, POS, and sort', (
   ];
   const latest = sortRecords(dated, { sortField: SORT_FIELDS.CREATED_AT, sortOrder: SORT_ORDERS.DESC });
   assert.deepEqual(latest.map(r => r.id), ['same-b', 'same-a', 'old']);
+});
+
+test('Search relevance ranks title exact > prefix > partial > other, then the chosen sort', () => {
+  const records = [
+    { id: 'other', ja_term: 'とり', tw_translation: 'かさ的朋友', row_index: 1 },
+    { id: 'partial', ja_term: 'あまかさ', row_index: 2 },
+    { id: 'exact', ja_term: 'かさ', row_index: 3 },
+    { id: 'prefix', ja_term: 'かさなる', row_index: 4 },
+    { id: 'prefix-trad', ja_term: '우산', traditional_term: 'かさブランド', row_index: 5 }
+  ];
+
+  assert.equal(getSearchRelevanceRank(records[2], 'かさ'), SEARCH_RANKS.EXACT);
+  assert.equal(getSearchRelevanceRank(records[3], 'かさ'), SEARCH_RANKS.PREFIX);
+  assert.equal(getSearchRelevanceRank(records[4], 'かさ'), SEARCH_RANKS.PREFIX);
+  assert.equal(getSearchRelevanceRank(records[1], 'かさ'), SEARCH_RANKS.PARTIAL);
+  assert.equal(getSearchRelevanceRank(records[0], 'かさ'), SEARCH_RANKS.OTHER);
+  assert.equal(getSearchRelevanceRank(records[2], 'KASA'), SEARCH_RANKS.OTHER);
+  assert.equal(getSearchRelevanceRank({ ja_term: 'Kasa' }, 'kasa'), SEARCH_RANKS.EXACT);
+
+  const sorted = sortRecords(records, { sortField: SORT_FIELDS.ID, sortOrder: SORT_ORDERS.ASC, searchQuery: 'かさ' });
+  assert.deepEqual(sorted.map(r => r.id), ['exact', 'prefix', 'prefix-trad', 'partial', 'other']);
+
+  // Within one relevance tier the selected sort still applies.
+  const tied = sortRecords(
+    [
+      { id: 'b', ja_term: 'かさなる', row_index: 1 },
+      { id: 'a', ja_term: 'かさぶた', row_index: 2 }
+    ],
+    { sortField: SORT_FIELDS.ID, sortOrder: SORT_ORDERS.ASC, searchQuery: 'かさ' }
+  );
+  assert.deepEqual(tied.map(r => r.id), ['a', 'b']);
+
+  // No query: relevance is inert, sheet/sort order is untouched.
+  const unsearched = sortRecords(records, { sortField: SORT_FIELDS.ID, sortOrder: SORT_ORDERS.ASC });
+  assert.deepEqual(unsearched.map(r => r.id), ['exact', 'other', 'partial', 'prefix', 'prefix-trad']);
 });
 
 test('Sheets URL builders', () => {
