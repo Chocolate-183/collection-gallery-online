@@ -42773,5 +42773,152 @@
     "pos": "",
     "level": "",
     "row_index": 2023
+  },
+  {
+    "id": "#C101-2025",
+    "ja_term": "天橋立",
+    "tw_translation": "天橋立（位於京都府宮津市的沙洲景觀，日本三景之一）",
+    "reading": "あまのはしだて",
+    "created_at": "2026-12-07",
+    "recommendations": [
+      "風物詩",
+      "雪月花",
+      "干潟",
+      "散策",
+      "案内図"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2024
+  },
+  {
+    "id": "#C101-2026",
+    "ja_term": "完走",
+    "tw_translation": "跑完全程、完賽（馬拉松等競賽或活動從頭到尾完成全程）",
+    "reading": "かんそう",
+    "created_at": "2026-12-07",
+    "recommendations": [
+      "完遂",
+      "徒競走",
+      "競歩",
+      "陸上部",
+      "完全燃焼"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2025
+  },
+  {
+    "id": "#C101-2027",
+    "ja_term": "教科",
+    "tw_translation": "學科、教學科目（學校教育中劃分的各門學科，如國語、數學等）",
+    "reading": "きょうか",
+    "created_at": "2026-12-07",
+    "recommendations": [
+      "授業",
+      "時間割",
+      "勉強",
+      "単位",
+      "宿題"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2026
+  },
+  {
+    "id": "#C101-2028",
+    "ja_term": "気分一新",
+    "tw_translation": "煥然一新、轉換心情（徹底改變心情，以全新心態重新出發）",
+    "reading": "きぶんいっしん",
+    "created_at": "2026-12-07",
+    "recommendations": [
+      "気分転換",
+      "気分",
+      "四字熟語",
+      "心意気",
+      "気合"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2027
+  },
+  {
+    "id": "#C101-2029",
+    "ja_term": "再入荷",
+    "tw_translation": "補貨、再次進貨（缺貨商品重新進貨上架）",
+    "reading": "さいにゅうか",
+    "created_at": "2026-12-07",
+    "recommendations": [
+      "発注",
+      "納品",
+      "新着",
+      "絶賛発売中",
+      "通信販売"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2028
+  },
+  {
+    "id": "#C101-2030",
+    "ja_term": "機内食",
+    "tw_translation": "飛機餐、機上餐點（航空公司在飛行途中提供給乘客的餐點）",
+    "reading": "きないしょく",
+    "created_at": "2026-12-07",
+    "recommendations": [
+      "飛行機",
+      "客室乗務員",
+      "CA",
+      "空港",
+      "駅弁"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2029
+  },
+  {
+    "id": "#C101-2031",
+    "ja_term": "桜前線",
+    "tw_translation": "櫻花前線（預測日本各地櫻花開花時間由南向北推進的等值線）",
+    "reading": "さくらぜんせん",
+    "created_at": "2026-12-07",
+    "recommendations": [
+      "桜吹雪",
+      "春一番",
+      "春日和",
+      "風物詩",
+      "散策"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2030
   }
 ]
