@@ -1417,7 +1417,7 @@ a:focus {
   opacity: 0;
   clip-path: inset(15% -80px 15% -80px);
   transition: opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1),
-    clip-path 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    clip-path 0.55s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
 .awsui-modal-backdrop.open .awsui-modal {
@@ -1548,7 +1548,7 @@ a:focus {
 #profile-modal .awsui-modal,
 #conjugation-modal .awsui-modal {
   opacity: 0;
-  transition: clip-path 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+  transition: clip-path 0.55s cubic-bezier(0.25, 0.46, 0.45, 0.94),
     opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -2669,7 +2669,7 @@ a:focus {
        instantly on desktop. */
     transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
       opacity 0.25s cubic-bezier(0.16, 1, 0.3, 1),
-      clip-path 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      clip-path 0.55s cubic-bezier(0.25, 0.46, 0.45, 0.94);
   }
 
   /* Small Modal (default for term title <= 15 chars): 1:1.1 ratio */
