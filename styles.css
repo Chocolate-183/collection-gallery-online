@@ -1133,7 +1133,7 @@ a:focus {
 
 .awsui-card-divider {
   height: 1px;
-  background-color: var(--awsui-color-border-divider-default);
+  background-color: var(--awsui-color-border-item-default);
   margin: 10px 0;
 }
 
