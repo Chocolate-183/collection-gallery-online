@@ -1434,7 +1434,7 @@ a:focus {
    The delay matches .awsui-modal's 0.18s opacity delay, otherwise the reveal
    finishes while the modal is still transparent and is never seen. */
 #detail-modal .awsui-modal {
-  clip-path: inset(25% 0 25% 0);
+  clip-path: inset(15% 0 15% 0);
   transition: opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1),
     clip-path 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
