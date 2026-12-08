@@ -1403,6 +1403,9 @@ a:focus {
   visibility: visible;
 }
 
+/* Every modal opens with a vertical reveal: the panel is clipped from the centre
+   outwards, so the box appears to extend up and down while every text block keeps
+   its exact position (clip-path never affects layout). */
 .awsui-modal {
   background: #ffffff;
   border: 1px solid var(--awsui-color-border-item-default);
@@ -1412,11 +1415,14 @@ a:focus {
   box-shadow: 0 16px 48px rgba(0, 0, 0, 0.18);
   overflow: hidden;
   opacity: 0;
-  transition: opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  clip-path: inset(15% 0 15% 0);
+  transition: opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+    clip-path 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
 .awsui-modal-backdrop.open .awsui-modal {
   opacity: 1;
+  clip-path: inset(0 0 0 0);
   transition-delay: 0.18s;
 }
 
@@ -1428,25 +1434,9 @@ a:focus {
   margin-bottom: 8px;
 }
 
-/* Detail modal opens with a vertical reveal: the panel is clipped from the
-   centre outwards, so the box appears to extend up and down while every text
-   block keeps its exact position (clip-path never affects layout).
-   The delay matches .awsui-modal's 0.18s opacity delay, otherwise the reveal
-   finishes while the modal is still transparent and is never seen. */
-#detail-modal .awsui-modal {
-  clip-path: inset(15% 0 15% 0);
-  transition: opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1),
-    clip-path 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-}
-
-#detail-modal.open .awsui-modal {
-  clip-path: inset(0 0 0 0);
-  transition-delay: 0.18s;
-}
-
 @media (prefers-reduced-motion: reduce) {
-  #detail-modal .awsui-modal,
-  #detail-modal.open .awsui-modal {
+  .awsui-modal-backdrop .awsui-modal,
+  .awsui-modal-backdrop.open .awsui-modal {
     clip-path: none;
     transition: opacity 0.2s ease;
   }
@@ -1556,15 +1546,14 @@ a:focus {
 #profile-modal .awsui-modal,
 #conjugation-modal .awsui-modal {
   opacity: 0;
-  transform: scale(0.95);
-  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: clip-path 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+    opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 #description-modal.open .awsui-modal,
 #profile-modal.open .awsui-modal,
 #conjugation-modal.open .awsui-modal {
   opacity: 1;
-  transform: scale(1);
 }
 
 /* Modal Divider Line */
@@ -3019,6 +3008,13 @@ a:focus {
   #detail-modal.pager-paired .awsui-modal,
   #conjugation-modal.pager-paired.open .awsui-modal {
     pointer-events: auto;
+  }
+
+  /* The swipe pager slides panels horizontally; clipping would cut the
+     pre-staged page that is visible without .open. */
+  #detail-modal.pager-paired .awsui-modal,
+  #conjugation-modal.pager-paired .awsui-modal {
+    clip-path: none;
   }
 
   #conjugation-modal.pager-paired.pager-ready:not(.open) .awsui-modal {
