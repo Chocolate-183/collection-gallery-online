@@ -27,11 +27,11 @@
   --awsui-color-text-interactive-default: #303748;
   --awsui-color-text-accent: #ECC94B;
 
-  --awsui-border-radius-container: 8px;
-  --awsui-border-radius-control: 8px;
-  --awsui-border-radius-input: 8px;
-  --awsui-border-radius-badge: 4px;
-  --awsui-border-radius-tag: 4px;
+  --awsui-border-radius-container: 0;
+  --awsui-border-radius-control: 0;
+  --awsui-border-radius-input: 0;
+  --awsui-border-radius-badge: 0;
+  --awsui-border-radius-tag: 0;
 
   --awsui-shadow-container: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
   --awsui-shadow-card-hover: none;
@@ -139,7 +139,7 @@ a:focus {
   height: 32px;
   background: #ECC94B;
   color: #303748;
-  border-radius: 6px;
+  border-radius: 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -227,7 +227,7 @@ a:focus {
   min-height: 44px;
   padding: 0 14px;
   box-sizing: border-box;
-  border-radius: 6px;
+  border-radius: 0;
   color: var(--awsui-color-text-body-default);
   text-decoration: none;
   font-size: 14px;
@@ -285,7 +285,7 @@ a:focus {
   margin-left: 6px;
   background-color: #f1f3f5;
   padding: 1px 5px;
-  border-radius: 4px;
+  border-radius: 0;
 }
 
 .awsui-gallery-header-id {
@@ -295,7 +295,7 @@ a:focus {
   background-color: #f0f2f5;
   border: 1px solid #d1d5db;
   padding: 3px 9px;
-  border-radius: 6px;
+  border-radius: 0;
   display: inline-flex;
   align-items: center;
   line-height: 1.2;
@@ -310,7 +310,7 @@ a:focus {
   color: #5f6b7a;
   border: 1px solid #d1d5db;
   padding: 2px 8px;
-  border-radius: var(--awsui-border-radius-badge, 4px);
+  border-radius: 0;
   white-space: nowrap;
 }
 
@@ -379,7 +379,7 @@ a:focus {
   max-width: 100%;
   padding: 2px 10px;
   margin-left: -10px;
-  border-radius: var(--awsui-border-radius-tag, 4px);
+  border-radius: 0;
   transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
   white-space: nowrap;
 }
@@ -429,7 +429,7 @@ a:focus {
 .awsui-collection-select {
   font-weight: 600;
   padding: 5px 28px 5px 10px;
-  border-radius: 6px;
+  border-radius: 0;
   border: 1px solid var(--awsui-color-border-control-default);
   color: #303748;
   cursor: pointer;
@@ -441,7 +441,7 @@ a:focus {
   backdrop-filter: blur(12px) saturate(160%);
   -webkit-backdrop-filter: blur(12px) saturate(160%);
   border: 1px solid var(--awsui-color-border-item-default);
-  border-radius: var(--awsui-border-radius-container);
+  border-radius: 0;
   padding: 6px 12px;
   box-shadow: var(--awsui-shadow-container);
   min-width: 120px;
@@ -474,7 +474,7 @@ a:focus {
   backdrop-filter: blur(12px) saturate(160%);
   -webkit-backdrop-filter: blur(12px) saturate(160%);
   border: 1px solid var(--awsui-color-border-item-default);
-  border-radius: var(--awsui-border-radius-container);
+  border-radius: 0;
   box-shadow: var(--awsui-shadow-container);
   padding: 20px;
   min-width: 0;
@@ -559,7 +559,7 @@ a:focus {
   color: var(--awsui-color-text-body-default);
   background-color: #ffffff;
   border: 1px solid var(--awsui-color-border-control-default);
-  border-radius: var(--awsui-border-radius-input);
+  border-radius: 0;
   outline: none;
 }
 .awsui-input:focus {
@@ -590,7 +590,7 @@ a:focus {
   color: var(--awsui-color-text-body-default);
   background-color: #ffffff;
   border: 1px solid var(--awsui-color-border-control-default);
-  border-radius: var(--awsui-border-radius-input);
+  border-radius: 0;
   outline: none;
   cursor: pointer;
 }
@@ -650,7 +650,7 @@ a:focus {
   padding: 6px 12px;
   font-size: 12px;
   font-weight: 500;
-  border-radius: var(--awsui-border-radius-badge, 4px);
+  border-radius: 0;
   border: 1px solid var(--awsui-color-border-item-default);
   background: #ffffff;
   color: var(--awsui-color-text-body-secondary);
@@ -822,7 +822,7 @@ a:focus {
 }
 
 .awsui-filter-modal-section .awsui-modal-section-title {
-  margin-bottom: 2px;
+  margin-bottom: 1px;
 }
 
 .awsui-filter-modal-tabs {
@@ -861,7 +861,7 @@ a:focus {
   background: transparent;
   color: #9aa3ad;
   cursor: pointer;
-  border-radius: var(--awsui-border-radius-control, 8px);
+  border-radius: 0;
 }
 
 #pos-show-more:hover,
@@ -931,7 +931,7 @@ a:focus {
   backdrop-filter: blur(12px) saturate(160%);
   -webkit-backdrop-filter: blur(12px) saturate(160%);
   border: 1px solid var(--awsui-color-border-item-default);
-  border-radius: var(--awsui-border-radius-container);
+  border-radius: 0;
   padding: 16px;
   height: 148px;
   display: flex;
@@ -1133,7 +1133,7 @@ a:focus {
 
 .awsui-card-divider {
   height: 1px;
-  background-color: var(--awsui-color-border-divider-default);
+  background-color: var(--awsui-color-border-item-default);
   margin: 10px 0;
 }
 
@@ -1232,7 +1232,7 @@ a:focus {
 .awsui-author-avatar {
   width: 52px;
   height: 52px;
-  border-radius: 50%;
+  border-radius: 0;
   background: rgba(48, 55, 72, 0.08);
   display: flex;
   align-items: center;
@@ -1282,7 +1282,7 @@ a:focus {
   color: #303748;
   border: 1px solid #ECC94B;
   padding: 1px 8px;
-  border-radius: var(--awsui-border-radius-badge, 4px);
+  border-radius: 0;
   font-size: 11px;
   font-weight: 700;
   margin-left: 6px;
@@ -1294,7 +1294,7 @@ a:focus {
   background-color: #e6f4ea;
   color: #137333;
   padding: 2px 8px;
-  border-radius: var(--awsui-border-radius-badge, 4px);
+  border-radius: 0;
   font-size: 11px;
   font-weight: 700;
 }
@@ -1306,7 +1306,7 @@ a:focus {
   color: #5f6b7a;
   border: 1px solid #d1d5db;
   padding: 1px 6px;
-  border-radius: var(--awsui-border-radius-badge, 4px);
+  border-radius: 0;
   font-size: 11px;
   font-weight: 500;
 }
@@ -1319,7 +1319,7 @@ a:focus {
   padding: 1px 6px;
   font-size: 11px;
   font-weight: 500;
-  border-radius: var(--awsui-border-radius-tag, 4px);
+  border-radius: 0;
   border: 1px solid var(--awsui-color-border-item-default, #d1d5db);
   background-color: var(--awsui-color-background-input-default, #f2f3f5);
   color: var(--awsui-color-text-body-secondary, #5f6b7a);
@@ -1358,7 +1358,7 @@ a:focus {
 .awsui-feature-icon {
   width: 32px;
   height: 32px;
-  border-radius: 6px;
+  border-radius: 0;
   background-color: rgba(48, 55, 72, 0.08);
   color: #303748;
   display: flex;
@@ -1403,20 +1403,28 @@ a:focus {
   visibility: visible;
 }
 
+/* Every modal opens with a vertical reveal: the panel is clipped from the centre
+   outwards, so the box appears to extend up and down while every text block keeps
+   its exact position (clip-path never affects layout). */
 .awsui-modal {
   background: #ffffff;
   border: 1px solid var(--awsui-color-border-item-default);
-  border-radius: var(--awsui-border-radius-container);
+  border-radius: 0;
   width: 90%;
   max-width: 520px;
   box-shadow: 0 16px 48px rgba(0, 0, 0, 0.18);
   overflow: hidden;
   opacity: 0;
-  transition: opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  clip-path: inset(15% -80px 15% -80px);
+  transition: opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+    clip-path 0.55s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
 .awsui-modal-backdrop.open .awsui-modal {
   opacity: 1;
+  /* Negative insets keep the box-shadow outside the border box visible; a plain
+     inset(0) clips it away and the modal looks flat once open. */
+  clip-path: inset(-80px);
   transition-delay: 0.18s;
 }
 
@@ -1426,6 +1434,14 @@ a:focus {
   justify-content: space-between;
   gap: 12px;
   margin-bottom: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .awsui-modal-backdrop .awsui-modal,
+  .awsui-modal-backdrop.open .awsui-modal {
+    clip-path: none;
+    transition: opacity 0.2s ease;
+  }
 }
 
 #detail-modal[data-collection="japanese-terms"] .awsui-modal-description-section {
@@ -1454,6 +1470,7 @@ a:focus {
   gap: 8px;
   font-weight: 600;
   font-size: 15px;
+  line-height: 1.2;
   color: var(--awsui-color-text-body-secondary, #687078);
   margin-bottom: 0;
   padding-bottom: 0;
@@ -1532,15 +1549,14 @@ a:focus {
 #profile-modal .awsui-modal,
 #conjugation-modal .awsui-modal {
   opacity: 0;
-  transform: scale(0.95);
-  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: clip-path 0.55s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+    opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 #description-modal.open .awsui-modal,
 #profile-modal.open .awsui-modal,
 #conjugation-modal.open .awsui-modal {
   opacity: 1;
-  transform: scale(1);
 }
 
 /* Modal Divider Line */
@@ -1587,7 +1603,7 @@ a:focus {
   color: #545b64;
   background-color: transparent;
   border: 1px solid #e9ebed;
-  border-radius: var(--awsui-border-radius-tag, 4px);
+  border-radius: 0;
   cursor: pointer;
   transition: all 0.15s ease-in-out;
   line-height: 1;
@@ -1655,7 +1671,7 @@ a:focus {
   display: inline-block;
   padding: 2px 10px;
   margin-left: -10px;
-  border-radius: var(--awsui-border-radius-tag, 4px);
+  border-radius: 0;
   transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
 }
 
@@ -1750,7 +1766,7 @@ a:focus {
   outline: none;
   padding: 2px 10px;
   margin-left: -10px;
-  border-radius: var(--awsui-border-radius-tag, 4px);
+  border-radius: 0;
   font-family: 'Noto Sans TC', sans-serif;
   font-size: 18px;
   font-weight: 400;
@@ -1848,7 +1864,7 @@ a:focus {
   inset: 0;
   border: 8px solid var(--awsui-color-border-item-default, #e9ebed);
   border-top-color: var(--awsui-color-text-accent, #ECC94B);
-  border-radius: 50%;
+  border-radius: 0;
   animation: awsui-spin 0.8s linear infinite;
   box-sizing: border-box;
 }
@@ -1894,7 +1910,7 @@ a:focus {
   background: #0f1b2a;
   color: #ffffff;
   padding: 10px 18px;
-  border-radius: 6px;
+  border-radius: 0;
   font-size: 13px;
   font-weight: 500;
   box-shadow: 0 4px 12px rgba(0,0,0,0.2);
@@ -1921,7 +1937,7 @@ a:focus {
   backdrop-filter: blur(12px) saturate(160%);
   -webkit-backdrop-filter: blur(12px) saturate(160%);
   border: 1px solid var(--awsui-color-border-item-default, #e9ebed);
-  border-radius: var(--awsui-border-radius-container, 8px);
+  border-radius: 0;
   box-shadow: var(--awsui-shadow-container);
   color: var(--awsui-color-text-body-secondary, #5f6b7a);
   font-size: 13px;
@@ -1954,7 +1970,7 @@ a:focus {
   backdrop-filter: blur(12px) saturate(160%);
   -webkit-backdrop-filter: blur(12px) saturate(160%);
   border: 1px solid var(--awsui-color-border-item-default);
-  border-radius: var(--awsui-border-radius-container);
+  border-radius: 0;
   padding: 40px 36px;
   margin-bottom: 24px;
   box-shadow: var(--awsui-shadow-container);
@@ -2008,7 +2024,7 @@ a:focus {
   padding: 0 18px;
   font-size: 14px;
   font-weight: 400;
-  border-radius: var(--awsui-border-radius-control, 8px);
+  border-radius: 0;
   cursor: pointer;
   transition: all 0.15s ease-in-out;
   border: 1px solid transparent;
@@ -2115,7 +2131,7 @@ a:focus {
   backdrop-filter: blur(12px) saturate(160%);
   -webkit-backdrop-filter: blur(12px) saturate(160%);
   border: 1px solid var(--awsui-color-border-item-default);
-  border-radius: var(--awsui-border-radius-container);
+  border-radius: 0;
   padding: 24px;
   box-shadow: var(--awsui-shadow-container);
   cursor: default;
@@ -2165,7 +2181,7 @@ a:focus {
   padding: 6px 12px;
   font-size: 12px;
   font-weight: 400;
-  border-radius: var(--awsui-border-radius-tag, 4px);
+  border-radius: 0;
   border: 1px solid var(--awsui-color-border-item-default);
   background: var(--awsui-color-background-container-content, #ffffff);
   color: var(--awsui-color-text-body-secondary);
@@ -2259,7 +2275,7 @@ a:focus {
   backdrop-filter: blur(12px) saturate(160%);
   -webkit-backdrop-filter: blur(12px) saturate(160%);
   border: 1px solid var(--awsui-color-border-item-default);
-  border-radius: var(--awsui-border-radius-container);
+  border-radius: 0;
   padding: 20px;
   box-shadow: var(--awsui-shadow-container);
   height: 100%;
@@ -2268,7 +2284,7 @@ a:focus {
 .awsui-feature-card-icon {
   width: 36px;
   height: 36px;
-  border-radius: 50%;
+  border-radius: 0;
   background-color: rgba(48, 55, 72, 0.08);
   color: #303748;
   display: flex;
@@ -2649,7 +2665,12 @@ a:focus {
     width: 90%;
     display: flex;
     flex-direction: column;
-    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    /* Must keep clip-path here: this shorthand replaces the base .awsui-modal
+       transition, and dropping clip-path makes the vertical reveal snap
+       instantly on desktop. */
+    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+      opacity 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+      clip-path 0.55s cubic-bezier(0.25, 0.46, 0.45, 0.94);
   }
 
   /* Small Modal (default for term title <= 15 chars): 1:1.1 ratio */
@@ -2997,6 +3018,13 @@ a:focus {
     pointer-events: auto;
   }
 
+  /* The swipe pager slides panels horizontally; clipping would cut the
+     pre-staged page that is visible without .open. */
+  #detail-modal.pager-paired .awsui-modal,
+  #conjugation-modal.pager-paired .awsui-modal {
+    clip-path: none;
+  }
+
   #conjugation-modal.pager-paired.pager-ready:not(.open) .awsui-modal {
     pointer-events: none;
   }
@@ -3235,7 +3263,7 @@ a:focus {
   height: 28px;
   border: 3px solid var(--awsui-color-border-item-default, #e9ebed);
   border-top-color: var(--awsui-color-text-accent, #ECC94B);
-  border-radius: 50%;
+  border-radius: 0;
   animation: awsui-spin 0.8s linear infinite;
 }
 

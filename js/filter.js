@@ -44,10 +44,31 @@ export function matchesHangulInitial(str, group) {
 
 const SEARCH_FIELDS = ['ja_term', 'traditional_term', 'reading', 'tw_translation', 'id'];
 
+/** Title fields ranked for search relevance; both scripts count as "the title". */
+const TITLE_FIELDS = ['ja_term', 'traditional_term'];
+
+/** Relevance tiers: title exact → title prefix → title partial → everything else. */
+export const SEARCH_RANKS = { EXACT: 0, PREFIX: 1, PARTIAL: 2, OTHER: 3 };
+
 export function filterByQuery(records, query) {
   if (!query) return records;
   const q = query.toLowerCase();
   return records.filter(r => SEARCH_FIELDS.some(field => r[field] && r[field].toLowerCase().includes(q)));
+}
+
+/** Best (lowest) relevance tier a record's title fields reach for `query`. */
+export function getSearchRelevanceRank(record, query) {
+  const q = String(query || '').trim().toLowerCase();
+  if (!q) return SEARCH_RANKS.OTHER;
+  let best = SEARCH_RANKS.OTHER;
+  for (const field of TITLE_FIELDS) {
+    const value = String(record?.[field] || '').trim().toLowerCase();
+    if (!value) continue;
+    if (value === q) return SEARCH_RANKS.EXACT;
+    if (value.startsWith(q)) best = Math.min(best, SEARCH_RANKS.PREFIX);
+    else if (value.includes(q)) best = Math.min(best, SEARCH_RANKS.PARTIAL);
+  }
+  return best;
 }
 
 export function filterByLength(records, lengthTab) {
@@ -123,14 +144,20 @@ const SORT_COMPARATORS = {
   [SORT_FIELDS.STANDARD]: (a, b) => (a.reading || a.ja_term || '').localeCompare(b.reading || b.ja_term || '', 'ja')
 };
 
-/** Sorts by field + order; ties fall back to sheet row order. */
-export function sortRecords(records, { sortField = SORT_FIELDS.STANDARD, sortOrder = SORT_ORDERS.ASC } = {}) {
+/** Sorts by field + order; search relevance outranks the chosen field; ties fall back to sheet row order. */
+export function sortRecords(records, { sortField = SORT_FIELDS.STANDARD, sortOrder = SORT_ORDERS.ASC, searchQuery = '' } = {}) {
   if (sortField === SORT_FIELDS.RANDOM && records.some(r => r._randSort === undefined)) {
     store.reshuffleRandomSort();
   }
   const compare = SORT_COMPARATORS[sortField] || SORT_COMPARATORS[SORT_FIELDS.STANDARD];
   const direction = sortOrder === SORT_ORDERS.DESC ? -1 : 1;
-  return [...records].sort((a, b) => (direction * compare(a, b)) || ((a.row_index ?? 0) - (b.row_index ?? 0)));
+  const query = String(searchQuery || '').trim();
+  const ranks = query ? new Map(records.map(r => [r, getSearchRelevanceRank(r, query)])) : null;
+  return [...records].sort((a, b) =>
+    (ranks ? ranks.get(a) - ranks.get(b) : 0) ||
+    (direction * compare(a, b)) ||
+    ((a.row_index ?? 0) - (b.row_index ?? 0))
+  );
 }
 
 /* ------------------------------------------------------------------ */
@@ -157,7 +184,7 @@ export function applyFiltersAndSort() {
   result = filterByCategory(result, categoryTab);
   result = filterByIrregular(result, irregularTab);
   result = filterByInitial(result, currentInitialTab);
-  result = sortRecords(result, { sortField: currentSortField, sortOrder: currentSortOrder });
+  result = sortRecords(result, { sortField: currentSortField, sortOrder: currentSortOrder, searchQuery });
 
   store.set({ filteredRecords: result, currentPage: 1 });
   renderCards();
