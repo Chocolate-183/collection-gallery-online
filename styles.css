@@ -925,6 +925,13 @@ a:focus {
   position: relative;
 }
 
+/* Desktop: fixed 5 cards per row */
+@media (min-width: 1025px) {
+  .awsui-cards-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
 /* Card Component with Uniform Fixed Height & Title Color #303748 */
 .awsui-card {
   background: var(--awsui-color-background-container-content);
