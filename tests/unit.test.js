@@ -416,12 +416,12 @@ test('Catalog quick filters map Latest / Random / 基礎100 / Level', async () =
 
   selectQuickFilter(QUICK_FILTERS.LATEST10);
   assert.equal(store.get().currentSortField, SORT_FIELDS.CREATED_AT);
-  assert.equal(store.get().pageSize, 10);
+  assert.equal(store.get().pageSize, 15);
   assert.deepEqual(activeQuickTabs(), ['LATEST10']);
 
   selectQuickFilter(QUICK_FILTERS.RANDOM10);
   assert.equal(store.get().currentSortField, SORT_FIELDS.RANDOM);
-  assert.equal(store.get().pageSize, 10);
+  assert.equal(store.get().pageSize, 15);
   assert.deepEqual(activeQuickTabs(), ['RANDOM10']);
 
   selectQuickFilter(QUICK_FILTERS.BASIC100);
@@ -433,7 +433,7 @@ test('Catalog quick filters map Latest / Random / 基礎100 / Level', async () =
   selectQuickFilter(QUICK_FILTERS.LATEST10);
   assert.equal(store.get().categoryTab, CATEGORY_TABS.ALL);
   assert.equal(store.get().currentSortField, SORT_FIELDS.CREATED_AT);
-  assert.equal(store.get().pageSize, 10);
+  assert.equal(store.get().pageSize, 15);
   assert.deepEqual(activeQuickTabs(), ['LATEST10']);
 
   store.set({
@@ -442,7 +442,7 @@ test('Catalog quick filters map Latest / Random / 基礎100 / Level', async () =
     currentSortOrder: SORT_ORDERS.ASC,
     categoryTab: CATEGORY_TABS.ALL,
     levelTab: LEVEL_TABS.ALL,
-    pageSize: 10
+    pageSize: 15
   });
   selectQuickFilter(QUICK_FILTERS.BEGINNER);
   assert.equal(store.get().levelTab, LEVEL_TABS.BEGINNER);

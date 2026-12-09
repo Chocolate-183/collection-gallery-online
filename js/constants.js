@@ -159,8 +159,8 @@ export const LENGTH_TABS = {
 };
 
 export const PAGE_SIZE_ALL = 9999;
-const PAGE_SIZE_OPTIONS = [10, 25, 50, 100, PAGE_SIZE_ALL];
-export const DEFAULT_PAGE_SIZE = 10;
+const PAGE_SIZE_OPTIONS = [15, 50, 100, PAGE_SIZE_ALL];
+export const DEFAULT_PAGE_SIZE = 15;
 
 /** C102 card/modal title script (Display Panel). Default 簡體. */
 export const SCRIPT_VARIANTS = {
