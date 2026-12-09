@@ -321,17 +321,17 @@ test('Empty catalog, Collection modal, Description modal, and Profile panel', as
   });
   renderCards();
   assert(mockContainer.innerHTML.includes('尚無相符展品'));
-  assert.equal((mockContainer.innerHTML.match(/awsui-card-placeholder/g) || []).length, 10);
+  assert.equal((mockContainer.innerHTML.match(/awsui-card-placeholder/g) || []).length, 15);
 
   store.set({
     filteredRecords: [{ id: '1', ja_term: '測試', tw_translation: '說明', row_index: 1 }],
-    pageSize: 10,
+    pageSize: 15,
     currentPage: 1,
     invalidTerm: null
   });
   renderCards();
   assert.equal(mockContainer.innerHTML.includes('尚無相符展品'), false);
-  assert.equal((mockContainer.innerHTML.match(/awsui-card-placeholder/g) || []).length, 9);
+  assert.equal((mockContainer.innerHTML.match(/awsui-card-placeholder/g) || []).length, 14);
   assert.match(mockContainer.innerHTML, /data-row-index="1"/);
 
   collectionsMetaCache['china-terms'] = {
@@ -512,7 +512,7 @@ test('Filter modal shows hall-specific sections and resets Display', async () =>
   store.set({ currentSortField: 'id', currentSortOrder: 'desc', pageSize: 50, currentCollectionId: 'korean-terms' });
   resetDisplaySettings();
   assert.equal(store.get().currentSortField, 'title');
-  assert.equal(store.get().pageSize, 10);
+  assert.equal(store.get().pageSize, 15);
 
   switchCollection('japanese-terms', false);
   await new Promise(resolve => setTimeout(resolve, 30));
@@ -680,7 +680,7 @@ test('C103 Item Modal hides Pronunciation and shows Etymology/POS; cards toggle 
       { row_index: 2, ja_term: '詞彙二', tw_translation: '說明二' }
     ],
     currentPage: 1,
-    pageSize: 10,
+    pageSize: 15,
     invalidTerm: null
   });
   openMeaningModal(1, false);
@@ -736,12 +736,12 @@ test('Keyboard paging moves the Catalog one page and stops at both edges', async
   global.window.scrollY = 0;
   global.window.scrollTo = () => {};
 
-  const records = Array.from({ length: 25 }, (_, i) => ({
+  const records = Array.from({ length: 35 }, (_, i) => ({
     row_index: i + 1,
     ja_term: `term-${i + 1}`,
     tw_translation: 'x'
   }));
-  store.set({ allRecords: records, filteredRecords: records, pageSize: 10, currentPage: 1 });
+  store.set({ allRecords: records, filteredRecords: records, pageSize: 15, currentPage: 1 });
 
   assert.equal(getTotalPages(), 3);
   assert.equal(goToRelativePage(-1), false, 'first page has no previous page');
