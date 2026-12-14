@@ -4666,7 +4666,7 @@
   {
     "id": "#C103-0224",
     "ja_term": "사실 | 事實",
-    "tw_translation": "實際上",
+    "tw_translation": "事實 / 實際上",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -5380,7 +5380,7 @@
   {
     "id": "#C103-0258",
     "ja_term": "세상 | 世上",
-    "tw_translation": "世界",
+    "tw_translation": "世界\n\n㊟ 好用句子\n세상 참 좁네 (世界真小)",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -6308,7 +6308,7 @@
   {
     "id": "#C103-0302",
     "ja_term": "식당 | 食堂",
-    "tw_translation": "餐廳",
+    "tw_translation": "餐廳\n\n㊟ 好用句子\n늦게까지 하는 식당 (開到很晚的餐廳)",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -8330,7 +8330,7 @@
   {
     "id": "#C103-0398",
     "ja_term": "용기 | 勇氣",
-    "tw_translation": "勇氣",
+    "tw_translation": "勇氣\n\n㊟ 常見搭配\n용기를 내다 (鼓起勇氣)",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -18366,7 +18366,7 @@
   {
     "id": "#C103-0870",
     "ja_term": "달",
-    "tw_translation": "月/月亮\n\n㊟ 常見搭配\n지난달 (上個月)\n이번 달(這個月)\n다음 달 (下個月)",
+    "tw_translation": "月/月亮\n\n㊟ 常見搭配\n지난달 (上個月)\n이번 달(這個月)\n다음 달 (下個月)\n\n한 달에 한 번 (一個月一次)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -19978,7 +19978,7 @@
   {
     "id": "#C103-0945",
     "ja_term": "기다리다",
-    "tw_translation": "等\n\n㊟ 好用句子\n얼마나 기다려야 하나요 (要等多久)",
+    "tw_translation": "等\n\n㊟ 好用句子\n얼마나 기다려야 하나요 (要等多久)\n많이 기다려야 하나요 (要等很久嗎)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -20814,7 +20814,7 @@
   {
     "id": "#C103-0984",
     "ja_term": "년 | 年",
-    "tw_translation": "年",
+    "tw_translation": "年\n\n㊟ 好用句子\n몇년 전에 (幾年前)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -20988,7 +20988,7 @@
   {
     "id": "#C103-0992",
     "ja_term": "늦다",
-    "tw_translation": "晚的、遲到",
+    "tw_translation": "晚的、遲到\n\n㊟ 好用句子\n늦게까지 연습하다 (營業到很晚)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -23179,7 +23179,7 @@
   {
     "id": "#C103-1094",
     "ja_term": "배",
-    "tw_translation": "① 肚子\n\n② 船",
+    "tw_translation": "① 肚子\n\n② 船\n\n㊟ 常見搭配\n배가 부르다 (肚子很飽)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -24660,7 +24660,7 @@
   {
     "id": "#C103-1163",
     "ja_term": "싫다",
-    "tw_translation": "討厭",
+    "tw_translation": "討厭\n\n㊟ 好用句子\n하기 싫어요 (我不想做)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -24809,7 +24809,7 @@
   {
     "id": "#C103-1170",
     "ja_term": "쓰다 | (動詞)",
-    "tw_translation": "① 寫\n例如寫信、寫日記（편지를 쓰다、일기를 쓰다）\n\n② 使用\n例如使用電腦、使用手機（컴퓨터를 쓰다、핸드폰을 쓰다）\n\n③ 戴（頭部／臉部配件)\n例如戴帽子、戴眼鏡（모자를 쓰다、안경을 쓰다）\n\n④ 花費（金錢）\n例如花錢買衣服（돈을 쓰다）",
+    "tw_translation": "① 寫\n例如寫信、寫日記（편지를 쓰다、일기를 쓰다）\n\n② 使用\n例如使用電腦、使用手機（컴퓨터를 쓰다、핸드폰을 쓰다）\n\n③ 戴（頭部／臉部配件)\n例如戴帽子、戴眼鏡（모자를 쓰다、안경을 쓰다）\n\n④ 花費（金錢）\n例如花錢買衣服（돈을 쓰다）\n\n㊟ 好用句子\n쓰기 좋다 (很好用)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -36352,7 +36352,7 @@
   {
     "id": "#C103-1723",
     "ja_term": "결정하다 | 決定하다",
-    "tw_translation": "決定",
+    "tw_translation": "決定\n\n㊟ 好用句子\n~(으)로 결정하다 (決定選……)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -45526,7 +45526,7 @@
   {
     "id": "#C103-2171",
     "ja_term": "꺼지다",
-    "tw_translation": "熄滅、消退、凹陷",
+    "tw_translation": "熄滅、消退、凹陷\n\n㊟ 好用句子\n꺼져 (滾開!)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -47510,7 +47510,7 @@
   {
     "id": "#C103-2265",
     "ja_term": "낫다 | (動詞)",
-    "tw_translation": "痊癒",
+    "tw_translation": "痊癒\n\n㊟ 好用句子\n빨리 나으세요 (早日康復)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -50843,7 +50843,7 @@
   {
     "id": "#C103-2423",
     "ja_term": "닥치다",
-    "tw_translation": "逼近、臨頭",
+    "tw_translation": "逼近、臨頭\n\n㊟ 好用句子\n닥쳐 (閉嘴)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -56197,7 +56197,7 @@
   {
     "id": "#C103-2677",
     "ja_term": "들르다",
-    "tw_translation": "順道造訪、順便停留",
+    "tw_translation": "順道造訪、順便停留\n\n㊟ 好用句子\n들를 데가 있어서 (有要去的地方)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -57145,7 +57145,7 @@
   {
     "id": "#C103-2722",
     "ja_term": "때문",
-    "tw_translation": "因為、由於",
+    "tw_translation": "因為、由於\n\nOO때문이 아니에요 (不是因為 OO)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -58757,7 +58757,7 @@
   {
     "id": "#C103-2798",
     "ja_term": "마르다",
-    "tw_translation": "乾涸、消瘦、口渴",
+    "tw_translation": "乾涸、消瘦、口渴、瘦",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -71560,7 +71560,7 @@
   {
     "id": "#C103-3416",
     "ja_term": "비키다",
-    "tw_translation": "讓開、避開",
+    "tw_translation": "讓開、避開\n\n㊟ 好用句子\n비켜 (閃開!)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -94483,7 +94483,7 @@
   {
     "id": "#C103-4590",
     "ja_term": "이기다",
-    "tw_translation": "獲勝、贏",
+    "tw_translation": "獲勝、贏\n\n㊟ 好用句子\n이길 수가 없어요 (贏不了)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -106136,7 +106136,7 @@
   {
     "id": "#C103-5175",
     "ja_term": "중요하다 | 重要하다",
-    "tw_translation": "重要",
+    "tw_translation": "重要\n㊟ 好用句子\nＯＯ를 중요하게 생각하다 (認為ＯＯ很重要)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -127225,7 +127225,7 @@
   {
     "id": "#C103-6189",
     "ja_term": "충전 | 充塡",
-    "tw_translation": "儲值、加值；充電",
+    "tw_translation": "儲值、加值",
     "reading": "",
     "created_at": "2026-12-01",
     "recommendations": [
@@ -127665,7 +127665,7 @@
   },
   {
     "id": "#C103-6210",
-    "ja_term": "전학",
+    "ja_term": "전학 | 轉學",
     "tw_translation": "轉學",
     "reading": "",
     "created_at": "2026-12-07",
@@ -127676,7 +127676,7 @@
       "유학 | 留學",
       "좌회전 | 左回轉"
     ],
-    "subtitle": "",
+    "subtitle": "轉學",
     "traditional_term": "",
     "tags": [],
     "etymology": "漢字語",
@@ -127854,7 +127854,7 @@
   },
   {
     "id": "#C103-6219",
-    "ja_term": "새 | 冠形詞",
+    "ja_term": "새 | (冠形詞)",
     "tw_translation": "新的",
     "reading": "",
     "created_at": "2026-12-07",
@@ -127865,7 +127865,7 @@
       "여러",
       "어떤"
     ],
-    "subtitle": "冠形詞",
+    "subtitle": "(冠形詞)",
     "traditional_term": "",
     "tags": [],
     "etymology": "固有語",
@@ -128082,5 +128082,698 @@
     "pos": "名詞",
     "level": "高級",
     "row_index": 6228
+  },
+  {
+    "id": "#C103-6230",
+    "ja_term": "특강 | 特講",
+    "tw_translation": "特別講座、專題演講",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "강당 | 講堂",
+      "특급 | 特級",
+      "특성 | 特性",
+      "특수 | 特殊",
+      "특수성 | 特殊性"
+    ],
+    "subtitle": "特講",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6229
+  },
+  {
+    "id": "#C103-6231",
+    "ja_term": "티",
+    "tw_translation": "痕跡、跡象、氣息（常見搭配：티가 나다 顯露出來）",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "자취",
+      "발자국",
+      "꼴",
+      "옷차림",
+      "실체 | 實體"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6230
+  },
+  {
+    "id": "#C103-6232",
+    "ja_term": "질투 | 嫉妬",
+    "tw_translation": "嫉妒、吃醋",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "애정 | 愛情",
+      "욕심 | 慾心",
+      "의심 | 疑心",
+      "오해 | 誤解",
+      "감정 | 感情"
+    ],
+    "subtitle": "嫉妬",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6231
+  },
+  {
+    "id": "#C103-6233",
+    "ja_term": "친밀 | 親密",
+    "tw_translation": "親密、親近",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "친밀감 | 親密感",
+      "친정 | 親庭",
+      "정밀 | 精密",
+      "부친 | 父親",
+      "교류 | 交流"
+    ],
+    "subtitle": "親密",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6232
+  },
+  {
+    "id": "#C103-6234",
+    "ja_term": "친밀감 | 親密感",
+    "tw_translation": "親密感、親切感",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "친밀 | 親密",
+      "긴장감 | 緊張感",
+      "실감 | 實感",
+      "예감 | 豫感",
+      "감수성 | 感受性"
+    ],
+    "subtitle": "親密感",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6233
+  },
+  {
+    "id": "#C103-6235",
+    "ja_term": "단톡방",
+    "tw_translation": "群組聊天室（단체 카카오톡 방 的縮寫）",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "PC방",
+      "또라이",
+      "뻥",
+      "연하 | 年下",
+      "첫사랑"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6234
+  },
+  {
+    "id": "#C103-6236",
+    "ja_term": "티켓팅 | Ticketing",
+    "tw_translation": "搶票、購票",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "웨이팅 | waiting",
+      "이벤트 | event",
+      "오디션 | audition",
+      "인터넷 | internet",
+      "스마트폰 | smartphone"
+    ],
+    "subtitle": "Ticketing",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "外來語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6235
+  },
+  {
+    "id": "#C103-6237",
+    "ja_term": "영감 | 令監",
+    "tw_translation": "老爺爺、老先生；老公（舊稱或戲稱）",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "부인 | 夫人",
+      "부친 | 父親",
+      "장인 | 丈人",
+      "장모 | 丈母",
+      "조상 | 祖上"
+    ],
+    "subtitle": "令監",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6236
+  },
+  {
+    "id": "#C103-6238",
+    "ja_term": "따내다",
+    "tw_translation": "贏得、爭取到、拿下（獎項、合約、分數等）",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "해내다",
+      "이룩하다",
+      "거두다",
+      "빼앗다",
+      "뺏다"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "動詞",
+    "level": "高級",
+    "row_index": 6237
+  },
+  {
+    "id": "#C103-6239",
+    "ja_term": "병정 | 兵丁",
+    "tw_translation": "士兵、兵卒",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "군사 | 軍士",
+      "전사 | 戰士",
+      "장군 | 將軍",
+      "부대 | 部隊",
+      "무기 | 武器"
+    ],
+    "subtitle": "兵丁",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6238
+  },
+  {
+    "id": "#C103-6240",
+    "ja_term": "원판 | 圓板",
+    "tw_translation": "圓盤、唱片、原版",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "식판 | 食板",
+      "모공 | 毛孔",
+      "개인기 | 個人技",
+      "연하 | 年下",
+      "이태원 | 梨泰院"
+    ],
+    "subtitle": "圓板",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6239
+  },
+  {
+    "id": "#C103-6241",
+    "ja_term": "시리다",
+    "tw_translation": "冰冷刺骨、發冷；（眼睛）刺痛、酸痛",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "차디차다",
+      "서늘하다",
+      "따스하다",
+      "포근하다",
+      "무덥다"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "形容詞",
+    "level": "高級",
+    "row_index": 6240
+  },
+  {
+    "id": "#C103-6242",
+    "ja_term": "차디차다",
+    "tw_translation": "冰冷刺骨、極其寒冷；冷漠無情",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "시리다",
+      "서늘하다",
+      "따스하다",
+      "포근하다",
+      "무덥다"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "形容詞",
+    "level": "高級",
+    "row_index": 6241
+  },
+  {
+    "id": "#C103-6243",
+    "ja_term": "질기다",
+    "tw_translation": "（食物）有嚼勁、咬不動；堅韌、頑強、持久",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "꾸준하다",
+      "연하다 | 軟하다",
+      "거칠다",
+      "짙다",
+      "엷다"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "形容詞",
+    "level": "高級",
+    "row_index": 6242
+  },
+  {
+    "id": "#C103-6244",
+    "ja_term": "새파랗다",
+    "tw_translation": "蔚藍、深藍；青綠、翠綠；（臉色）鐵青",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "푸르다",
+      "붉다",
+      "짙다",
+      "환하다",
+      "캄캄하다"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "形容詞",
+    "level": "高級",
+    "row_index": 6243
+  },
+  {
+    "id": "#C103-6245",
+    "ja_term": "상큼하게",
+    "tw_translation": "清爽地、清新地、俏皮可愛地",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "활짝",
+      "가득히",
+      "꾸준히",
+      "부지런히",
+      "힘껏"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "副詞",
+    "level": "高級",
+    "row_index": 6244
+  },
+  {
+    "id": "#C103-6246",
+    "ja_term": "또라이",
+    "tw_translation": "瘋子、神經病、怪胎（俗語／俚語）",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "뻥",
+      "단톡방",
+      "PC방",
+      "연하 | 年下",
+      "개인기 | 個人技"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6245
+  },
+  {
+    "id": "#C103-6247",
+    "ja_term": "부디",
+    "tw_translation": "務必、千萬、請一定要",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "오로지",
+      "차마",
+      "마침내",
+      "절대로 | 絶對로",
+      "결코 | 決코"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "副詞",
+    "level": "高級",
+    "row_index": 6246
+  },
+  {
+    "id": "#C103-6248",
+    "ja_term": "연하 | 年下",
+    "tw_translation": "年紀較小、比自己年輕的人",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "첫사랑",
+      "단톡방",
+      "개인기 | 個人技",
+      "이태원 | 梨泰院",
+      "원판 | 圓板"
+    ],
+    "subtitle": "年下",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6247
+  },
+  {
+    "id": "#C103-6249",
+    "ja_term": "외향적 | 外向的",
+    "tw_translation": "外向的、性格開朗的",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "내향적 | 內向的",
+      "내성적 | 內省的",
+      "적극적 | 積極的",
+      "개인적 | 個人的",
+      "감정적 | 感情的"
+    ],
+    "subtitle": "外向的",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6248
+  },
+  {
+    "id": "#C103-6250",
+    "ja_term": "내향적 | 內向的",
+    "tw_translation": "內向的",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "외향적 | 外向的",
+      "내성적 | 內省的",
+      "적극적 | 積極的",
+      "개인적 | 個人的",
+      "감정적 | 感情的"
+    ],
+    "subtitle": "內向的",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6249
+  },
+  {
+    "id": "#C103-6251",
+    "ja_term": "베란다 | veranda",
+    "tw_translation": "陽台、露台",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "빌라 | Vila",
+      "원룸 | one-room",
+      "빌딩 | building",
+      "소파 | sofa",
+      "커튼 | curtain"
+    ],
+    "subtitle": "veranda",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "外來語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6250
+  },
+  {
+    "id": "#C103-6252",
+    "ja_term": "파마 | permanent",
+    "tw_translation": "燙髮",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "샤워 | shower",
+      "다이어트 | diet",
+      "쇼핑 | shopping",
+      "티셔츠 | T-shirt",
+      "데이트 | date"
+    ],
+    "subtitle": "permanent",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "外來語",
+    "pos": "名詞",
+    "level": "初級",
+    "row_index": 6251
+  },
+  {
+    "id": "#C103-6253",
+    "ja_term": "염색 | 染色",
+    "tw_translation": "染髮、染色",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "색상 | 色相",
+      "갈색 | 褐色",
+      "녹색 | 綠色",
+      "오염 | 汚染",
+      "환경오염 | 環境汚染"
+    ],
+    "subtitle": "染色",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6252
+  },
+  {
+    "id": "#C103-6254",
+    "ja_term": "빌라 | Vila",
+    "tw_translation": "別墅；（韓國常見的）低層集合住宅、小公寓",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "원룸 | one-room",
+      "베란다 | veranda",
+      "빌딩 | building",
+      "오피스텔 | office hotel",
+      "소파 | sofa"
+    ],
+    "subtitle": "Vila",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "外來語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6253
+  },
+  {
+    "id": "#C103-6255",
+    "ja_term": "정신없다 | 精神없다",
+    "tw_translation": "忙得不可開交、頭昏腦脹、心神不寧",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "어지럽다",
+      "불안하다 | 不安하다",
+      "답답하다",
+      "심각하다 | 深刻하다",
+      "어색하다 | 語塞하다"
+    ],
+    "subtitle": "精神없다",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "形容詞",
+    "level": "中級",
+    "row_index": 6254
+  },
+  {
+    "id": "#C103-6256",
+    "ja_term": "이태원 | 梨泰院",
+    "tw_translation": "梨泰院（首爾著名商圈與觀光地名）",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "명동 | 明洞",
+      "강남 | 江南",
+      "신촌 | 新村",
+      "인사동 | 仁寺洞",
+      "경복궁 | 景福宮"
+    ],
+    "subtitle": "梨泰院",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6255
+  },
+  {
+    "id": "#C103-6257",
+    "ja_term": "저렴 | 低廉",
+    "tw_translation": "低廉、便宜",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "할인 | 割引",
+      "물가 | 物價",
+      "비용 | 費用",
+      "금액 | 金額",
+      "세금 | 稅金"
+    ],
+    "subtitle": "低廉",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6256
+  },
+  {
+    "id": "#C103-6258",
+    "ja_term": "저가 | 低價",
+    "tw_translation": "低價、平價",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "최저 | 最低",
+      "대가 | 代價",
+      "주가 | 株價",
+      "인하 | 引下",
+      "최고급 | 最高級"
+    ],
+    "subtitle": "低價",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6257
+  },
+  {
+    "id": "#C103-6259",
+    "ja_term": "항공사 | 航空社",
+    "tw_translation": "航空公司",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "신문사 | 新聞社",
+      "출판사 | 出版社",
+      "승무원 | 乘務員",
+      "탑승권 | 搭乘券",
+      "탑승구 | 搭乘口"
+    ],
+    "subtitle": "航空社",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6258
+  },
+  {
+    "id": "#C103-6260",
+    "ja_term": "분실 | 紛失",
+    "tw_translation": "遺失、弄丟",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "실망 | 失望",
+      "실례 | 失禮",
+      "신고 | 申告",
+      "피해 | 被害",
+      "발생 | 發生"
+    ],
+    "subtitle": "紛失",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6259
+  },
+  {
+    "id": "#C103-6261",
+    "ja_term": "안내소 | 案內所",
+    "tw_translation": "服務台、諮詢處、詢問處",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "안내 | 案內",
+      "장소 | 場所",
+      "숙소 | 宿所",
+      "세탁소 | 洗濯所",
+      "시내 | 市內"
+    ],
+    "subtitle": "案內所",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "初級",
+    "row_index": 6260
+  },
+  {
+    "id": "#C103-6262",
+    "ja_term": "승무원 | 乘務員",
+    "tw_translation": "空服員、乘務員、車掌",
+    "reading": "",
+    "created_at": "2026-12-14",
+    "recommendations": [
+      "공무원 | 公務員",
+      "점원 | 店員",
+      "연구원 | 硏究員",
+      "회원 | 會員",
+      "항공사 | 航空社"
+    ],
+    "subtitle": "乘務員",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6261
   }
 ]
