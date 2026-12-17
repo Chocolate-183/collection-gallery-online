@@ -21327,7 +21327,7 @@
   {
     "id": "#C103-1008",
     "ja_term": "덥다",
-    "tw_translation": "熱",
+    "tw_translation": "熱\n\n㊟ 好用句子\n더울 때 (熱的時候)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -28665,7 +28665,7 @@
   {
     "id": "#C103-1350",
     "ja_term": "춥다",
-    "tw_translation": "冷的",
+    "tw_translation": "冷的\n\n㊟ 好用句子\n추울 때 (天氣冷的時候)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -128775,5 +128775,320 @@
     "pos": "名詞",
     "level": "中級",
     "row_index": 6261
+  },
+  {
+    "id": "#C103-6263",
+    "ja_term": "민망 | 憫惘",
+    "tw_translation": "尷尬、難為情、不好意思",
+    "reading": "",
+    "created_at": "2026-12-17",
+    "recommendations": [
+      "불쾌 | 不快",
+      "심경 | 心境",
+      "염려 | 念慮",
+      "우려 | 憂慮",
+      "절망 | 絶望"
+    ],
+    "subtitle": "憫惘",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6262
+  },
+  {
+    "id": "#C103-6264",
+    "ja_term": "신나다",
+    "tw_translation": "興奮、起勁、開心、興高采烈",
+    "reading": "",
+    "created_at": "2026-12-17",
+    "recommendations": [
+      "웃다",
+      "좋아하다",
+      "놀다",
+      "울다",
+      "싫어하다"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "動詞",
+    "level": "初級",
+    "row_index": 6263
+  },
+  {
+    "id": "#C103-6265",
+    "ja_term": "씹히다",
+    "tw_translation": "被咀嚼、被咬；被忽略、被已讀不回",
+    "reading": "",
+    "created_at": "2026-12-17",
+    "recommendations": [
+      "뱉다",
+      "잊혀지다",
+      "지워지다",
+      "버려지다",
+      "묻히다"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "動詞",
+    "level": "高級",
+    "row_index": 6264
+  },
+  {
+    "id": "#C103-6266",
+    "ja_term": "이만",
+    "tw_translation": "就到這裡、到此為止；這麼、如此",
+    "reading": "",
+    "created_at": "2026-12-17",
+    "recommendations": [
+      "그만",
+      "그만큼",
+      "그렇게",
+      "그냥",
+      "제대로"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "副詞",
+    "level": "中級",
+    "row_index": 6265
+  },
+  {
+    "id": "#C103-6267",
+    "ja_term": "흡연 | 吸煙",
+    "tw_translation": "吸菸、抽菸",
+    "reading": "",
+    "created_at": "2026-12-17",
+    "recommendations": [
+      "연기 | 煙氣",
+      "금지 | 禁止",
+      "건강검진 | 健康檢診",
+      "규칙 | 規則",
+      "위반 | 違反"
+    ],
+    "subtitle": "吸煙",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6266
+  },
+  {
+    "id": "#C103-6268",
+    "ja_term": "운항 | 運航",
+    "tw_translation": "（飛機、船隻）運行、航行、執飛",
+    "reading": "",
+    "created_at": "2026-12-17",
+    "recommendations": [
+      "운행 | 運行",
+      "운반 | 運搬",
+      "항공 | 航空",
+      "항공기 | 航空機",
+      "이륙 | 離陸"
+    ],
+    "subtitle": "運航",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6267
+  },
+  {
+    "id": "#C103-6269",
+    "ja_term": "협조 | 協助",
+    "tw_translation": "協助、配合、合作",
+    "reading": "",
+    "created_at": "2026-12-17",
+    "recommendations": [
+      "양해 | 諒解",
+      "화해 | 和解",
+      "참가 | 參加",
+      "요청 | 要請",
+      "동의서 | 同意書"
+    ],
+    "subtitle": "協助",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6268
+  },
+  {
+    "id": "#C103-6270",
+    "ja_term": "선반",
+    "tw_translation": "架子、置物架、行李架",
+    "reading": "",
+    "created_at": "2026-12-17",
+    "recommendations": [
+      "서랍",
+      "짐",
+      "바닥",
+      "지붕",
+      "주머니"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6269
+  },
+  {
+    "id": "#C103-6271",
+    "ja_term": "하단 | 下端",
+    "tw_translation": "下端、底部、下方",
+    "reading": "",
+    "created_at": "2026-12-17",
+    "recommendations": [
+      "상단 | 上端",
+      "하 | 下",
+      "하반기 | 下半期",
+      "하순 | 下旬",
+      "좌우 | 左右"
+    ],
+    "subtitle": "下端",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6270
+  },
+  {
+    "id": "#C103-6272",
+    "ja_term": "주목 | 注目",
+    "tw_translation": "注目、關注、注意",
+    "reading": "",
+    "created_at": "2026-12-17",
+    "recommendations": [
+      "목표 | 目標",
+      "목적 | 目的",
+      "제목 | 題目",
+      "집중 | 集中",
+      "반응 | 反應"
+    ],
+    "subtitle": "注目",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6271
+  },
+  {
+    "id": "#C103-6273",
+    "ja_term": "이륙 | 離陸",
+    "tw_translation": "（飛機）起飛",
+    "reading": "",
+    "created_at": "2026-12-17",
+    "recommendations": [
+      "착륙 | 着陸",
+      "운항 | 運航",
+      "항공 | 航空",
+      "항공기 | 航空機",
+      "지연 | 遲延"
+    ],
+    "subtitle": "離陸",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6272
+  },
+  {
+    "id": "#C103-6274",
+    "ja_term": "양해 | 諒解",
+    "tw_translation": "諒解、見諒、體諒",
+    "reading": "",
+    "created_at": "2026-12-17",
+    "recommendations": [
+      "오해 | 誤解",
+      "화해 | 和解",
+      "해석 | 解釋",
+      "해체 | 解體",
+      "협조 | 協助"
+    ],
+    "subtitle": "諒解",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6273
+  },
+  {
+    "id": "#C103-6275",
+    "ja_term": "표시등 | 表示燈",
+    "tw_translation": "指示燈、信號燈",
+    "reading": "",
+    "created_at": "2026-12-17",
+    "recommendations": [
+      "경보기 | 警報器",
+      "원판 | 圓板",
+      "소각장 | 燒却場",
+      "냉장 | 冷藏",
+      "극세사 | 極細絲"
+    ],
+    "subtitle": "表示燈",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6274
+  },
+  {
+    "id": "#C103-6276",
+    "ja_term": "착륙 | 着陸",
+    "tw_translation": "（飛機）著陸、降落",
+    "reading": "",
+    "created_at": "2026-12-17",
+    "recommendations": [
+      "이륙 | 離陸",
+      "운항 | 運航",
+      "항공 | 航空",
+      "항공기 | 航空機",
+      "지연 | 遲延"
+    ],
+    "subtitle": "着陸",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6275
+  },
+  {
+    "id": "#C103-6277",
+    "ja_term": "경보기 | 警報器",
+    "tw_translation": "警報器",
+    "reading": "",
+    "created_at": "2026-12-17",
+    "recommendations": [
+      "표시등 | 表示燈",
+      "소각장 | 燒却場",
+      "원판 | 圓板",
+      "냉장 | 冷藏",
+      "저자극 | 低刺戟"
+    ],
+    "subtitle": "警報器",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6276
   }
 ]

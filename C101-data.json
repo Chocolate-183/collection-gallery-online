@@ -42920,5 +42920,89 @@
     "pos": "",
     "level": "",
     "row_index": 2030
+  },
+  {
+    "id": "#C101-2032",
+    "ja_term": "伊勢丹",
+    "tw_translation": "伊勢丹百貨（日本知名連鎖百貨公司，隸屬三越伊勢丹集團）",
+    "reading": "いせたん",
+    "created_at": "2026-12-17",
+    "recommendations": [
+      "PARCO",
+      "繁華街",
+      "大手",
+      "上場企業",
+      "株式会社"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2031
+  },
+  {
+    "id": "#C101-2033",
+    "ja_term": "PARCO",
+    "tw_translation": "PARCO（日本知名連鎖時尚百貨／購物中心品牌）",
+    "reading": "パルコ",
+    "created_at": "2026-12-17",
+    "recommendations": [
+      "伊勢丹",
+      "繁華街",
+      "若者",
+      "私服",
+      "大手"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2032
+  },
+  {
+    "id": "#C101-2034",
+    "ja_term": "都合主義",
+    "tw_translation": "投機主義、見風轉舵（只顧自己方便、無視原則而隨意改變立場的作風）",
+    "reading": "つごうしゅぎ",
+    "created_at": "2026-12-17",
+    "recommendations": [
+      "都合",
+      "好都合",
+      "自分勝手",
+      "損得勘定",
+      "八方美人"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2033
+  },
+  {
+    "id": "#C101-2035",
+    "ja_term": "定型文",
+    "tw_translation": "罐頭訊息、制式範本文字（商務或客服常用之固定格式用語）",
+    "reading": "ていけいぶん",
+    "created_at": "2026-12-17",
+    "recommendations": [
+      "文言",
+      "返信",
+      "挨拶",
+      "社交辞令",
+      "見本"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2034
   }
 ]
