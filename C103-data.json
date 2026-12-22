@@ -903,7 +903,7 @@
   {
     "id": "#C103-0045",
     "ja_term": "고생 | 苦生",
-    "tw_translation": "辛苦、吃苦",
+    "tw_translation": "辛苦、吃苦\n\n㊟ 好用句子\n고생 많으셨어요 (辛苦了)",
     "reading": "",
     "created_at": "2026-09-17",
     "recommendations": [
@@ -3741,7 +3741,7 @@
   {
     "id": "#C103-0180",
     "ja_term": "방법 | 方法",
-    "tw_translation": "方法",
+    "tw_translation": "方法\n\n㊟ 好用句子\n어떤 방법이 제일 좋을까요 (什麼方法最好)",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -6075,7 +6075,7 @@
   {
     "id": "#C103-0291",
     "ja_term": "시간 | 時間",
-    "tw_translation": "時間\n\n㊟ 常見搭配\n시간을 내다 (空出時間)\n시간을 거스르다 (時光倒流)",
+    "tw_translation": "時間\n\n㊟ 常見搭配\n시간을 내다 (空出時間)\n시간을 거스르다 (時光倒流)\n시간 되실 때 (有空的時候)",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -6331,7 +6331,7 @@
   {
     "id": "#C103-0303",
     "ja_term": "식사 | 食事",
-    "tw_translation": "吃飯、用餐",
+    "tw_translation": "吃飯、用餐\n\n㊟ 好用句子\n식사 맛있게 하셨어요 (你吃飽了嗎)",
     "reading": "",
     "created_at": "2026-09-17",
     "recommendations": [
@@ -10878,7 +10878,7 @@
   {
     "id": "#C103-0519",
     "ja_term": "조심 | 操心",
-    "tw_translation": "小心／注意",
+    "tw_translation": "小心／注意\n\n㊟ 好用句子\n조심히 가세요 (路上小心)",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -13533,7 +13533,7 @@
   {
     "id": "#C103-0645",
     "ja_term": "회사 | 會社",
-    "tw_translation": "公司\n\n㊟ 常見搭配\n회사를 옮기다 (跳槽)\n회사를 때려치우다 (辭職)",
+    "tw_translation": "公司\n\n㊟ 常見搭配\n회사를 옮기다 (跳槽)\n회사를 때려치우다 (辭職)\n회사 쉬는 날 (公司放假的日子)",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -21948,7 +21948,7 @@
   {
     "id": "#C103-1037",
     "ja_term": "마음",
-    "tw_translation": "心\n\n㊟ 常見搭配\n마음에 들다 (合心意 / 滿意)\n마음이 따뜻하다 (指一個人善良、溫柔、富有同理心、待人真誠)\n마음을 먹다 (下定決心)",
+    "tw_translation": "心\n\n㊟ 常見搭配\n마음에 들다 (合心意 / 滿意)\n마음이 따뜻하다 (指一個人善良、溫柔、富有同理心、待人真誠)\n마음을 먹다 (下定決心)\n마음을 전달하다 (傳達心意)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -22101,7 +22101,7 @@
   {
     "id": "#C103-1044",
     "ja_term": "말",
-    "tw_translation": "話、語言\n\n㊟ 常見搭配\n말을 놓다 (說半語、不講敬語 )\n말 편하게 하다 (講話不用太拘謹、可以說平語或非敬語)\n\n㊟ 好用句子\n할 말이 있어요 (我有話要說)\n그런 말 많이 들어요 (常被這麼說)",
+    "tw_translation": "話、語言\n\n㊟ 常見搭配\n말을 놓다 (說半語、不講敬語 )\n말 편하게 하다 (講話不用太拘謹、可以說平語或非敬語)\n\n㊟ 好用句子\n할 말이 있어요 (我有話要說)\n그런 말 많이 들어요 (常被這麼說)\n직설적으로 말해요 (直接地說)\n돌려서 말해요 (委婉地說)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -24105,7 +24105,7 @@
   {
     "id": "#C103-1137",
     "ja_term": "생각",
-    "tw_translation": "想法\n\n㊟ 好用句子\n생각은 했지만 (雖然有想過，但是……)\n생각 중 (考慮中)\n생각보다 어려워요 (比想像中難)\n생각처럼 쉽지 않아요 (沒想像中簡單)",
+    "tw_translation": "想法\n\n㊟ 好用句子\n생각은 했지만 (雖然有想過，但是……)\n생각 중 (考慮中)\n생각보다 어려워요 (比想像中難)\n생각처럼 쉽지 않아요 (沒想像中簡單)\n제 생각에는 (我覺得..)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -25132,7 +25132,7 @@
   {
     "id": "#C103-1185",
     "ja_term": "아침",
-    "tw_translation": "早上\n\n㊟ 常見搭配\n이른 아침 (一大早)\n\n㊟ 好用句子\n아침이 밝았습니다 (天亮了)",
+    "tw_translation": "早上\n\n㊟ 常見搭配\n이른 아침 (一大早)\n\n㊟ 好用句子\n아침이 밝았습니다 (天亮了)\n좋은 아침입니다 (早安)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -67264,7 +67264,7 @@
   {
     "id": "#C103-3204",
     "ja_term": "법 | 法",
-    "tw_translation": "法律、法規 / 辦法",
+    "tw_translation": "法律、法規 / 辦法\n\n㊟ 好用句子\n법으로 정해진 것이에요? (法律規定的嗎?)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -83754,7 +83754,7 @@
   {
     "id": "#C103-4049",
     "ja_term": "아무",
-    "tw_translation": "任何、隨便\n\n㊟ 常用短語\n아무것도 없어요 (什麼都沒有)\n아무데도 안 갔어요 (哪裡都沒去)\n아무것도 안 했어요 (啥也沒做)",
+    "tw_translation": "任何、隨便\n\n㊟ 常用短語\n아무것도 없어요 (什麼都沒有)\n아무데도 안 갔어요 (哪裡都沒去)\n아무것도 안 했어요 (啥也沒做)\n아무거나 다 괜찮아요 (都可以)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -129090,5 +129090,236 @@
     "pos": "名詞",
     "level": "無等級",
     "row_index": 6276
+  },
+  {
+    "id": "#C103-6278",
+    "ja_term": "송년회 | 送年會",
+    "tw_translation": "忘年會、送年會",
+    "reading": "",
+    "created_at": "2026-12-21",
+    "recommendations": [
+      "동호회 | 同好會",
+      "매년 | 每年",
+      "청년 | 靑年",
+      "중년 | 中年",
+      "청소년 | 靑少年"
+    ],
+    "subtitle": "送年會",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6277
+  },
+  {
+    "id": "#C103-6279",
+    "ja_term": "가물가물하다",
+    "tw_translation": "（記憶、視線等）模糊、若隱若現、記不太清楚",
+    "reading": "",
+    "created_at": "2026-12-21",
+    "recommendations": [
+      "캄캄하다",
+      "엷다",
+      "환하다",
+      "뻔하다",
+      "틀림없다"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "形容詞",
+    "level": "高級",
+    "row_index": 6278
+  },
+  {
+    "id": "#C103-6280",
+    "ja_term": "통보 | 通報",
+    "tw_translation": "通報、通知",
+    "reading": "",
+    "created_at": "2026-12-21",
+    "recommendations": [
+      "보도 | 報道",
+      "홍보 | 弘報",
+      "통신 | 通信",
+      "통로 | 通路",
+      "보복 | 報復"
+    ],
+    "subtitle": "通報",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6279
+  },
+  {
+    "id": "#C103-6281",
+    "ja_term": "마감",
+    "tw_translation": "截止、結束、結算",
+    "reading": "",
+    "created_at": "2026-12-21",
+    "recommendations": [
+      "마무리",
+      "나머지",
+      "틈",
+      "바탕",
+      "앞날"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6280
+  },
+  {
+    "id": "#C103-6282",
+    "ja_term": "공유 | 共有",
+    "tw_translation": "共有、共享、分享",
+    "reading": "",
+    "created_at": "2026-12-21",
+    "recommendations": [
+      "공동 | 共同",
+      "공통 | 共通",
+      "공통점 | 共通點",
+      "교류 | 交流",
+      "제공 | 提供"
+    ],
+    "subtitle": "共有",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6281
+  },
+  {
+    "id": "#C103-6283",
+    "ja_term": "연차 | 年次",
+    "tw_translation": "年資；年假、特休",
+    "reading": "",
+    "created_at": "2026-12-21",
+    "recommendations": [
+      "연간 | 年間",
+      "연령 | 年齡",
+      "수년 | 數年",
+      "절차 | 節次",
+      "차남 | 次男"
+    ],
+    "subtitle": "年次",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6282
+  },
+  {
+    "id": "#C103-6284",
+    "ja_term": "상사 | 上司",
+    "tw_translation": "上司、主管",
+    "reading": "",
+    "created_at": "2026-12-21",
+    "recommendations": [
+      "사회자 | 司會者",
+      "상영 | 上映",
+      "옥상 | 屋上",
+      "세상 | 世上",
+      "부장 | 部長"
+    ],
+    "subtitle": "上司",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6283
+  },
+  {
+    "id": "#C103-6285",
+    "ja_term": "직설적 | 直說的",
+    "tw_translation": "直率的、直言不諱的、直接的",
+    "reading": "",
+    "created_at": "2026-12-21",
+    "recommendations": [
+      "직접적 | 直接的",
+      "직선 | 直線",
+      "연설 | 演說",
+      "해설 | 解說",
+      "사설 | 社說"
+    ],
+    "subtitle": "直說的",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6284
+  },
+  {
+    "id": "#C103-6286",
+    "ja_term": "부하 | 部下",
+    "tw_translation": "部下、下屬",
+    "reading": "",
+    "created_at": "2026-12-21",
+    "recommendations": [
+      "부서 | 部署",
+      "부문 | 部門",
+      "부처 | 部處",
+      "하단 | 下端",
+      "하반기 | 下半期"
+    ],
+    "subtitle": "部下",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6285
+  },
+  {
+    "id": "#C103-6287",
+    "ja_term": "대리 | 代理",
+    "tw_translation": "代理；（韓國職稱）代理、專員",
+    "reading": "",
+    "created_at": "2026-12-21",
+    "recommendations": [
+      "대표 | 代表",
+      "관리 | 管理",
+      "처리 | 處理",
+      "세대 | 世代",
+      "현대 | 現代"
+    ],
+    "subtitle": "代理",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6286
+  },
+  {
+    "id": "#C103-6288",
+    "ja_term": "신입 | 新入",
+    "tw_translation": "新進、新入（職員或學生）",
+    "reading": "",
+    "created_at": "2026-12-21",
+    "recommendations": [
+      "신인 | 新人",
+      "입사 | 入社",
+      "입학 | 入學",
+      "가입 | 加入",
+      "신세대 | 新世代"
+    ],
+    "subtitle": "新入",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6287
   }
 ]
