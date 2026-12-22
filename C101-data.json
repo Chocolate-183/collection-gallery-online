@@ -43004,5 +43004,68 @@
     "pos": "",
     "level": "",
     "row_index": 2034
+  },
+  {
+    "id": "#C101-2036",
+    "ja_term": "御曹司",
+    "tw_translation": "少爺、富家公子（大家族、名門或大企業家的公子、繼承人）",
+    "reading": "おんぞうし",
+    "created_at": "2026-12-22",
+    "recommendations": [
+      "若様",
+      "跡継",
+      "令嬢",
+      "一人息子",
+      "豪邸"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2035
+  },
+  {
+    "id": "#C101-2037",
+    "ja_term": "若様",
+    "tw_translation": "少爺、小少爺（對貴族、大名或富貴人家年輕公子的尊稱）",
+    "reading": "わかさま",
+    "created_at": "2026-12-22",
+    "recommendations": [
+      "御曹司",
+      "大名",
+      "令嬢",
+      "屋敷",
+      "跡継"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2036
+  },
+  {
+    "id": "#C101-2038",
+    "ja_term": "田楽屋",
+    "tw_translation": "田樂屋、味噌烤串店（專門販賣日式「田樂」料理，如味噌烤豆腐、烤蒟蒻等的店家）",
+    "reading": "でんがくや",
+    "created_at": "2026-12-22",
+    "recommendations": [
+      "田楽",
+      "味自慢",
+      "絶品",
+      "惣菜",
+      "晩酌"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2037
   }
 ]
