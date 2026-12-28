@@ -43067,5 +43067,110 @@
     "pos": "",
     "level": "",
     "row_index": 2037
+  },
+  {
+    "id": "#C101-2039",
+    "ja_term": "天津飯",
+    "tw_translation": "天津飯（日式中華料理，白飯上蓋著蟹肉滑蛋並淋上勾芡醬汁）",
+    "reading": "てんしんはん",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "親子丼",
+      "焼肉定食",
+      "稲荷寿司",
+      "玉子",
+      "惣菜"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2038
+  },
+  {
+    "id": "#C101-2040",
+    "ja_term": "高野豆腐",
+    "tw_translation": "凍豆腐（日本傳統乾燥冷凍豆腐，吸水性佳、常搭配高湯燉煮）",
+    "reading": "こうやどうふ",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "木綿豆腐",
+      "冷奴",
+      "田楽",
+      "惣菜",
+      "手料理"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2039
+  },
+  {
+    "id": "#C101-2041",
+    "ja_term": "冷奴",
+    "tw_translation": "涼拌豆腐、日式冷豆腐（冰鎮嫩豆腐搭配蔥花、柴魚片與醬油等佐料）",
+    "reading": "ひややっこ",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "木綿豆腐",
+      "高野豆腐",
+      "田楽",
+      "晩酌",
+      "惣菜"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2040
+  },
+  {
+    "id": "#C101-2042",
+    "ja_term": "木綿豆腐",
+    "tw_translation": "板豆腐、傳統豆腐（口感較紮實、適合煎煮炒炸的豆腐）",
+    "reading": "もめんどうふ",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "高野豆腐",
+      "冷奴",
+      "田楽",
+      "田楽屋",
+      "惣菜"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2041
+  },
+  {
+    "id": "#C101-2043",
+    "ja_term": "不埒",
+    "tw_translation": "無禮、放肆、荒唐、不檢點（言行舉止違反道理或禮法）",
+    "reading": "ふらち",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "不行状",
+      "非常識",
+      "不真面目",
+      "生意気",
+      "無神経"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "",
+    "pos": "",
+    "level": "",
+    "row_index": 2042
   }
 ]
