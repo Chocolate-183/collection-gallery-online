@@ -3132,7 +3132,7 @@
   {
     "id": "#C103-0151",
     "ja_term": "목표 | 目標",
-    "tw_translation": "目標",
+    "tw_translation": "目標\n\n㊟ 好用句子\n목표를 세우다 (設立目標)",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -5338,7 +5338,7 @@
   {
     "id": "#C103-0256",
     "ja_term": "세계 | 世界",
-    "tw_translation": "世界",
+    "tw_translation": "世界\n\n㊟ 好用句子\n전 세계 (全世界)",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -6075,7 +6075,7 @@
   {
     "id": "#C103-0291",
     "ja_term": "시간 | 時間",
-    "tw_translation": "時間\n\n㊟ 常見搭配\n시간을 내다 (空出時間)\n시간을 거스르다 (時光倒流)\n시간 되실 때 (有空的時候)",
+    "tw_translation": "時間\n\n㊟ 常見搭配\n시간을 내다 (空出時間)\n시간을 거스르다 (時光倒流)\n시간 되실 때 (有空的時候)\n시간이 멈췄으면 좋겠어요 (如果時間能暫停就好了)",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -7468,7 +7468,7 @@
   {
     "id": "#C103-0357",
     "ja_term": "연락 | 連絡",
-    "tw_translation": "聯絡",
+    "tw_translation": "聯絡\n\n㊟ 好用句子\n연락이 안 되다 (聯繫不上)",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -13533,7 +13533,7 @@
   {
     "id": "#C103-0645",
     "ja_term": "회사 | 會社",
-    "tw_translation": "公司\n\n㊟ 常見搭配\n회사를 옮기다 (跳槽)\n회사를 때려치우다 (辭職)\n회사 쉬는 날 (公司放假的日子)",
+    "tw_translation": "公司\n\n㊟ 常見搭配\n회사를 옮기다 (跳槽)\n회사를 때려치우다 (辭職)\n회사 쉬는 날 (公司放假的日子)\n첫 번째 회사 (第一份工作)",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -15209,7 +15209,7 @@
   {
     "id": "#C103-0725",
     "ja_term": "기대 | 期待",
-    "tw_translation": "期待",
+    "tw_translation": "期待\n\n㊟ 好用句子\n기대가 되네요 (真令人期待)\n기대가 되는데요 (真令人期待)",
     "reading": "",
     "created_at": "2026-09-19",
     "recommendations": [
@@ -16261,7 +16261,7 @@
   {
     "id": "#C103-0773",
     "ja_term": "커피 | coffee",
-    "tw_translation": "咖啡\n\n㊟ 好用句子\n일반적인 커피 (一般的咖啡)",
+    "tw_translation": "咖啡\n\n㊟ 常見搭配\n커피를 타다 (泡咖啡)\n\n㊟ 好用句子\n일반적인 커피 (一般的咖啡)",
     "reading": "",
     "created_at": "2026-09-21",
     "recommendations": [
@@ -18478,7 +18478,7 @@
   {
     "id": "#C103-0875",
     "ja_term": "가다",
-    "tw_translation": "去\n\n㊟ 好用句子\n같이 가자 (我們一起去吧)\n꼭 갈게요 (一定會去的)\n공항으로 가 주세요 (請載我去機場)\n가장 최근에 간 것이 초등학생 때예요 (最近去是小學的時候)",
+    "tw_translation": "去\n\n㊟ 好用句子\n거의 안 가요 (幾乎不去)\n같이 가자 (我們一起去吧)\n꼭 갈게요 (一定會去的)\n공항으로 가 주세요 (請載我去機場)\n가장 최근에 간 것이 초등학생 때예요 (最近去是小學的時候)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -19978,7 +19978,7 @@
   {
     "id": "#C103-0945",
     "ja_term": "기다리다",
-    "tw_translation": "等\n\n㊟ 好用句子\n얼마나 기다려야 하나요 (要等多久)\n많이 기다려야 하나요 (要等很久嗎)",
+    "tw_translation": "等\n\n㊟ 好用句子\n얼마나 기다려야 하나요 (要等多久)\n많이 기다려야 하나요 (要等很久嗎)\n기다린 보람이 있었어요 (值得等待)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -22790,7 +22790,7 @@
   {
     "id": "#C103-1076",
     "ja_term": "물",
-    "tw_translation": "水",
+    "tw_translation": "水\n\n㊟ 好用句子\n뜨거운 물 (熱水)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -25434,7 +25434,7 @@
   {
     "id": "#C103-1199",
     "ja_term": "어디",
-    "tw_translation": "哪裡",
+    "tw_translation": "哪裡\n\n㊟ 好用句子\n언제 어디서나 (隨時隨地)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -27064,7 +27064,7 @@
   {
     "id": "#C103-1275",
     "ja_term": "일어나다",
-    "tw_translation": "起床、發生",
+    "tw_translation": "起床、發生\n\n일찍 일어나다 (早起)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -29007,7 +29007,7 @@
   {
     "id": "#C103-1366",
     "ja_term": "타다",
-    "tw_translation": "① 搭乘\n\n② 燃燒",
+    "tw_translation": "① 搭乘\n\n② 燃燒\n\n③ 沖泡",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -69413,7 +69413,7 @@
   {
     "id": "#C103-3310",
     "ja_term": "부서 | 部署",
-    "tw_translation": "部門、部署",
+    "tw_translation": "部門、部署\n\n㊟ 好用句子\n부서를 옮기다 (調部門)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -96589,7 +96589,7 @@
   {
     "id": "#C103-4699",
     "ja_term": "일반적 | 一般的",
-    "tw_translation": "一般的、普遍的",
+    "tw_translation": "一般的、普遍的\n\n㊟ 好用句子\n일반적으로 (一般來說)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -101541,7 +101541,7 @@
   {
     "id": "#C103-4956",
     "ja_term": "절",
-    "tw_translation": "拜禮、鞠躬",
+    "tw_translation": "拜禮、鞠躬 \n寺廟",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -106136,7 +106136,7 @@
   {
     "id": "#C103-5175",
     "ja_term": "중요하다 | 重要하다",
-    "tw_translation": "重要\n㊟ 好用句子\nＯＯ를 중요하게 생각하다 (認為ＯＯ很重要)",
+    "tw_translation": "重要\n㊟ 好用句子\nＯＯ를 중요하게 생각하다 (認為ＯＯ很重要 / 很重視ＯＯ)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -114129,7 +114129,7 @@
   {
     "id": "#C103-5557",
     "ja_term": "크리스마스 | Christmas",
-    "tw_translation": "聖誕節",
+    "tw_translation": "聖誕節\n\n㊟ 好用句子\n크리스마스 잘 보내세요 (聖誕快樂)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -129199,7 +129199,7 @@
   {
     "id": "#C103-6283",
     "ja_term": "연차 | 年次",
-    "tw_translation": "年資；年假、特休",
+    "tw_translation": "年假、特休\n\n㊟ 好用句子\n연차를 쓰다 (用年假 / 請年假)\n연차를 내다 (用年假 / 請年假)",
     "reading": "",
     "created_at": "2026-12-21",
     "recommendations": [
@@ -129321,5 +129321,445 @@
     "pos": "名詞",
     "level": "中級",
     "row_index": 6287
+  },
+  {
+    "id": "#C103-6289",
+    "ja_term": "참깨",
+    "tw_translation": "白芝麻、芝麻",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "양념",
+      "고춧가루",
+      "마늘",
+      "고추",
+      "버섯"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6288
+  },
+  {
+    "id": "#C103-6290",
+    "ja_term": "빵점",
+    "tw_translation": "零分、鴨蛋",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "일위 | 一位",
+      "백수",
+      "혼술",
+      "단톡방",
+      "PC방"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "混種語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6289
+  },
+  {
+    "id": "#C103-6291",
+    "ja_term": "해고 | 解雇",
+    "tw_translation": "解僱、開除、資遣",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "해체 | 解體",
+      "해명 | 解明",
+      "해소 | 解消",
+      "해설 | 解說",
+      "해답 | 解答"
+    ],
+    "subtitle": "解雇",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6290
+  },
+  {
+    "id": "#C103-6292",
+    "ja_term": "외계인 | 外星人",
+    "tw_translation": "外星人",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "해외 | 海外",
+      "외출 | 外出",
+      "외모 | 外貌",
+      "예외 | 例外",
+      "인물 | 人物"
+    ],
+    "subtitle": "外星人",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6291
+  },
+  {
+    "id": "#C103-6293",
+    "ja_term": "실시간 | 實時間",
+    "tw_translation": "即時、實時",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "실시 | 實施",
+      "실현 | 實現",
+      "실감 | 實感",
+      "시각 | 時刻",
+      "시점 | 時點"
+    ],
+    "subtitle": "實時間",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6292
+  },
+  {
+    "id": "#C103-6294",
+    "ja_term": "앰배서더 | Ambassador",
+    "tw_translation": "大使、品牌大使、形象大使",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "아이돌 | Idol",
+      "걸그룹 | girl group",
+      "이니스프리 | INNISFREE",
+      "뉴진스 | NewJeans",
+      "블랙핑크 | BLACKPINK"
+    ],
+    "subtitle": "Ambassador",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "外來語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6293
+  },
+  {
+    "id": "#C103-6295",
+    "ja_term": "바람둥이",
+    "tw_translation": "花心的人、花花公子、風流鬼",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "유혹 | 誘惑",
+      "애정 | 愛情",
+      "거짓",
+      "진실 | 眞實",
+      "양심 | 良心"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6294
+  },
+  {
+    "id": "#C103-6296",
+    "ja_term": "자연미인 | 自然美人",
+    "tw_translation": "天然美女",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "성형미인 | 成形美人",
+      "개인기 | 個人技",
+      "모공 | 毛孔",
+      "전지현 | 全智賢",
+      "김태희 | 金泰希"
+    ],
+    "subtitle": "自然美人",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6295
+  },
+  {
+    "id": "#C103-6297",
+    "ja_term": "성형미인 | 成形美人",
+    "tw_translation": "人工美女、整形美女",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "자연미인 | 自然美人",
+      "개인기 | 個人技",
+      "모공 | 毛孔",
+      "명동 | 明洞"
+    ],
+    "subtitle": "成形美人",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6296
+  },
+  {
+    "id": "#C103-6298",
+    "ja_term": "성탄절 | 聖誕節",
+    "tw_translation": "聖誕節",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "성당 | 聖堂",
+      "명절 | 名節",
+      "예절 | 禮節",
+      "기념일 | 記念日",
+      "연휴 | 連休"
+    ],
+    "subtitle": "聖誕節",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6297
+  },
+  {
+    "id": "#C103-6299",
+    "ja_term": "목도리",
+    "tw_translation": "圍巾",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "옷",
+      "바지",
+      "치마",
+      "신발",
+      "구두"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "名詞",
+    "level": "初級",
+    "row_index": 6298
+  },
+  {
+    "id": "#C103-6300",
+    "ja_term": "백수",
+    "tw_translation": "無業遊民、待業者（俗稱「白手」）",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "일위 | 一位",
+      "개인기 | 個人技",
+      "자연미인 | 自然美人",
+      "성형미인 | 成形每人",
+      "모공 | 毛孔"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6299
+  },
+  {
+    "id": "#C103-6301",
+    "ja_term": "일출 | 日出",
+    "tw_translation": "日出",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "일식 | 日食",
+      "일자 | 日子",
+      "당일 | 當日",
+      "출발점 | 出發點",
+      "출입 | 出入"
+    ],
+    "subtitle": "日出",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6300
+  },
+  {
+    "id": "#C103-6302",
+    "ja_term": "해돋이",
+    "tw_translation": "日出、迎曙光",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "새벽",
+      "새해",
+      "햇빛",
+      "바닷가",
+      "밤하늘"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6301
+  },
+  {
+    "id": "#C103-6303",
+    "ja_term": "불꽃놀이",
+    "tw_translation": "煙火秀、放煙火",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "불빛",
+      "밤하늘",
+      "별빛",
+      "새해",
+      "축제 | 祝祭"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6302
+  },
+  {
+    "id": "#C103-6304",
+    "ja_term": "회식 | 會食",
+    "tw_translation": "聚餐（尤指公司或團隊聚餐）",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "송년회 | 送年會",
+      "동호회 | 同好會",
+      "음식점 | 飮食店",
+      "간식 | 間食",
+      "식탁 | 食卓"
+    ],
+    "subtitle": "會食",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6303
+  },
+  {
+    "id": "#C103-6305",
+    "ja_term": "전자레인지 | 電子range",
+    "tw_translation": "微波爐",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "냉장고 | 冷藏庫",
+      "세탁기 | 洗濯機",
+      "부엌",
+      "냄비",
+      "그릇"
+    ],
+    "subtitle": "電子range",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "混種語",
+    "pos": "名詞",
+    "level": "初級",
+    "row_index": 6304
+  },
+  {
+    "id": "#C103-6306",
+    "ja_term": "삼각김밥 | 三角김밥",
+    "tw_translation": "三角飯糰、御飯糰",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "냉장 | 冷藏",
+      "혼술",
+      "PC방",
+      "백수",
+      "단톡방"
+    ],
+    "subtitle": "三角김밥",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "混種語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6305
+  },
+  {
+    "id": "#C103-6307",
+    "ja_term": "야동",
+    "tw_translation": "成人影片、A片（「야한 동영상」之縮略語）",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "단톡방",
+      "PC방",
+      "혼술",
+      "백수",
+      "빵점"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "混種語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6306
+  },
+  {
+    "id": "#C103-6308",
+    "ja_term": "기생 | 寄生",
+    "tw_translation": "寄生",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "기생충 | 寄生蟲",
+      "기여 | 寄與",
+      "생물 | 生物",
+      "발생 | 發生",
+      "탄생 | 誕生"
+    ],
+    "subtitle": "寄生",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6307
+  },
+  {
+    "id": "#C103-6309",
+    "ja_term": "기생충 | 寄生蟲",
+    "tw_translation": "寄生蟲",
+    "reading": "",
+    "created_at": "2026-12-28",
+    "recommendations": [
+      "기생 | 寄生",
+      "기여 | 寄與",
+      "생물 | 生物",
+      "발생 | 發生",
+      "탄생 | 誕生"
+    ],
+    "subtitle": "寄生蟲",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6308
   }
 ]
