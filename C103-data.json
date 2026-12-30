@@ -7384,7 +7384,7 @@
   {
     "id": "#C103-0353",
     "ja_term": "여행 | 旅行",
-    "tw_translation": "旅行\n\n㊟ 常見搭配\n여행을 다니다\n여행을 하다",
+    "tw_translation": "旅行\n\n㊟ 常見搭配\n여행을 다니다\n여행을 하다\n여행 어디 다녀와 봤어요 (你去過哪些地方旅行呢？)",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -9323,7 +9323,7 @@
   {
     "id": "#C103-0445",
     "ja_term": "이해 | 理解",
-    "tw_translation": "理解\n\n㊟ 好用句子\n이해해 주십시오 (請見諒)",
+    "tw_translation": "理解\n\n㊟ 好用句子\n이해해 주십시오 (請見諒)\n이해가 가요 \n이해가 안 가요",
     "reading": "",
     "created_at": "2026-09-15",
     "recommendations": [
@@ -23913,7 +23913,7 @@
   {
     "id": "#C103-1128",
     "ja_term": "사이",
-    "tw_translation": "之間、關係",
+    "tw_translation": "之間、關係\n\n㊟ 好用句子\n둘이 아는 사이예요?  (你們認識嗎?)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -25305,7 +25305,7 @@
   {
     "id": "#C103-1193",
     "ja_term": "알다",
-    "tw_translation": "知道\n\n㊟ 好用句子\n잘 알아요 (很了解)",
+    "tw_translation": "知道\n\n㊟ 好用句子\n잘 알아요 (很了解)\n제가 알기로는 .. (據我了解...)",
     "reading": "",
     "created_at": "2026-09-29",
     "recommendations": [
@@ -83962,7 +83962,7 @@
   {
     "id": "#C103-4059",
     "ja_term": "아쉽다",
-    "tw_translation": "惋惜、可惜",
+    "tw_translation": "惋惜、可惜\n\n㊟ 好用句子\n아쉽게도 (可惜的是)",
     "reading": "",
     "created_at": "2026-10-08",
     "recommendations": [
@@ -129761,5 +129761,314 @@
     "pos": "名詞",
     "level": "高級",
     "row_index": 6308
+  },
+  {
+    "id": "#C103-6310",
+    "ja_term": "재래시장 | 在來市場",
+    "tw_translation": "傳統市場",
+    "reading": "",
+    "created_at": "2026-12-29",
+    "recommendations": [
+      "야시장 | 夜市場",
+      "경기장 | 競技場",
+      "주차장 | 駐車場",
+      "당장 | 當場",
+      "대도시 | 大都市"
+    ],
+    "subtitle": "在來市場",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6309
+  },
+  {
+    "id": "#C103-6311",
+    "ja_term": "야시장 | 夜市場",
+    "tw_translation": "夜市",
+    "reading": "",
+    "created_at": "2026-12-29",
+    "recommendations": [
+      "재래시장 | 在來市場",
+      "야근 | 夜勤",
+      "경기장 | 競技場",
+      "주차장 | 駐車場",
+      "대도시 | 大都市"
+    ],
+    "subtitle": "夜市場",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6310
+  },
+  {
+    "id": "#C103-6312",
+    "ja_term": "든든하다",
+    "tw_translation": "踏實、安心、有安全感；（肚子）飽足、扎實",
+    "reading": "",
+    "created_at": "2026-12-29",
+    "recommendations": [
+      "튼튼하다",
+      "단단하다",
+      "배부르다",
+      "느긋하다",
+      "두렵다"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "形容詞",
+    "level": "中級",
+    "row_index": 6311
+  },
+  {
+    "id": "#C103-6313",
+    "ja_term": "지원자 | 志願者",
+    "tw_translation": "申請者、報名者、應徵者、志願者",
+    "reading": "",
+    "created_at": "2026-12-29",
+    "recommendations": [
+      "소원 | 所願",
+      "출연자 | 出演者",
+      "시청자 | 視聽者",
+      "소비자 | 消費者",
+      "기자 | 記者"
+    ],
+    "subtitle": "志願者",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6312
+  },
+  {
+    "id": "#C103-6314",
+    "ja_term": "제부 | 弟夫",
+    "tw_translation": "妹夫、妹婿（稱呼妹妹的丈夫）",
+    "reading": "",
+    "created_at": "2026-12-29",
+    "recommendations": [
+      "형부 | 兄夫",
+      "고모부 | 姑母夫",
+      "농부 | 農夫",
+      "부인 | 夫人",
+      "배우자 | 配偶者"
+    ],
+    "subtitle": "弟夫",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6313
+  },
+  {
+    "id": "#C103-6315",
+    "ja_term": "출연자 | 出演者",
+    "tw_translation": "演出者、出演者、嘉賓（節目或舞台上的登場人物）",
+    "reading": "",
+    "created_at": "2026-12-29",
+    "recommendations": [
+      "출연 | 出演",
+      "연주 | 演奏",
+      "지원자 | 志願者",
+      "출장 | 出張",
+      "출신 | 出身"
+    ],
+    "subtitle": "出演者",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6314
+  },
+  {
+    "id": "#C103-6316",
+    "ja_term": "심장박동 | 心臟搏動",
+    "tw_translation": "心跳、心臟跳動",
+    "reading": "",
+    "created_at": "2026-12-29",
+    "recommendations": [
+      "모공 | 毛孔",
+      "개인기 | 個人技",
+      "자연미인 | 自然美人",
+      "성형미인 | 成形美人",
+      "구남친 | 舊男親"
+    ],
+    "subtitle": "心臟搏動",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6315
+  },
+  {
+    "id": "#C103-6317",
+    "ja_term": "밧줄",
+    "tw_translation": "繩子、粗繩、纜繩",
+    "reading": "",
+    "created_at": "2026-12-29",
+    "recommendations": [
+      "줄",
+      "끈",
+      "실",
+      "바늘",
+      "가죽"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6316
+  },
+  {
+    "id": "#C103-6318",
+    "ja_term": "화끈하다",
+    "tw_translation": "火辣辣、發燙；豪爽、乾脆、痛快",
+    "reading": "",
+    "created_at": "2026-12-29",
+    "recommendations": [
+      "따스하다",
+      "무덥다",
+      "차디차다",
+      "시리다",
+      "서늘하다"
+    ],
+    "subtitle": "",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "固有語",
+    "pos": "形容詞",
+    "level": "高級",
+    "row_index": 6317
+  },
+  {
+    "id": "#C103-6319",
+    "ja_term": "가요계 | 歌謠界",
+    "tw_translation": "歌壇、流行音樂界",
+    "reading": "",
+    "created_at": "2026-12-29",
+    "recommendations": [
+      "경계 | 境界",
+      "외계 | 外界",
+      "한계 | 限界",
+      "음악가 | 音樂家",
+      "예술가 | 藝術家"
+    ],
+    "subtitle": "歌謠界",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6318
+  },
+  {
+    "id": "#C103-6320",
+    "ja_term": "마법 | 魔法",
+    "tw_translation": "魔法、魔術",
+    "reading": "",
+    "created_at": "2026-12-29",
+    "recommendations": [
+      "악마 | 惡魔",
+      "법 | 法",
+      "불법 | 不法",
+      "치료법 | 治療法",
+      "기적 | 奇跡"
+    ],
+    "subtitle": "魔法",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "中級",
+    "row_index": 6319
+  },
+  {
+    "id": "#C103-6321",
+    "ja_term": "용건 | 用件",
+    "tw_translation": "要事、事情、公事",
+    "reading": "",
+    "created_at": "2026-12-29",
+    "recommendations": [
+      "여건 | 與件",
+      "용도 | 用途",
+      "활용 | 活用",
+      "적용 | 適用",
+      "작용 | 作用"
+    ],
+    "subtitle": "用件",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6320
+  },
+  {
+    "id": "#C103-6322",
+    "ja_term": "사격 | 射擊",
+    "tw_translation": "射擊、開槍",
+    "reading": "",
+    "created_at": "2026-12-29",
+    "recommendations": [
+      "공격 | 攻擊",
+      "총 | 銃",
+      "무기 | 武器",
+      "군사 | 軍事",
+      "폭력 | 暴力"
+    ],
+    "subtitle": "射擊",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "高級",
+    "row_index": 6321
+  },
+  {
+    "id": "#C103-6323",
+    "ja_term": "구남친 | 舊男親",
+    "tw_translation": "前男友（「구 남자친구」之縮略語）",
+    "reading": "",
+    "created_at": "2026-12-29",
+    "recommendations": [
+      "자연미인 | 自然美人",
+      "성형미인 | 成形美人",
+      "백수",
+      "개인기 | 個人技",
+      "김제동 | 金濟東"
+    ],
+    "subtitle": "舊男親",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "名詞",
+    "level": "無等級",
+    "row_index": 6322
+  },
+  {
+    "id": "#C103-6324",
+    "ja_term": "구 | 舊",
+    "tw_translation": "舊、前（置於名詞前，表示「以前的、前任的」）",
+    "reading": "",
+    "created_at": "2026-12-29",
+    "recommendations": [],
+    "subtitle": "舊",
+    "traditional_term": "",
+    "tags": [],
+    "etymology": "漢字語",
+    "pos": "冠形詞",
+    "level": "無等級",
+    "row_index": 6323
   }
 ]
